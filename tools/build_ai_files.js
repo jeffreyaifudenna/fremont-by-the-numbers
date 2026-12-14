@@ -22,6 +22,7 @@ const PAGES = [
   { file: 'health', label: 'Health Care', seo: 'Fremont, CA Hospitals & Health Data', desc: 'Fremont, CA hospitals and their ratings, health coverage, clinics and community health.' + SRC },
   { file: 'jobs', label: 'Jobs', seo: 'Fremont, CA Jobs, Wages & Unemployment', desc: 'Fremont, CA unemployment, income, largest employers, wages, industries and commuting.' + SRC },
   { file: 'startups', label: 'Startups', title: 'Startup Ecosystem', seo: 'Fremont, CA Startups & Manufacturing', desc: 'Fremont, CA startups: companies, funding rounds, the manufacturing base and rankings.' + SRC },
+  { file: 'average-rent', label: 'Average rent', title: 'Average rent in Fremont, CA', type: 'WebPage', seo: 'Average Rent in Fremont, CA', desc: 'What rent costs in Fremont, CA: typical asking rent, the Census median for all renters, and rent by bedroom count.' + SRC },
   { file: 'sources', label: 'About & Sources', title: 'About, Sources & Methodology', type: 'AboutPage', seo: 'About, Sources & Methodology', desc: 'Why FremontCaByTheNumbers.com exists (fair, free access to public data), plus its methods, limits, datasets and every source page.' }
 ];
 // One hash of css/, js/ and data/: asset URLs carry ?v=<hash>, so browsers can cache them for good (vercel.json)

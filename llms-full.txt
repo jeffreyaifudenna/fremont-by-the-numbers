@@ -2614,6 +2614,191 @@ Note: USPTO patent counts for Fremont are not included yet.
 
 ---
 
+# Average rent in Fremont, CA  (average-rent.html)
+
+What rent costs in Fremont, CA: typical asking rent, the Census median for all renters, and rent by bedroom count. Every figure links to its source.
+
+## Short answer
+About $3,309 a month.
+That is the typical asking rent for a Fremont home or apartment in Oct 2026, up 6.8% from a year earlier (Zillow Observed Rent Index).
+Renters who already live here pay less: the median gross rent, which includes utilities, was $2,933 a month in the 2020–2024 Census survey (Census ACS). It covers every renter, including long-standing leases, so it runs below asking rents. A 2-bedroom had a median of $2,950.
+See all rent and housing data for Fremont →
+
+## The two main figures
+- Typical asking rent (Zillow ZORI): **$3,309** (+6.8% vs a year ago) — Oct 31, 2026 · Zillow Research [source](https://www.zillow.com/research/data/)
+- Median gross rent, all renters (Census ACS): **$2,933** — 2020–2024 · Census QuickFacts profile [source](https://www.census.gov/quickfacts/fact/table/fremontcitycalifornia/PST045225)
+Note: Zillow’s figure is a modeled index of asking rents for the middle tier of rentals; the Census figure is a survey median across everyone who already rents here.
+
+## Rent by bedroom
+
+### Monthly rent by bedroom count
+Census median gross rent (2020–2024) vs HUD Fair Market Rent (FY 2026)
+| Item | Census median, 2020–2024 | HUD fair market rent, FY 2026 |
+| --- | --- | --- |
+| Studio | $2,306 | $2,142 |
+| 1 bedroom | $2,455 | $2,385 |
+| 2 bedrooms | $2,950 | $2,912 |
+| 3 bedrooms | $3,501 | $3,724 |
+| 4 bedrooms | $3,501 | $4,413 |
+Source note: Census ACS table B25031 (Fremont city) and HUD FY 2026 Fair Market Rents, Oakland–Fremont HUD Metro FMR Area. Census medians for 3- and 4-bedroom homes are capped at $3,501 (“top-coded”), so the true figures are higher.View source: Census ACS 2020–2024, table B25031 View source: HUD: FY 2026 Fair Market Rents
+
+## How asking rent has moved
+
+### Typical asking rent since 2015
+Zillow Observed Rent Index, monthly
+| Item | Typical asking rent |
+| --- | --- |
+| Jan 2015 | $2,226 |
+| Feb 2015 | $2,224 |
+| Mar 2015 | $2,225 |
+| Apr 2015 | $2,280 |
+| May 2015 | $2,337 |
+| Jun 2015 | $2,389 |
+| Jul 2015 | $2,425 |
+| Aug 2015 | $2,429 |
+| Sep 2015 | $2,428 |
+| Oct 2015 | $2,424 |
+| Nov 2015 | $2,432 |
+| Dec 2015 | $2,438 |
+| Jan 2016 | $2,440 |
+| Feb 2016 | $2,465 |
+| Mar 2016 | $2,475 |
+| Apr 2016 | $2,515 |
+| May 2016 | $2,510 |
+| Jun 2016 | $2,536 |
+| Jul 2016 | $2,519 |
+| Aug 2016 | $2,526 |
+| Sep 2016 | $2,518 |
+| Oct 2016 | $2,502 |
+| Nov 2016 | $2,485 |
+| Dec 2016 | $2,471 |
+| Jan 2017 | $2,489 |
+| Feb 2017 | $2,509 |
+| Mar 2017 | $2,541 |
+| Apr 2017 | $2,559 |
+| May 2017 | $2,574 |
+| Jun 2017 | $2,600 |
+| Jul 2017 | $2,612 |
+| Aug 2017 | $2,626 |
+| Sep 2017 | $2,620 |
+| Oct 2017 | $2,609 |
+| Nov 2017 | $2,610 |
+| Dec 2017 | $2,610 |
+| Jan 2018 | $2,611 |
+| Feb 2018 | $2,611 |
+| Mar 2018 | $2,623 |
+| Apr 2018 | $2,636 |
+| May 2018 | $2,652 |
+| Jun 2018 | $2,665 |
+| Jul 2018 | $2,685 |
+| Aug 2018 | $2,672 |
+| Sep 2018 | $2,663 |
+| Oct 2018 | $2,647 |
+| Nov 2018 | $2,642 |
+| Dec 2018 | $2,646 |
+| Jan 2019 | $2,642 |
+| Feb 2019 | $2,662 |
+| Mar 2019 | $2,660 |
+| Apr 2019 | $2,686 |
+| May 2019 | $2,701 |
+| Jun 2019 | $2,714 |
+| Jul 2019 | $2,713 |
+| Aug 2019 | $2,704 |
+| Sep 2019 | $2,690 |
+| Oct 2019 | $2,676 |
+| Nov 2019 | $2,675 |
+| Dec 2019 | $2,675 |
+| Jan 2020 | $2,699 |
+| Feb 2020 | $2,703 |
+| Mar 2020 | $2,720 |
+| Apr 2020 | $2,707 |
+| May 2020 | $2,708 |
+| Jun 2020 | $2,700 |
+| Jul 2020 | $2,697 |
+| Aug 2020 | $2,679 |
+| Sep 2020 | $2,665 |
+| Oct 2020 | $2,641 |
+| Nov 2020 | $2,632 |
+| Dec 2020 | $2,624 |
+| Jan 2021 | $2,617 |
+| Feb 2021 | $2,607 |
+| Mar 2021 | $2,610 |
+| Apr 2021 | $2,635 |
+| May 2021 | $2,657 |
+| Jun 2021 | $2,690 |
+| Jul 2021 | $2,729 |
+| Aug 2021 | $2,771 |
+| Sep 2021 | $2,776 |
+| Oct 2021 | $2,778 |
+| Nov 2021 | $2,765 |
+| Dec 2021 | $2,786 |
+| Jan 2022 | $2,791 |
+| Feb 2022 | $2,828 |
+| Mar 2022 | $2,866 |
+| Apr 2022 | $2,901 |
+| May 2022 | $2,933 |
+| Jun 2022 | $2,958 |
+| Jul 2022 | $2,994 |
+| Aug 2022 | $3,011 |
+| Sep 2022 | $3,005 |
+| Oct 2022 | $2,962 |
+| Nov 2022 | $2,914 |
+| Dec 2022 | $2,880 |
+| Jan 2023 | $2,881 |
+| Feb 2023 | $2,902 |
+| Mar 2023 | $2,945 |
+| Apr 2023 | $2,972 |
+| May 2023 | $2,996 |
+| Jun 2023 | $3,000 |
+| Jul 2023 | $3,010 |
+| Aug 2023 | $3,013 |
+| Sep 2023 | $2,995 |
+| Oct 2023 | $2,965 |
+| Nov 2023 | $2,934 |
+| Dec 2023 | $2,917 |
+| Jan 2024 | $2,913 |
+| Feb 2024 | $2,934 |
+| Mar 2024 | $2,964 |
+| Apr 2024 | $2,997 |
+| May 2024 | $3,019 |
+| Jun 2024 | $3,032 |
+| Jul 2024 | $3,042 |
+| Aug 2024 | $3,042 |
+| Sep 2024 | $3,037 |
+| Oct 2024 | $3,019 |
+| Nov 2024 | $2,998 |
+| Dec 2024 | $2,987 |
+| Jan 2025 | $2,989 |
+| Feb 2025 | $3,019 |
+| Mar 2025 | $3,047 |
+| Apr 2025 | $3,077 |
+| May 2025 | $3,094 |
+| Jun 2025 | $3,117 |
+| Jul 2025 | $3,130 |
+| Aug 2025 | $3,131 |
+| Sep 2025 | $3,117 |
+| Oct 2025 | $3,099 |
+| Nov 2025 | $3,082 |
+| Dec 2025 | $3,064 |
+| Jan 2026 | $3,078 |
+| Feb 2026 | $3,110 |
+| Mar 2026 | $3,156 |
+| Apr 2026 | $3,188 |
+| May 2026 | $3,222 |
+| Jun 2026 | $3,253 |
+| Jul 2026 | $3,281 |
+| Aug 2026 | $3,292 |
+| Sep 2026 | $3,300 |
+| Oct 2026 | $3,309 |
+Source note: Zillow Research, ZORI (smoothed), city of Fremont.View source: Zillow Research: ZHVI and ZORI
+- Zillow home value and rent: Zillow Research figures for Fremont from Zillow's city home values page (data through Sep 30, 2026; sales measures through Aug 31), read Oct 24, 2026. Zillow requires clear attribution.
+- Census QuickFacts profile: Fremont city profile from Census QuickFacts: mostly ACS 2020–2024 5-year survey estimates, with age and race from Census population estimates. Read Oct 24, 2026.
+- Rent by bedroom: Census ACS median gross rent by bedrooms (2015–2019 and 2020–2024; capped at $3,501) and HUD Fair Market Rents FY2025–26 for the Oakland-Fremont area. Read Oct 24, 2026.
+- Zillow history: Monthly Zillow Home Value Index and Observed Rent Index for Fremont city, Jan 2015 to Sep 2026, from Zillow Research city-level files. Read Oct 24, 2026.
+
+
+---
+
 # About, Sources & Methodology  (sources.html)
 
 Why FremontCaByTheNumbers.com exists (fair, free access to public data), plus its methods, limits, datasets and every source page.

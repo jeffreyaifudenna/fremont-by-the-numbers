@@ -2,7 +2,7 @@
 FBN.page({
   key: 'index',
   bare: true,
-  title: 'FremontCaByTheNumbers.com',
+  title: 'Fremont, CA by the numbers: rent, schools, safety and jobs',
   kicker: 'Free and open data for Fremont',
   hint: 'Start with a topic below, or click any number under “Fremont at a glance” to open its source in a new tab.',
   lede: 'Fair, free access to public data about Fremont, California: housing, schools, safety, jobs and more. Every number comes from the agency or company that published it, and links to its source and date.',
