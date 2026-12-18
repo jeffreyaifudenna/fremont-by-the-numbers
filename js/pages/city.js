@@ -14,6 +14,7 @@ FBN.page({
     return [
       {
         title: 'People',
+        html: '<p class="note"><a href="population.html">Short answer: population of Fremont, CA →</a></p>',
         cards: [
           { ds: 'dof_population', id: '2026-01-01', key: 'date', label: 'Residents', value: pop26.population, format: 'int', icon: 'users', color: 1, meta: pop26.period + ' · CA Dept. of Finance' },
           { ds: 'census_profile', id: 'foreign_born', label: 'Born outside the U.S.', icon: 'globe', color: 2 },

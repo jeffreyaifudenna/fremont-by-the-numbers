@@ -49,6 +49,11 @@ FBN.page({
         ds: 'regional_parks', title: 'Regional parks in Fremont', sub: 'East Bay Regional Park District',
         columns: [{ key: 'park', label: 'Park' }, { key: 'acres', label: 'Acres', format: 'int' }, { key: 'note', label: 'Note' }],
         source: 'East Bay Regional Park District park pages. Mission Peak alone is larger than every city park combined.'
+      }, {
+        ds: 'city_parks', title: 'All city parks, A to Z', sub: 'Every park, plaza and trail in the city parks layer', fold: true,
+        sort: (a, b) => a.name.localeCompare(b.name),
+        columns: [{ key: 'name', label: 'Park' }, { key: 'type', label: 'Type' }, { key: 'acres', label: 'Acres', format: 'dec1' }, { key: 'status', label: 'Status' }],
+        source: 'City of Fremont Open Data Hub, Parks layer. Acreage is the mapped area in the layer.'
       }]
     });
     if (data('events').length) {

@@ -17,6 +17,7 @@ How to read it: every page is plain HTML with the figures also written out as te
 - [Jobs](jobs.html): Fremont, CA unemployment, income, largest employers, wages, industries and commuting. Every figure links to its source.
 - [Startup Ecosystem](startups.html): Fremont, CA startups: companies, funding rounds, the manufacturing base and rankings. Every figure links to its source.
 - [Average rent in Fremont, CA](average-rent.html): What rent costs in Fremont, CA: typical asking rent, the Census median for all renters, and rent by bedroom count. Every figure links to its source.
+- [Population of Fremont, CA](population.html): How many people live in Fremont, CA: the latest state estimate, the 2020 Census count, growth since 1960, and its county. Every figure links to its source.
 - [About, Sources & Methodology](sources.html): Why FremontCaByTheNumbers.com exists (fair, free access to public data), plus its methods, limits, datasets and every source page.
 
 ## Full text

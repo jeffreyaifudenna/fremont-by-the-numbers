@@ -26,6 +26,7 @@ Fremont, California in numbers: rent, home prices, schools, crime, jobs and heal
 - [Health Care](health.html): 2.8% of residents under 65 are uninsured (ACS 2020–2024)
 - [Jobs](jobs.html): 4.5% unemployment rate, Sep 2026 (BLS/EDD); median household income $181,506
 - [Startups](startups.html): $900M largest recent funding round by a Fremont-linked company (Pacific Fusion, Series A, Oct 2024)
+Note: Quick answers: Population of Fremont, CA · Average rent in Fremont, CA
 
 ## Why this site exists
 Fair, free access to public data
@@ -47,6 +48,7 @@ Fremont, CA rent, home values, housing stock, new homes, utility bills, internet
 - Typical home value (Zillow ZHVI): **$1,431,549** (-1.5% vs a year ago) — Oct 31, 2026 · Zillow Research [source](https://www.zillow.com/fremont-ca/home-values/)
 - Median sale price (Redfin): **$1,370,347** — Sep 2026 · Redfin. -6.5% vs a year ago [source](https://www.redfin.com/city/6671/CA/Fremont/housing-market)
 - Renters paying 30%+ of income on rent: **43.3%** — 2020–2024 · More resident facts. 12,894 of 29,747 renter households with a computed ratio [source](https://data.census.gov/table/ACSDT5Y2024.B25070?g=160XX00US0626000)
+Note: Short answer: average rent in Fremont, CA →
 Note: Zillow figures are modeled indexes of the middle tier of homes and rentals; Census figures are survey medians across everyone who already lives here, so they run lower than asking rents.
 
 ## Rent by bedroom
@@ -1038,6 +1040,77 @@ East Bay Regional Park District
 | Dumbarton Quarry Campground | 45 | Phase I [source](https://www.ebparks.org/maps/dumbarton-quarry) |
 Source note: East Bay Regional Park District park pages. Mission Peak alone is larger than every city park combined.View source: East Bay Regional Park District
 
+### All city parks, A to Z
+Every park, plaza and trail in the city parks layer
+| Park | Type | Acres | Status |
+| --- | --- | --- | --- |
+| Ardenwood Regional Preserve | Regional preserve | 205.7 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Ardenwood Trail | Trail | 6.3 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Arroyo Agua Caliente Park | Park | 8.6 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Azevada Neighborhood Park | Neighborhood park | 7.8 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Bill Ball Civic Park | Park | 0.5 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Blacow Park | Park | 10.0 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Booster Park | Park | 8.2 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Brookvale Park | Park | 2.3 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Brookvale Trail | Trail | 4.6 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Buena Vista Park | Park | 4.5 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Cabrillo Trail | Trail | 5.9 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| California Nursery Historic Park | Historic park | 19.8 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| California Terrace Park | Park | 1.7 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Centerville Community Park | Community park | 19.5 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Central Park South | Park | 3.3 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Crandall Creek Park | Park | 5.0 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| David Jones Park | Park | 3.9 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Deep Creek Park | Park | 6.3 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Downtown Plaza | Plaza | 1.6 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Dusterberry Neighborhood Park | Neighborhood park | 3.8 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Frank Fischer Park | Park | 7.3 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Fremont Central Park | Community park | 351.2 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Fremont Park Golf Club | Golf | 54.0 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Gomes Park | Park | 14.3 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Innovation Plaza | Plaza | 3.0 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Irvington Community Park | Community park | 11.1 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Irvington Monument Plaza | Plaza | 0.1 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Isherwood Park | Planned park land | 37.0 | Designated, not yet developed [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Karl Nordvik Neighborhood Park | Neighborhood park | 11.1 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Lila Bringhurst Community Park | Community park | 4.0 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Lone Tree Creek Park | Park | 6.4 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Los Cerritos Community Park | Community park | 12.9 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Lowry Park | Park | 5.1 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Marshall Neighborhood Park | Neighborhood park | 13.3 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Mission San Jose Bicentennial Park | Park | 0.2 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Mission San Jose Community Park | Community park | 9.0 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Niles Community Park | Community park | 64.9 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Niles Depot | Historic site | 1.5 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Niles Town Plaza | Plaza | 2.1 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Noll Park | Park | 2.8 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Northgate Park | Park | 16.3 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Northgate Trail | Trail | 5.6 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Old Mission Park | Park | 22.9 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Pacific Commons Sports Park | Planned park land | 41.7 | Designated, not yet developed [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Palm Avenue Park | Planned park land | 13.2 | Designated, not yet developed [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Patterson Park | Park | 3.8 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Patterson Ranch Park | Planned park land | 8.0 | Designated, not yet developed [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Peregrine Park | Park | 0.7 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Plaza Park | Park | 1.1 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Plomosa Neighborhood Park | Neighborhood park | 4.3 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Rancho Arroyo Park | Park | 4.5 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Rancho Higuera Park | Park | 14.1 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Rix Park | Park | 10.7 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Sabercat Historic Park | Historic park | 114.6 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Shinn Historical Park and Arboretum | Historic park | 4.6 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| State Street Plaza | Plaza | 0.4 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Surry Park | Park | 0.1 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Sylvester Harvey Park | Park | 11.7 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Vallejo Mill Historical Park | Historic park | 10.7 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Warbler Park | Park | 1.2 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Warm Springs Community Park | Community park | 13.1 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Warm Springs Plaza | Plaza | 1.5 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Weibel Historic Park | Historic park | 1.1 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Westridge Park | Park | 3.9 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+| Williams Historical Park | Historic park | 0.9 | Existing [source](https://fremont-ca-open-data-cofgis.hub.arcgis.com/) |
+Source note: City of Fremont Open Data Hub, Parks layer. Acreage is the mapped area in the layer.View source: City of Fremont Open Data Hub: parks layer
+
 ## Annual events
 Signature events with figures from their organizers or the City.
 - Fremont Festival of the Arts, attendees each year (media figure): **150,000** — Aug 1–2, 2026 (42nd year) · NBC Bay Area. Held the first weekend of August since 1983; the organizer says only “thousands.” [source](https://www.nbcbayarea.com/community/the-42nd-fremont-festival-of-the-arts/4097266/?amp=1)
@@ -1185,6 +1258,7 @@ Share of all Fremont residents, 2020–2024
 | Korean | 1.3% [source](https://data.census.gov/table/ACSDP5Y2024.DP05?g=160XX00US0626000) |
 | Japanese | 0.7% [source](https://data.census.gov/table/ACSDP5Y2024.DP05?g=160XX00US0626000) |
 Source note: Census ACS table DP05 (alone).View source: Census ACS 2020–2024, table DP05
+Note: Short answer: population of Fremont, CA →
 
 ## Households and income
 
@@ -2795,6 +2869,44 @@ Source note: Zillow Research, ZORI (smoothed), city of Fremont.View source: Zill
 - Census QuickFacts profile: Fremont city profile from Census QuickFacts: mostly ACS 2020–2024 5-year survey estimates, with age and race from Census population estimates. Read Oct 24, 2026.
 - Rent by bedroom: Census ACS median gross rent by bedrooms (2015–2019 and 2020–2024; capped at $3,501) and HUD Fair Market Rents FY2025–26 for the Oakland-Fremont area. Read Oct 24, 2026.
 - Zillow history: Monthly Zillow Home Value Index and Observed Rent Index for Fremont city, Jan 2015 to Sep 2026, from Zillow Research city-level files. Read Oct 24, 2026.
+
+
+---
+
+# Population of Fremont, CA  (population.html)
+
+How many people live in Fremont, CA: the latest state estimate, the 2020 Census count, growth since 1960, and its county. Every figure links to its source.
+
+## Short answer
+About 233,974 people.
+That is the California Department of Finance estimate for Jan 1, 2026, up 546 from a year earlier (DOF E-1 estimates).
+The 2020 Census counted 230,504. The Census Bureau’s own estimate for Jul 1, 2025 (Vintage 2025) is 226,442 (Census QuickFacts); the two agencies use different methods, so their estimates differ.
+Fremont is a city in Alameda County, in the East Bay, and is listed under Alameda County in the state’s E-1 population table.
+See more city and population data for Fremont →
+
+## The main figures
+- Residents (CA Dept. of Finance estimate): **233,974** — Jan 1, 2026 (provisional) · CA Dept. of Finance [source](https://dof.ca.gov/forecasting/demographics/estimates-e1/)
+- Residents (2020 Census count): **230,504** — Apr 1, 2020 · U.S. Census Bureau [source](https://www.census.gov/quickfacts/fact/table/fremontcitycalifornia/PST045225)
+- Median age: **39.1** — 2020–2024 · More resident facts [source](https://data.census.gov/table/ACSDP5Y2024.DP05?g=160XX00US0626000)
+
+## Population over time
+
+### Population since 1960
+Decennial Census counts and the latest Census estimate
+| Item | Residents |
+| --- | --- |
+| 1960 | 43,790 |
+| 1970 | 100,869 |
+| 1980 | 131,945 |
+| 1990 | 173,339 |
+| 2000 | 203,413 |
+| 2010 | 214,089 |
+| 2020 | 230,504 |
+| 2025 | 226,442 |
+Source note: Decennial Census via MTC and Census QuickFacts; the last point is a Census Bureau estimate.View source: U.S. Census Bureau: QuickFacts, Fremont
+- DOF population estimates: California Department of Finance E-1 estimates for Fremont, Jan 1 2025 (revised) and Jan 1 2026 (provisional). Checked Oct 24, 2026 against DOF's own E-1 2026 press release (May 1, 2026).
+- Census counts and estimate: Decennial Census counts for Fremont 1960–2020 (1960–2000 as compiled by MTC in 2021) and the Census Bureau's Vintage 2025 estimate for Jul 1, 2025 from QuickFacts. Read Oct 24, 2026.
+- More resident facts: ACS 2020–2024 measures (age, households, income, housing stock, cost burden, veterans, disability) and County Business Patterns 2023 jobs. Read Oct 24, 2026.
 
 
 ---
