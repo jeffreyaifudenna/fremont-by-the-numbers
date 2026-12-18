@@ -337,7 +337,7 @@
   }
 
   /* "How Fremont compares": one row per figure, Fremont against the state or county, each number read from a stored row.
-     item = { title, fremont: {ds,id,key?,value?}, others: [{label, ds, id, key?, value?}], format, min, max, period?, note? }
+     item = { title, name?, fremont: {ds,id,key?,value?}, others: [{label, ds, id, key?, value?}], format, min, max, period?, note? }  (name: label for the first figure, default 'Fremont')
      A row is drawn only when every number is present in the data; otherwise it is left out. */
   function compareHtml(items) {
     return items.map(it => {
@@ -351,9 +351,9 @@
       const lk = linkFor(it.fremont.ds, f.r || null) || null;
       const period = it.period || (f.r && norm(f.r).period) || '';
       return '<div class="cmp"><div class="cmp-h"><b>' + esc(it.title) + '</b><span class="cmp-verdict">' + esc(verdict) + '</span></div>' +
-        '<div class="cmp-track" role="img" aria-label="' + esc(it.title + ': Fremont ' + fmt(f.v, it.format) + '; ' + os.map(o => o.label + ' ' + fmt(o.v, it.format)).join('; ')) + '">' +
+        '<div class="cmp-track" role="img" aria-label="' + esc(it.title + ': ' + (it.name || 'Fremont') + ' ' + fmt(f.v, it.format) + '; ' + os.map(o => o.label + ' ' + fmt(o.v, it.format)).join('; ')) + '">' +
         os.map(o => '<span class="cmp-mk" style="left:' + pos(o.v) + '"></span>').join('') + '<span class="cmp-mk f" style="left:' + pos(f.v) + '"></span></div>' +
-        '<div class="cmp-leg"><span><i class="f"></i><b>Fremont ' + esc(fmt(f.v, it.format)) + '</b></span>' + os.map(o => '<span><i></i>' + esc(o.label) + ' <b>' + esc(fmt(o.v, it.format)) + '</b></span>').join('') + '</div>' +
+        '<div class="cmp-leg"><span><i class="f"></i><b>' + esc(it.name || 'Fremont') + ' ' + esc(fmt(f.v, it.format)) + '</b></span>' + os.map(o => '<span><i></i>' + esc(o.label) + ' <b>' + esc(fmt(o.v, it.format)) + '</b></span>').join('') + '</div>' +
         '<div class="cmp-src">' + esc([period, it.note].filter(Boolean).join(' · ')) + (lk ? ' · ' + linkHtml(lk, 'src-link', 'Source ↗<span class="sr-only"> (opens in a new tab)</span>') : '') + '</div></div>';
     }).join('');
   }

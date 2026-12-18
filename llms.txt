@@ -18,6 +18,12 @@ How to read it: every page is plain HTML with the figures also written out as te
 - [Startup Ecosystem](startups.html): Fremont, CA startups: companies, funding rounds, the manufacturing base and rankings. Every figure links to its source.
 - [Average rent in Fremont, CA](average-rent.html): What rent costs in Fremont, CA: typical asking rent, the Census median for all renters, and rent by bedroom count. Every figure links to its source.
 - [Population of Fremont, CA](population.html): How many people live in Fremont, CA: the latest state estimate, the 2020 Census count, growth since 1960, and its county. Every figure links to its source.
+- [Home prices in Fremont, CA](home-prices.html): What homes cost in Fremont, CA: Zillow’s typical home value, the median sale price, prices by ZIP code and the trend since 2015. Every figure links to its source.
+- [Median household income in Fremont, CA](median-income.html): Median household income in Fremont, CA, income per person, high earners, poverty and full-time earnings, from the Census. Every figure links to its source.
+- [Unemployment rate in Fremont, CA](unemployment-rate.html): The latest unemployment rate in Fremont, CA, compared with Alameda County and California, by month since 2019. Every figure links to its source.
+- [Crime rate in Fremont, CA](crime-rate.html): Violent and property crime rates in Fremont, CA, compared with California and the U.S., and reported crimes by year. Every figure links to its source.
+- [Best high schools in Fremont, CA](best-high-schools.html): Fremont Unified’s high schools ranked: U.S. News state and national ranks, graduation, AP and 11th-grade test results. Every figure links to its source.
+- [Weather in Fremont, CA by month](weather.html): Typical highs, lows and rain in Fremont, CA for each month, from NOAA’s 1991–2020 climate normals. Every figure links to its source.
 - [About, Sources & Methodology](sources.html): Why FremontCaByTheNumbers.com exists (fair, free access to public data), plus its methods, limits, datasets and every source page.
 
 ## Full text

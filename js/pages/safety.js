@@ -52,6 +52,7 @@ FBN.page({
     return [
       {
         title: 'Crime in 2024, the last complete year',
+        html: '<p class="note">Short answers: <a href="crime-rate.html">Crime rate in Fremont, CA</a></p>',
         cards: [
           { ds: 'crime_oj', label: 'Violent crimes reported', value: c24.violent, format: 'int', icon: 'shield', color: 1, meta: '2024 · CA DOJ OpenJustice', note: (c23.violent ? ((c24.violent - c23.violent) / c23.violent * 100).toFixed(1) + '% vs 2023' : '') },
           { ds: 'crime_oj', label: 'Violent crimes per 1,000 residents', value: per1k(c24.violent), format: 'dec1', icon: 'users', color: 1, meta: '2024 · CA DOJ crimes ÷ Dept. of Finance population, Jan 1, 2025' },

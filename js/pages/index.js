@@ -69,7 +69,7 @@ FBN.page({
           { ds: 'high_schools', label: 'Fremont Unified high schools in California’s top 50 (U.S. News)', value: hsTop50.length, format: 'int', icon: 'school', color: 1, meta: 'of ' + hsAll.length + ' comprehensive high schools · 2026–27 · U.S. News Best High Schools' }
         ]
       },
-      { title: 'Explore by topic', html: catHtml + '<p class="note quick-q">Quick answers: <a href="population.html">Population of Fremont, CA</a> · <a href="average-rent.html">Average rent in Fremont, CA</a></p>' },
+      { title: 'Explore by topic', html: catHtml + '<p class="note quick-q">Quick answers: <a href="population.html">Population of Fremont, CA</a> · <a href="average-rent.html">Average rent in Fremont, CA</a> · <a href="home-prices.html">Home prices</a> · <a href="median-income.html">Median household income</a> · <a href="unemployment-rate.html">Unemployment rate</a> · <a href="crime-rate.html">Crime rate</a> · <a href="best-high-schools.html">Best high schools</a> · <a href="weather.html">Weather by month</a></p>' },
       {
         html: '<div class="about-row"><div class="about-box"><h2>Why this site exists</h2>' +
           '<p class="about-sub">Fair, free access to public data</p>' +

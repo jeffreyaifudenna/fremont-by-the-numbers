@@ -14,6 +14,7 @@ FBN.page({
     return [
       {
         title: 'Fremont Unified at a glance',
+        html: '<p class="note">Short answers: <a href="best-high-schools.html">Best high schools in Fremont, CA</a></p>',
         cards: [
           { ds: 'schools', id: 'enrollment', label: 'Students enrolled', icon: 'users', color: 1 },
           { ds: 'schools', id: 'k12_schools', label: 'K–12 schools', icon: 'school', color: 2, showNote: false },

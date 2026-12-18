@@ -26,7 +26,7 @@ Fremont, California in numbers: rent, home prices, schools, crime, jobs and heal
 - [Health Care](health.html): 2.8% of residents under 65 are uninsured (ACS 2020–2024)
 - [Jobs](jobs.html): 4.5% unemployment rate, Sep 2026 (BLS/EDD); median household income $181,506
 - [Startups](startups.html): $900M largest recent funding round by a Fremont-linked company (Pacific Fusion, Series A, Oct 2024)
-Note: Quick answers: Population of Fremont, CA · Average rent in Fremont, CA
+Note: Quick answers: Population of Fremont, CA · Average rent in Fremont, CA · Home prices · Median household income · Unemployment rate · Crime rate · Best high schools · Weather by month
 
 ## Why this site exists
 Fair, free access to public data
@@ -48,7 +48,7 @@ Fremont, CA rent, home values, housing stock, new homes, utility bills, internet
 - Typical home value (Zillow ZHVI): **$1,431,549** (-1.5% vs a year ago) — Oct 31, 2026 · Zillow Research [source](https://www.zillow.com/fremont-ca/home-values/)
 - Median sale price (Redfin): **$1,370,347** — Sep 2026 · Redfin. -6.5% vs a year ago [source](https://www.redfin.com/city/6671/CA/Fremont/housing-market)
 - Renters paying 30%+ of income on rent: **43.3%** — 2020–2024 · More resident facts. 12,894 of 29,747 renter households with a computed ratio [source](https://data.census.gov/table/ACSDT5Y2024.B25070?g=160XX00US0626000)
-Note: Short answer: average rent in Fremont, CA →
+Note: Short answers: Average rent in Fremont, CA · Home prices in Fremont, CA
 Note: Zillow figures are modeled indexes of the middle tier of homes and rentals; Census figures are survey medians across everyone who already lives here, so they run lower than asking rents.
 
 ## Rent by bedroom
@@ -668,6 +668,7 @@ Fremont Unified graduation rates, test scores, high school rankings and a finder
 - Proficient or advanced in English: **71.7%** — 2025–26 · CAASPP Smarter Balanced results. California: 49.3% [source](https://caaspp-elpac.ets.org/caaspp/DashViewReportSB?ps=true&lstTestYear=2026&lstTestType=B&lstGroup=1&lstSubGroup=1&lstSchoolType=A&lstGrade=13&lstCounty=01&lstDistrict=61176-000&lstSchool=0000000)
 - Proficient or advanced in math: **67.9%** — 2025–26 · CAASPP Smarter Balanced results. California: 38.4% [source](https://caaspp-elpac.ets.org/caaspp/DashViewReportSB?ps=true&lstTestYear=2026&lstTestType=B&lstGroup=1&lstSubGroup=1&lstSchoolType=A&lstGrade=13&lstCounty=01&lstDistrict=61176-000&lstSchool=0000000)
 - Students per teacher: **21.4** — 2025–26 · CDE staffing data, via Ed-Data. California: 20.4 [source](https://www.ed-data.org/district/Alameda/Fremont-Unified)
+Note: Short answers: Best high schools in Fremont, CA
 Note: Fremont Unified serves nearly all of the city. Test figures are the share of students meeting the state standard on the 2025–26 Smarter Balanced tests in grades 3–8 and 11.
 
 ## How Fremont Unified compares
@@ -980,6 +981,7 @@ Fremont, CA parks, trails, annual events, community facilities and weather. Ever
 - Share of the city that is parkland: **42.8%** — 2026 · Trust for Public Land ParkServe. National median for big cities: 15%. [source](https://parkserve.tpl.org/downloads/pdfs/Fremont_CA.pdf)
 - Residents within a 10-minute walk of a park: **70.4%** — 2026 · Trust for Public Land ParkServe [source](https://parkserve.tpl.org/downloads/pdfs/Fremont_CA.pdf)
 - ParkScore rank among the 100 largest U.S. cities: **#43** — 2026 · Trust for Public Land [source](https://www.tpl.org/parkscore)
+Note: Short answers: Weather in Fremont, CA by month
 
 ## Trails, courts and programs
 - Miles of trails in Fremont’s network (City figure): **61** — 2026 · City of Fremont. The city’s 30-year goal is 140 miles. [source](https://www.fremont.gov/government/departments/parks-planning-design/park-planning)
@@ -1714,6 +1716,7 @@ Source note: California DOJ OpenJustice, Crimes and Clearances (July 2026 releas
 | Larceny / theft | 3,248 |
 | Arson | 40 |
 Source note: California DOJ OpenJustice. Larceny (theft) makes up most property crime.View source: California DOJ OpenJustice: Crimes and Clearances
+Note: Short answers: Crime rate in Fremont, CA
 Note: Fremont PD switched to the FBI’s incident-based reporting system (NIBRS) in 2022, which can raise counts and change clearance rates compared with earlier years. Comparisons across that line should be made with care.
 Note: Totals for the same year can differ between sources: websites that republish FBI-derived data and the police department’s own annual reports count and classify offenses differently. This page uses the state Department of Justice file. Rates per 1,000 residents divide 2024 crimes by the Department of Finance population for Jan 1, 2025 (233,428).
 
@@ -2339,6 +2342,7 @@ Fremont, CA unemployment, income, largest employers, wages, industries and commu
 - Fremont minimum wage, per hour: **$18.05** — Effective Jul 1, 2026 · City of Fremont news release. California: $16.90. Rises each July 1 with inflation. [source](https://www.fremont.gov/Home/Components/News/News/1724/1067)
 - Adults in the labor force: **67.9%** — 2020–2024 · Census QuickFacts profile [source](https://www.census.gov/quickfacts/fact/table/fremontcitycalifornia/PST045225)
 - Households earning $200,000 or more: **44.8%** — 2020–2024 · More resident facts [source](https://data.census.gov/table/ACSDT5Y2024.B19001?g=160XX00US0626000)
+Note: Short answers: Unemployment rate in Fremont, CA · Median household income in Fremont, CA
 
 ## How Fremont compares
 Fremont against the county and the state, using the same measure for both.
@@ -2907,6 +2911,503 @@ Source note: Decennial Census via MTC and Census QuickFacts; the last point is a
 - DOF population estimates: California Department of Finance E-1 estimates for Fremont, Jan 1 2025 (revised) and Jan 1 2026 (provisional). Checked Oct 24, 2026 against DOF's own E-1 2026 press release (May 1, 2026).
 - Census counts and estimate: Decennial Census counts for Fremont 1960–2020 (1960–2000 as compiled by MTC in 2021) and the Census Bureau's Vintage 2025 estimate for Jul 1, 2025 from QuickFacts. Read Oct 24, 2026.
 - More resident facts: ACS 2020–2024 measures (age, households, income, housing stock, cost burden, veterans, disability) and County Business Patterns 2023 jobs. Read Oct 24, 2026.
+
+
+---
+
+# Home prices in Fremont, CA  (home-prices.html)
+
+What homes cost in Fremont, CA: Zillow’s typical home value, the median sale price, prices by ZIP code and the trend since 2015. Every figure links to its source.
+
+## Short answer
+About $1,431,549 for a typical home.
+That is Zillow’s typical home value for Fremont in Oct 2026, down 1.5% from a year earlier (Zillow Home Value Index).
+Homes that actually sold in Sep 2026 had a median price of $1,370,347, down 6.5% from a year earlier, or $897 per square foot (Redfin). 46.6% sold above the asking price.
+Owners themselves put the median value at $1,403,800 in the 2020–2024 Census survey (Census ACS).
+See all rent and housing data for Fremont →
+
+## The main figures
+- Typical home value (Zillow ZHVI): **$1,431,549** (-1.5% vs a year ago) — Oct 31, 2026 · Zillow Research [source](https://www.zillow.com/fremont-ca/home-values/)
+- Median sale price (Redfin): **$1,370,347** — Sep 2026 · Redfin [source](https://www.redfin.com/city/6671/CA/Fremont/housing-market)
+- Median home value, owners’ estimate (Census ACS): **$1,403,800** — 2020–2024 · Census QuickFacts profile [source](https://www.census.gov/quickfacts/fact/table/fremontcitycalifornia/PST045225)
+
+## Prices by ZIP code
+
+### Median sale price by ZIP code
+Homes sold in the month shown
+| ZIP | Month | Median sale price | Change in a year | Per sq ft | Homes sold |
+| --- | --- | --- | --- | --- | --- |
+| 94536 | Aug 2026 | $1,383,401 | -2.6% | $874 | 123 [source](https://www.redfin.com/zipcode/94536/housing-market) |
+| 94538 | Aug 2026 | $1,221,971 | -6.4% | $971 | 101 [source](https://www.redfin.com/zipcode/94538/housing-market) |
+| 94539 | Aug 2026 | $2,168,062 | 2.5% | $1,180 | 91 [source](https://www.redfin.com/zipcode/94539/housing-market) |
+| 94555 | Aug 2026 | $1,501,850 | -9.7% | $895 | 49 [source](https://www.redfin.com/zipcode/94555/housing-market) |
+Source note: Redfin ZIP code housing market pages. A single month of sales is a small sample, so ZIP figures swing more than the city figure.View source: Redfin: Fremont housing market
+
+## How home values have moved
+
+### Typical home value since 2015
+Zillow Home Value Index, monthly
+| Item | Typical home value |
+| --- | --- |
+| Jan 2015 | $722,413 |
+| Feb 2015 | $733,624 |
+| Mar 2015 | $744,531 |
+| Apr 2015 | $754,170 |
+| May 2015 | $763,178 |
+| Jun 2015 | $772,005 |
+| Jul 2015 | $781,092 |
+| Aug 2015 | $790,676 |
+| Sep 2015 | $799,784 |
+| Oct 2015 | $809,586 |
+| Nov 2015 | $818,217 |
+| Dec 2015 | $827,939 |
+| Jan 2016 | $838,847 |
+| Feb 2016 | $850,902 |
+| Mar 2016 | $860,399 |
+| Apr 2016 | $865,780 |
+| May 2016 | $866,877 |
+| Jun 2016 | $865,094 |
+| Jul 2016 | $862,032 |
+| Aug 2016 | $860,235 |
+| Sep 2016 | $859,367 |
+| Oct 2016 | $860,096 |
+| Nov 2016 | $861,917 |
+| Dec 2016 | $867,376 |
+| Jan 2017 | $875,729 |
+| Feb 2017 | $884,332 |
+| Mar 2017 | $891,861 |
+| Apr 2017 | $898,412 |
+| May 2017 | $903,533 |
+| Jun 2017 | $908,277 |
+| Jul 2017 | $911,332 |
+| Aug 2017 | $915,710 |
+| Sep 2017 | $922,182 |
+| Oct 2017 | $932,396 |
+| Nov 2017 | $944,613 |
+| Dec 2017 | $960,780 |
+| Jan 2018 | $979,085 |
+| Feb 2018 | $997,288 |
+| Mar 2018 | $1,014,800 |
+| Apr 2018 | $1,032,969 |
+| May 2018 | $1,053,216 |
+| Jun 2018 | $1,070,697 |
+| Jul 2018 | $1,081,362 |
+| Aug 2018 | $1,088,655 |
+| Sep 2018 | $1,092,506 |
+| Oct 2018 | $1,095,336 |
+| Nov 2018 | $1,093,334 |
+| Dec 2018 | $1,087,807 |
+| Jan 2019 | $1,079,162 |
+| Feb 2019 | $1,068,561 |
+| Mar 2019 | $1,058,161 |
+| Apr 2019 | $1,050,475 |
+| May 2019 | $1,043,849 |
+| Jun 2019 | $1,038,941 |
+| Jul 2019 | $1,033,338 |
+| Aug 2019 | $1,029,545 |
+| Sep 2019 | $1,025,299 |
+| Oct 2019 | $1,021,868 |
+| Nov 2019 | $1,019,939 |
+| Dec 2019 | $1,019,829 |
+| Jan 2020 | $1,021,218 |
+| Feb 2020 | $1,023,916 |
+| Mar 2020 | $1,028,083 |
+| Apr 2020 | $1,031,850 |
+| May 2020 | $1,029,923 |
+| Jun 2020 | $1,024,052 |
+| Jul 2020 | $1,019,727 |
+| Aug 2020 | $1,022,751 |
+| Sep 2020 | $1,033,607 |
+| Oct 2020 | $1,048,071 |
+| Nov 2020 | $1,065,858 |
+| Dec 2020 | $1,084,088 |
+| Jan 2021 | $1,102,854 |
+| Feb 2021 | $1,121,319 |
+| Mar 2021 | $1,141,205 |
+| Apr 2021 | $1,164,748 |
+| May 2021 | $1,190,008 |
+| Jun 2021 | $1,214,955 |
+| Jul 2021 | $1,235,054 |
+| Aug 2021 | $1,246,133 |
+| Sep 2021 | $1,251,780 |
+| Oct 2021 | $1,257,231 |
+| Nov 2021 | $1,268,393 |
+| Dec 2021 | $1,286,422 |
+| Jan 2022 | $1,318,349 |
+| Feb 2022 | $1,364,514 |
+| Mar 2022 | $1,418,706 |
+| Apr 2022 | $1,462,900 |
+| May 2022 | $1,486,842 |
+| Jun 2022 | $1,487,510 |
+| Jul 2022 | $1,465,580 |
+| Aug 2022 | $1,428,169 |
+| Sep 2022 | $1,384,012 |
+| Oct 2022 | $1,348,922 |
+| Nov 2022 | $1,326,134 |
+| Dec 2022 | $1,313,741 |
+| Jan 2023 | $1,300,748 |
+| Feb 2023 | $1,287,982 |
+| Mar 2023 | $1,278,217 |
+| Apr 2023 | $1,276,478 |
+| May 2023 | $1,282,231 |
+| Jun 2023 | $1,293,176 |
+| Jul 2023 | $1,308,227 |
+| Aug 2023 | $1,325,901 |
+| Sep 2023 | $1,345,354 |
+| Oct 2023 | $1,363,316 |
+| Nov 2023 | $1,377,403 |
+| Dec 2023 | $1,384,536 |
+| Jan 2024 | $1,387,210 |
+| Feb 2024 | $1,391,540 |
+| Mar 2024 | $1,408,236 |
+| Apr 2024 | $1,436,291 |
+| May 2024 | $1,467,009 |
+| Jun 2024 | $1,487,021 |
+| Jul 2024 | $1,499,432 |
+| Aug 2024 | $1,505,158 |
+| Sep 2024 | $1,510,766 |
+| Oct 2024 | $1,513,964 |
+| Nov 2024 | $1,518,820 |
+| Dec 2024 | $1,523,350 |
+| Jan 2025 | $1,525,200 |
+| Feb 2025 | $1,527,240 |
+| Mar 2025 | $1,526,278 |
+| Apr 2025 | $1,522,187 |
+| May 2025 | $1,509,686 |
+| Jun 2025 | $1,491,351 |
+| Jul 2025 | $1,473,792 |
+| Aug 2025 | $1,458,268 |
+| Sep 2025 | $1,452,306 |
+| Oct 2025 | $1,453,131 |
+| Nov 2025 | $1,459,620 |
+| Dec 2025 | $1,466,232 |
+| Jan 2026 | $1,468,604 |
+| Feb 2026 | $1,468,825 |
+| Mar 2026 | $1,465,597 |
+| Apr 2026 | $1,458,423 |
+| May 2026 | $1,448,266 |
+| Jun 2026 | $1,437,706 |
+| Jul 2026 | $1,431,276 |
+| Aug 2026 | $1,429,725 |
+| Sep 2026 | $1,430,809 |
+| Oct 2026 | $1,431,549 |
+Source note: Zillow Research, ZHVI (mid-tier, smoothed, seasonally adjusted), city of Fremont.View source: Zillow Research: ZHVI and ZORI
+- Zillow home value and rent: Zillow Research figures for Fremont from Zillow's city home values page (data through Sep 30, 2026; sales measures through Aug 31), read Oct 24, 2026. Zillow requires clear attribution.
+- Redfin market snapshot: Redfin housing market pages for Fremont city (Sep 2026) and ZIP codes 94536, 94538, 94539 and 94555 (Aug 2026), read Oct 24, 2026. Redfin's terms for republishing these figures are not yet confirmed.
+- Census QuickFacts profile: Fremont city profile from Census QuickFacts: mostly ACS 2020–2024 5-year survey estimates, with age and race from Census population estimates. Read Oct 24, 2026.
+- Zillow history: Monthly Zillow Home Value Index and Observed Rent Index for Fremont city, Jan 2015 to Sep 2026, from Zillow Research city-level files. Read Oct 24, 2026.
+
+
+---
+
+# Median household income in Fremont, CA  (median-income.html)
+
+Median household income in Fremont, CA, income per person, high earners, poverty and full-time earnings, from the Census. Every figure links to its source.
+
+## Short answer
+About $181,506 a year.
+That is the median household income in Fremont in the Census Bureau’s 2020–2024 American Community Survey (Census ACS): half of Fremont households earn more, half earn less.
+Income per person is lower, $77,049, because a household averages close to three people. 44.8% of households earn $200,000 or more, and 5.2% of residents live below the federal poverty line.
+See all jobs and income data for Fremont →
+
+## The main figures
+- Median household income: **$181,506** — 2020–2024 · Census QuickFacts profile [source](https://www.census.gov/quickfacts/fact/table/fremontcitycalifornia/PST045225)
+- Income per person: **$77,049** — 2020–2024 · Census QuickFacts profile [source](https://www.census.gov/quickfacts/fact/table/fremontcitycalifornia/PST045225)
+- Households earning $200,000 or more: **44.8%** — 2020–2024 · More resident facts [source](https://data.census.gov/table/ACSDT5Y2024.B19001?g=160XX00US0626000)
+- Residents below the poverty line: **5.2%** — 2020–2024 · Census QuickFacts profile [source](https://www.census.gov/quickfacts/fact/table/fremontcitycalifornia/PST045225)
+
+## Earnings of full-time workers
+- Median earnings, men working full time: **$122,523** — 2024 (ACS) · Data USA [source](https://datausa.io/profile/geo/fremont-ca)
+- Median earnings, women working full time: **$79,251** — 2024 (ACS) · Data USA [source](https://datausa.io/profile/geo/fremont-ca)
+Note: Household income adds up everyone in the home; earnings are one worker’s pay. Both are Census survey estimates with a margin of error.
+- Census QuickFacts profile: Fremont city profile from Census QuickFacts: mostly ACS 2020–2024 5-year survey estimates, with age and race from Census population estimates. Read Oct 24, 2026.
+- More resident facts: ACS 2020–2024 measures (age, households, income, housing stock, cost burden, veterans, disability) and County Business Patterns 2023 jobs. Read Oct 24, 2026.
+- Unemployment, wages and jobs: Fremont city unemployment rate (BLS LAUS), jobs located in Fremont vs employed residents (Housing Element/LEHD), city minimum wage, median earnings (ACS 2024), WARN layoffs (EDD), commute shares. Read Oct 24, 2026; unemployment, WARN, minimum wage and Tesla rows re-checked Oct 26, 2026.
+
+
+---
+
+# Unemployment rate in Fremont, CA  (unemployment-rate.html)
+
+The latest unemployment rate in Fremont, CA, compared with Alameda County and California, by month since 2019. Every figure links to its source.
+
+## Short answer
+4.5% in Sep 2026 (preliminary).
+That is 5,309 people out of work and looking, in a labor force of 117,946 (U.S. Bureau of Labor Statistics). A year earlier it was 4.7%.
+The same month, Alameda County was at 4.7% and California at 5.1%. These rates are not seasonally adjusted, so compare a month with the same month a year earlier.
+See all jobs and income data for Fremont →
+
+## How Fremont compares
+
+## Unemployment by month
+
+### Unemployment rate since 2019
+Fremont, Alameda County and California, not seasonally adjusted. Hollow point: preliminary
+| Item | Fremont | Alameda County | California |
+| --- | --- | --- | --- |
+| Jan 2019 | 2.9% | 3.4% | 4.9% |
+| Feb 2019 | 2.6% | 3.0% | 4.4% |
+| Mar 2019 | 2.7% | 3.0% | 4.5% |
+| Apr 2019 | 2.2% | 2.5% | 3.8% |
+| May 2019 | 2.2% | 2.5% | 3.6% |
+| Jun 2019 | 2.6% | 3.0% | 4.2% |
+| Jul 2019 | 2.7% | 3.1% | 4.4% |
+| Aug 2019 | 2.7% | 3.0% | 4.2% |
+| Sep 2019 | 2.4% | 2.6% | 3.7% |
+| Oct 2019 | 2.4% | 2.7% | 3.8% |
+| Nov 2019 | 2.5% | 2.7% | 3.8% |
+| Dec 2019 | 2.3% | 2.5% | 3.9% |
+| Jan 2020 | 2.7% | 3.0% | 4.5% |
+| Feb 2020 | 2.6% | 2.8% | 4.3% |
+| Mar 2020 | 3.8% | 4.2% | 6.3% |
+| Apr 2020 | 11.4% | 14.1% | 15.7% |
+| May 2020 | 10.9% | 13.4% | 15.6% |
+| Jun 2020 | 9.9% | 12.2% | 13.9% |
+| Jul 2020 | 9.1% | 11.4% | 13.6% |
+| Aug 2020 | 7.5% | 9.5% | 11.8% |
+| Sep 2020 | 7.1% | 9.1% | 9.9% |
+| Oct 2020 | 6.2% | 7.9% | 8.8% |
+| Nov 2020 | 5.9% | 7.6% | 8.7% |
+| Dec 2020 | 5.9% | 7.4% | 8.9% |
+| Jan 2021 | 5.9% | 7.3% | 9.1% |
+| Feb 2021 | 5.9% | 7.0% | 8.8% |
+| Mar 2021 | 5.7% | 6.7% | 8.5% |
+| Apr 2021 | 5.5% | 6.6% | 8.3% |
+| May 2021 | 5.0% | 6.0% | 7.6% |
+| Jun 2021 | 5.6% | 6.7% | 8.3% |
+| Jul 2021 | 5.1% | 6.2% | 7.7% |
+| Aug 2021 | 4.9% | 5.9% | 7.3% |
+| Sep 2021 | 4.1% | 4.9% | 6.2% |
+| Oct 2021 | 3.9% | 4.7% | 5.9% |
+| Nov 2021 | 3.5% | 4.2% | 5.4% |
+| Dec 2021 | 3.1% | 3.8% | 5.0% |
+| Jan 2022 | 3.5% | 4.2% | 5.6% |
+| Feb 2022 | 3.2% | 3.7% | 5.0% |
+| Mar 2022 | 2.9% | 3.3% | 4.5% |
+| Apr 2022 | 2.5% | 2.9% | 4.0% |
+| May 2022 | 2.2% | 2.6% | 3.7% |
+| Jun 2022 | 2.7% | 3.2% | 4.2% |
+| Jul 2022 | 2.6% | 3.1% | 4.2% |
+| Aug 2022 | 2.8% | 3.2% | 4.2% |
+| Sep 2022 | 2.5% | 2.9% | 3.8% |
+| Oct 2022 | 2.7% | 3.1% | 4.0% |
+| Nov 2022 | 2.7% | 3.1% | 4.1% |
+| Dec 2022 | 2.5% | 2.9% | 4.0% |
+| Jan 2023 | 3.1% | 3.5% | 4.7% |
+| Feb 2023 | 3.3% | 3.6% | 4.8% |
+| Mar 2023 | 3.3% | 3.5% | 4.7% |
+| Apr 2023 | 3.0% | 3.2% | 4.1% |
+| May 2023 | 3.3% | 3.3% | 4.3% |
+| Jun 2023 | 3.8% | 3.9% | 4.8% |
+| Jul 2023 | 3.9% | 4.0% | 4.8% |
+| Aug 2023 | 4.3% | 4.3% | 5.1% |
+| Sep 2023 | 4.1% | 4.1% | 4.8% |
+| Oct 2023 | 4.1% | 4.3% | 4.9% |
+| Nov 2023 | 3.9% | 4.1% | 4.8% |
+| Dec 2023 | 3.9% | 4.1% | 4.9% |
+| Jan 2024 | 4.3% | 4.4% | 5.4% |
+| Feb 2024 | 4.2% | 4.4% | 5.4% |
+| Mar 2024 | 4.1% | 4.2% | 5.2% |
+| Apr 2024 | 3.8% | 3.9% | 4.8% |
+| May 2024 | 3.8% | 3.8% | 4.7% |
+| Jun 2024 | 4.4% | 4.6% | 5.5% |
+| Jul 2024 | 4.7% | 4.9% | 5.9% |
+| Aug 2024 | 4.7% | 5.0% | 5.8% |
+| Sep 2024 | 4.3% | 4.5% | 5.2% |
+| Oct 2024 | 4.4% | 4.6% | 5.3% |
+| Nov 2024 | 4.3% | 4.6% | 5.3% |
+| Dec 2024 | 4.1% | 4.3% | 5.1% |
+| Jan 2025 | 4.4% | 4.6% | 5.6% |
+| Feb 2025 | 4.3% | 4.6% | 5.6% |
+| Mar 2025 | 4.3% | 4.5% | 5.5% |
+| Apr 2025 | 4.1% | 4.3% | 5.1% |
+| May 2025 | 4.1% | 4.2% | 5.0% |
+| Jun 2025 | 4.6% | 4.8% | 5.6% |
+| Jul 2025 | 4.8% | 5.1% | 5.9% |
+| Aug 2025 | 4.9% | 5.1% | 5.8% |
+| Sep 2025 | 4.7% | 4.9% | 5.6% |
+| Oct 2025 |  |  |  |
+| Nov 2025 | 4.5% | 4.7% | 5.4% |
+| Dec 2025 | 4.1% | 4.4% | 5.1% |
+| Jan 2026 | 4.2% | 4.6% | 5.5% |
+| Feb 2026 | 4.1% | 4.5% | 5.5% |
+| Mar 2026 | 4.0% | 4.3% | 5.2% |
+| Apr 2026 | 3.8% | 4.1% | 5.0% |
+| May 2026 | 3.6% | 3.9% | 4.7% |
+| Jun 2026 | 4.2% | 4.4% | 5.2% |
+| Jul 2026 | 4.4% | 4.7% | 5.3% |
+| Aug 2026 | 4.6% | 4.9% | 5.4% |
+| Sep 2026 | 4.5% | 4.7% | 5.1% |
+Source note: U.S. Bureau of Labor Statistics, Local Area Unemployment Statistics. The gap is October 2025, which BLS never published because of the federal government shutdown.View source: BLS: Local Area Unemployment Statistics, Fremont city View source: BLS: Alameda County View source: BLS: California
+- Unemployment by month: Monthly unemployment rate for Fremont city, Alameda County and California since Jan 2019 (not seasonally adjusted), plus Fremont's labor force and number unemployed, from the U.S. Bureau of Labor Statistics Local Area Unemployment Statistics data API. Fetched by tools/refresh_apis.py.
+
+
+---
+
+# Crime rate in Fremont, CA  (crime-rate.html)
+
+Violent and property crime rates in Fremont, CA, compared with California and the U.S., and reported crimes by year. Every figure links to its source.
+
+## Short answer
+1.9 violent and 22.4 property crimes per 1,000 residents in 2024.
+Fremont police reported 436 violent crimes and 5,233 property crimes that year (California DOJ OpenJustice), against 233,428 residents. Violent crime fell from 475 the year before. Property crime fell from 6,316 the year before.
+Using the FBI’s figures for the same year, Fremont’s violent crime rate was 198.9 per 100,000 residents, below California (478.4) and below the U.S. (363.5). Its property crime rate was 2,424.1, above California (1,992.8) and above the U.S. (1,766.1) (FBI Crime Data Explorer).
+These are crimes reported to police. Not every crime is reported, and the counts don’t say where in the city they happened.
+See all crime and safety data for Fremont →
+
+## The main figures
+- Violent crimes per 1,000 residents: **1.9** — 2024 · CA DOJ crimes ÷ Dept. of Finance population [source](https://openjustice.doj.ca.gov/data)
+- Property crimes per 1,000 residents: **22.4** — 2024 · CA DOJ crimes ÷ Dept. of Finance population [source](https://openjustice.doj.ca.gov/data)
+- Violent crimes reported: **436** — 2024 · California DOJ [source](https://openjustice.doj.ca.gov/data)
+- Property crimes reported: **5,233** — 2024 · California DOJ [source](https://openjustice.doj.ca.gov/data)
+
+## How Fremont compares
+Crimes per 100,000 residents in 2024, from the FBI’s monthly figures added up for the year.
+
+## Crime over time
+
+### Violent crimes by year
+Reported by Fremont police; full years only
+| Item | Violent crimes |
+| --- | --- |
+| 2015 | 337 |
+| 2016 | 420 |
+| 2017 | 431 |
+| 2018 | 502 |
+| 2019 | 400 |
+| 2020 | 407 |
+| 2021 | 469 |
+| 2022 | 465 |
+| 2023 | 475 |
+| 2024 | 436 |
+Source note: California DOJ OpenJustice, Crimes and Clearances.View source: California DOJ OpenJustice: Crimes and Clearances
+
+### Property crimes by year
+Reported by Fremont police; full years only
+| Item | Property crimes |
+| --- | --- |
+| 2015 | 4,371 |
+| 2016 | 4,715 |
+| 2017 | 5,083 |
+| 2018 | 4,687 |
+| 2019 | 4,523 |
+| 2020 | 5,722 |
+| 2021 | 5,674 |
+| 2022 | 6,400 |
+| 2023 | 6,316 |
+| 2024 | 5,233 |
+Source note: California DOJ OpenJustice, Crimes and Clearances. Larceny (theft) makes up most property crime.View source: California DOJ OpenJustice: Crimes and Clearances
+- Reported crime by city: Violent and property crimes by type and year, 2015–2025, for Fremont. California DOJ OpenJustice, Crimes and Clearances file (published July 2026). 2025 is incomplete for Fremont.
+- DOF population estimates: California Department of Finance E-1 estimates for Fremont, Jan 1 2025 (revised) and Jan 1 2026 (provisional). Checked Oct 24, 2026 against DOF's own E-1 2026 press release (May 1, 2026).
+- Crime by month (FBI): Violent and property offenses, clearances and rates per 100,000 residents reported by Fremont Police Department to the FBI, by month since 2019, with California and U.S. rates, from the FBI Crime Data Explorer API (agency CA0010500). No 2021 data (NIBRS transition). Fetched by tools/refresh_apis.py fbi; first read Oct 29, 2026.
+
+
+---
+
+# Best high schools in Fremont, CA  (best-high-schools.html)
+
+Fremont Unified’s high schools ranked: U.S. News state and national ranks, graduation, AP and 11th-grade test results. Every figure links to its source.
+
+## Short answer
+Mission San Jose High, ranked #10 in California.
+In the U.S. News Best High Schools 2026–27 ranking, Mission San Jose High is Fremont’s highest-ranked high school (#98 in the nation), followed by Irvington High (#48 in California). Three of Fremont Unified’s five comprehensive high schools are in the state’s top 50.
+Rankings weigh test results, graduation and college-level coursework. Which school a student attends depends on their home address, so check the district’s school locator before you choose a home.
+See all school data for Fremont →
+
+## Every Fremont Unified high school
+
+### 11th-grade test results by high school
+Share meeting the state standard, 2025–26
+| Item | English | Math |
+| --- | --- | --- |
+| Mission San Jose | 85.3% | 83.0% |
+| Irvington | 86.0% | 75.1% |
+| American | 88.6% | 77.4% |
+| Washington | 69.6% | 54.1% |
+| John F. Kennedy | 58.1% | 32.4% |
+| Fremont Unified, all 11th graders | 77.5% | 65.2% |
+| California, all 11th graders | 57.4% | 31.9% |
+Source note: CAASPP Smarter Balanced results, grade 11, 2025–26. The last two rows are the district-wide and statewide figures for comparison.View source: U.S. News: Best High Schools, Fremont Unified
+
+### Rankings and results
+Sorted by California rank; lower is better
+| School | California rank | U.S. rank | Students | Graduation | Passed an AP exam | English, 11th grade | Math, 11th grade |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Mission San Jose | #10 | #98 | 1,740 | 95% | 88% | 85.3% | 83.0% [source](https://www.usnews.com/education/best-high-schools/california/districts/fremont-unified-school-district-111898) |
+| Irvington | #48 | #329 | 2,141 | 96% | 66% | 86.0% | 75.1% [source](https://www.usnews.com/education/best-high-schools/california/districts/fremont-unified-school-district-111898) |
+| American | #49 | #336 | 2,694 | 96% | 65% | 88.6% | 77.4% [source](https://www.usnews.com/education/best-high-schools/california/districts/fremont-unified-school-district-111898) |
+| Washington | #363 | #2,210 | 1,964 | 92% | 38% | 69.6% | 54.1% [source](https://www.usnews.com/education/best-high-schools/california/districts/fremont-unified-school-district-111898) |
+| John F. Kennedy | #779 | #5,597 | 1,308 | 94% | 30% | 58.1% | 32.4% [source](https://www.usnews.com/education/best-high-schools/california/districts/fremont-unified-school-district-111898) |
+Source note: U.S. News & World Report, Best High Schools 2026–27 (ranks, graduation, AP). Students are 2025–26 California Department of Education enrollment. English and math are the share of 11th graders meeting the state standard on the 2025–26 CAASPP tests.View source: U.S. News: Best High Schools, Fremont Unified
+- High school rankings: Fremont Unified's five comprehensive high schools: U.S. News Best High Schools 2026–27 ranks and stats (prior-year ranks from FUSD's Aug 2025 release), plus CAASPP 2025–26 grade 11 results with district and state benchmarks. Read Oct 24, 2026.
+
+
+---
+
+# Weather in Fremont, CA by month  (weather.html)
+
+Typical highs, lows and rain in Fremont, CA for each month, from NOAA’s 1991–2020 climate normals. Every figure links to its source.
+
+## Short answer
+Mild all year: highs from 58.4°F to 78.3°F.
+The warmest month is September, with a typical daily high of 78.3°F. The coldest nights come in December, with a typical low of 42.5°F (NOAA 1991–2020 climate normals).
+About 15.9 inches of rain fall in a typical year, 91% of it from November through April. February is the wettest month, with 3.17 inches.
+See parks, trails and outdoor data for Fremont →
+
+## Month by month
+
+### Typical daily high and low temperature (°F)
+| Item | Daily high | Daily low |
+| --- | --- | --- |
+| Jan | 59 | 43 |
+| Feb | 61 | 44 |
+| Mar | 65 | 46 |
+| Apr | 68 | 48 |
+| May | 71 | 52 |
+| Jun | 75 | 55 |
+| Jul | 78 | 57 |
+| Aug | 78 | 57 |
+| Sep | 78 | 56 |
+| Oct | 73 | 52 |
+| Nov | 65 | 46 |
+| Dec | 58 | 43 |
+Source note: NOAA 1991–2020 climate normals, Fremont station.View source: NOAA NCEI: 1991–2020 climate normals
+
+### Rain by month (inches)
+| Item | Precipitation, inches |
+| --- | --- |
+| Jan | 3.0 |
+| Feb | 3.2 |
+| Mar | 2.5 |
+| Apr | 1.2 |
+| May | 0.5 |
+| Jun | 0.2 |
+| Jul | 0.0 |
+| Aug | 0.0 |
+| Sep | 0.1 |
+| Oct | 0.7 |
+| Nov | 1.6 |
+| Dec | 3.0 |
+Source note: NOAA 1991–2020 climate normals, Fremont station.View source: NOAA NCEI: 1991–2020 climate normals
+
+### Typical weather by month
+Averages for 1991–2020
+| Month | Daily high (°F) | Daily low (°F) | Rain (inches) |
+| --- | --- | --- | --- |
+| Jan | 58.6 | 42.6 | 3.00 [source](https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00043244&format=json&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-PRCP-NORMAL) |
+| Feb | 61.4 | 44.4 | 3.17 [source](https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00043244&format=json&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-PRCP-NORMAL) |
+| Mar | 65.1 | 46.4 | 2.52 [source](https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00043244&format=json&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-PRCP-NORMAL) |
+| Apr | 67.7 | 48.3 | 1.22 [source](https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00043244&format=json&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-PRCP-NORMAL) |
+| May | 71.1 | 51.9 | 0.50 [source](https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00043244&format=json&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-PRCP-NORMAL) |
+| Jun | 75.3 | 54.7 | 0.16 [source](https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00043244&format=json&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-PRCP-NORMAL) |
+| Jul | 77.9 | 56.8 | 0.00 [source](https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00043244&format=json&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-PRCP-NORMAL) |
+| Aug | 78.2 | 57.1 | 0.02 [source](https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00043244&format=json&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-PRCP-NORMAL) |
+| Sep | 78.3 | 56.0 | 0.10 [source](https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00043244&format=json&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-PRCP-NORMAL) |
+| Oct | 73.3 | 52.0 | 0.69 [source](https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00043244&format=json&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-PRCP-NORMAL) |
+| Nov | 64.6 | 46.2 | 1.59 [source](https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00043244&format=json&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-PRCP-NORMAL) |
+| Dec | 58.4 | 42.5 | 2.97 [source](https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00043244&format=json&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-PRCP-NORMAL) |
+Source note: NOAA 1991–2020 climate normals, Fremont station.View source: NOAA NCEI: 1991–2020 climate normals
+- Weather by month: NOAA 1991–2020 climate normals for the Fremont station: average high, low and rainfall by month. Read Oct 24, 2026.
 
 
 ---

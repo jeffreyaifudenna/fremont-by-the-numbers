@@ -36,7 +36,7 @@ FBN.page({
           { ds: 'redfin_market', id: 'Fremont', key: 'geo', label: 'Median sale price (Redfin)', value: redfin.median_sale_price, format: 'usd', icon: 'home', color: 2, meta: redfin.period + ' · Redfin', note: redfin.yoy_price_pct !== undefined ? (redfin.yoy_price_pct > 0 ? '+' : '') + redfin.yoy_price_pct + '% vs a year ago' : '' },
           { ds: 'people_more', id: 'rent_burden', label: 'Renters paying 30%+ of income on rent', icon: 'users', color: 4, showNote: true }
         ],
-        html: '<p class="note"><a href="average-rent.html">Short answer: average rent in Fremont, CA →</a></p>',
+        html: '<p class="note">Short answers: <a href="average-rent.html">Average rent in Fremont, CA</a> · <a href="home-prices.html">Home prices in Fremont, CA</a></p>',
         notes: ['Zillow figures are modeled indexes of the middle tier of homes and rentals; Census figures are survey medians across everyone who already lives here, so they run lower than asking rents.']
       },
       {

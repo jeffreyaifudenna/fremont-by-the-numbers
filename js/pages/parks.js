@@ -13,6 +13,7 @@ FBN.page({
     const parkscore = row('city_rankings', 'parkscore') || {};
     s.push({
       title: 'Parks at a glance',
+      html: '<p class="note">Short answers: <a href="weather.html">Weather in Fremont, CA by month</a></p>',
       cards: [
         { ds: 'parks_summary', id: 'city_parks', label: 'City parks', icon: 'tree', color: 3 },
         { ds: 'parks_summary', id: 'city_acres', label: 'Acres of city parkland', icon: 'map', color: 3 },

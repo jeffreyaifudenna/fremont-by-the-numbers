@@ -16,6 +16,7 @@ FBN.page({
     return [
       {
         title: 'Headline numbers',
+        html: '<p class="note">Short answers: <a href="unemployment-rate.html">Unemployment rate in Fremont, CA</a> · <a href="median-income.html">Median household income in Fremont, CA</a></p>',
         cards: [
           { ds: 'jobs_more', id: 'fremont_unemployment_rate_latest', label: 'Fremont unemployment rate', icon: 'percent', color: 2, note: 'A year earlier: ' + FBN.fmt((row('jobs_more', 'fremont_unemployment_rate_year_ago') || {}).value, 'pct1') + '. Not seasonally adjusted.' },
           { ds: 'census_profile', id: 'mhi', label: 'Median household income', icon: 'dollar', color: 1 },
