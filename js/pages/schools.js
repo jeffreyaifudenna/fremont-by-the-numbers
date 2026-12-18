@@ -117,7 +117,7 @@ FBN.page({
             return (lv[a.level] - lv[b.level]) || ((b.ela || 0) - (a.ela || 0));
           },
           columns: [
-            { key: 'full_name', label: 'School' },
+            { key: r => '<a href="' + r.full_name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '.html">' + FBN.esc(r.full_name) + '</a>', label: 'School', html: true, num: false },
             { key: 'grades', label: 'Grades' },
             { key: 'enrollment', label: 'Students', format: 'int' },
             { key: 'ela', label: 'English', format: 'pct1' },

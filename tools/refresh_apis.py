@@ -38,6 +38,8 @@ Sources, and what each one writes
         resident_industries, rent_by_bedroom and the four insurance rows of health_access. With the same
         survey years as the site it reproduces the stored numbers (a check on the mapping); when a new ACS
         year is published it updates them and lists what to edit by hand. Skipped when there is no key.
+  zcta  Same Census API and key. Writes data/zip_profile.json: ACS 5-year profile figures for Fremont's
+        four ZIP codes (94536, 94538, 94539, 94555) and the whole city, for the ZIP code pages.
 
 Normally run once a month by tools/refresh_monthly.py, together with refresh_zillow.py.
 
@@ -490,6 +492,46 @@ def census(site):
     return out
 
 
+# ---------- ZCTA: the same ACS 5-year profile figures for each Fremont ZIP code (ZIP Code Tabulation Area) ----------
+ZCTAS = ["94536", "94538", "94539", "94555"]
+ZIP_VARS = {   # field -> ACS 5-year profile variable
+    "population": "DP05_0001E", "median_age": "DP05_0018E", "households": "DP02_0001E", "pph": "DP02_0016E",
+    "mhi": "DP03_0062E", "pci": "DP03_0088E", "inc_200k": "DP03_0061PE", "poverty": "DP03_0128PE",
+    "owner_rate": "DP04_0046PE", "med_value": "DP04_0089E", "med_rent": "DP04_0134E",
+    "ba_plus": "DP02_0068PE", "foreign_born": "DP02_0094PE", "commute": "DP03_0025E",
+}
+TOPCODED = ["mhi", "med_value", "med_rent"]   # medians the Census caps ("2,000,000+"); their annotation variable (..EA) says so
+
+
+def zcta(site):
+    """Writes data/zip_profile.json: one row per ZIP plus one for the whole city, same survey and variables."""
+    key = census_key()
+    if not key:
+        print("  skipped: no Census API key (set CENSUS_API_KEY, or put the key in tools/census_key.txt).")
+        return []
+    y5 = acs_latest("acs5", key)
+    names = list(ZIP_VARS.values()) + [ZIP_VARS[k] + "A" for k in TOPCODED]
+    geos = [("zip code tabulation area:" + ",".join(ZCTAS)).replace(" ", "%20"), ACS_PLACE.replace("for=", "", 1)]
+    rows = []
+    for g in geos:
+        url = "https://api.census.gov/data/%d/acs/acs5/profile?get=%s&for=%s&key=%s" % (y5, ",".join(names), g, key)
+        got = fetch_json(url)   # never print the URL: it holds the key
+        head = got[0]
+        for vals in got[1:]:
+            r = dict(zip(head, vals))
+            z = r.get("zip code tabulation area")
+            row = {"id": z or "Fremont", "geo": ("ZIP " + z) if z else "City of Fremont"}
+            for f, v in ZIP_VARS.items():
+                x = num(r.get(v))
+                row[f] = None if x is None else (round(x, 1) if v.endswith("PE") or f in ("median_age", "pph", "commute") else n_(x))
+            row["capped"] = [f for f in TOPCODED if r.get(ZIP_VARS[f] + "A") not in (None, "", "null")] or None
+            row["period"] = "%d\u2013%d" % (y5 - 4, y5)
+            rows.append(row)
+    rows.sort(key=lambda r: (r["id"] != "Fremont", r["id"]))
+    print("  ACS 5-year %d\u2013%d, %d ZIP codes" % (y5 - 4, y5, len(rows) - 1))
+    return [("zip_profile", rows)]
+
+
 # ---------- files ----------
 def path(site, ds):
     return os.path.join(site, "data", ds + ".json")
@@ -829,7 +871,7 @@ def nursing_homes():
 
 
 SOURCES = {"bls": bls, "fred": fred, "ccrs": ccrs, "usgs": usgs, "cms": cms, "census": census,
-           "bps": bps, "fbi": fbi, "water": water, "hcd": hcd, "cdtfa": cdtfa, "usdm": usdm}
+           "bps": bps, "fbi": fbi, "water": water, "hcd": hcd, "cdtfa": cdtfa, "usdm": usdm, "zcta": zcta}
 
 
 def main():

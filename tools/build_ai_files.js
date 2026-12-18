@@ -32,6 +32,15 @@ const PAGES = [
   { file: 'weather', label: 'Weather', title: 'Weather in Fremont, CA by month', type: 'WebPage', seo: 'Weather in Fremont, CA by Month', desc: 'Typical highs, lows and rain in Fremont, CA for each month, from NOAA’s 1991–2020 climate normals.' + SRC },
   { file: 'sources', label: 'About & Sources', title: 'About, Sources & Methodology', type: 'AboutPage', seo: 'About, Sources & Methodology', desc: 'Why FremontCaByTheNumbers.com exists (fair, free access to public data), plus its methods, limits, datasets and every source page.' }
 ];
+// Generated pages: one per school (js/pages/school.js) and one per ZIP code (js/pages/zip.js), placed before About & Sources.
+// script: the page spec to load (default: file); attrs: extra attributes on its script tag; parent: the middle breadcrumb.
+const slug = n => String(n).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const GENERATED = JSON.parse(fs.readFileSync(path.join(SITE, 'data/school_list.json'), 'utf8')).map(s => ({
+  file: slug(s.full_name), label: s.full_name, title: s.full_name, type: 'WebPage', script: 'school', attrs: ' data-school="' + s.full_name.replace(/"/g, '&quot;') + '"', parent: { name: 'Schools', file: 'schools' },
+  seo: s.full_name + ', Fremont, CA: Test Scores & Enrollment',
+  desc: s.full_name + ' in Fremont, CA (grades ' + s.grades + '): 2025–26 test results, enrollment, attendance and how it compares with Fremont Unified.' + SRC
+}));
+PAGES.splice(PAGES.findIndex(p => p.file === 'sources'), 0, ...GENERATED);
 // One hash of css/, js/ and data/: asset URLs carry ?v=<hash>, so browsers can cache them for good (vercel.json)
 // and a rebuild after any change hands out new URLs.
 const VER = (() => {
@@ -63,7 +72,7 @@ function head(p, extra) {
     '<script>(function(){var t;try{t=localStorage.getItem(\'fbn-theme\');}catch(e){}if(!t&&window.matchMedia&&matchMedia(\'(prefers-color-scheme: dark)\').matches)t=\'dark\';if(t)document.documentElement.setAttribute(\'data-theme\',t);})();</script>\n' +
     '<link rel="stylesheet" href="css/tokens.css?v=' + VER + '">\n<link rel="stylesheet" href="css/site.css?v=' + VER + '">\n<link rel="icon" href="favicon.svg" type="image/svg+xml">\n' +
     // Deferred: they download while the page parses and run after it, so the pre-rendered page paints without waiting on them.
-    '<script defer src="js/charts.js?v=' + VER + '"></script>\n<script defer src="js/fbn.js?v=' + VER + '" data-v="' + VER + '"></script>\n<script defer src="js/pages/' + p.file + '.js?v=' + VER + '"></script>\n' + (extra || '') + ANALYTICS;
+    '<script defer src="js/charts.js?v=' + VER + '"></script>\n<script defer src="js/fbn.js?v=' + VER + '" data-v="' + VER + '"></script>\n<script defer src="js/pages/' + (p.script || p.file) + '.js?v=' + VER + '"' + (p.attrs || '') + '></script>\n' + (extra || '') + ANALYTICS;
 }
 function shell(p, bodyHtml, jsonld) {
   const ld = jsonld ? '<script type="application/ld+json">' + JSON.stringify(jsonld).replace(/</g, '\\u003c') + '</script>\n' : '';
@@ -149,7 +158,8 @@ function shell(p, bodyHtml, jsonld) {
     else if (main['@type'] === 'Dataset') { main.includedInDataCatalog = { '@type': 'DataCatalog', name: NAME, url: ORIGIN + '/' }; main.license = 'https://creativecommons.org/licenses/by/4.0/'; }
     else main.isPartOf = { '@id': ORIGIN + '/#website' };
     const graph = p.type === 'WebSite' ? [main] : [site, main, { '@type': 'BreadcrumbList', itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Overview', item: ORIGIN + '/' }, { '@type': 'ListItem', position: 2, name: p.label, item: pageUrl(p) }] }];
+      { '@type': 'ListItem', position: 1, name: 'Overview', item: ORIGIN + '/' }].concat(p.parent ? [{ '@type': 'ListItem', position: 2, name: p.parent.name, item: pageUrl(p.parent) }] : [],
+      [{ '@type': 'ListItem', position: p.parent ? 3 : 2, name: p.label, item: pageUrl(p) }]) }];
     const ld = { '@context': 'https://schema.org', '@graph': graph };
     let body = r.body.replace(/<main([^>]*)>/, '<main$1 id="main">');
     if (p.file === 'index') { body = body; }
