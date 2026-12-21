@@ -1,6 +1,8 @@
 /* Question page: "Average rent in Fremont, CA". A short answer first, then the figures behind it. */
 FBN.page({
   key: 'average-rent',
+  nav: 'rent',
+  quick: true,
   kicker: 'Question',
   title: 'Average rent in Fremont, CA',
   uses: ['zillow_history'],

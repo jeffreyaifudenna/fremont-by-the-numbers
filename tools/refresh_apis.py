@@ -38,8 +38,8 @@ Sources, and what each one writes
         resident_industries, rent_by_bedroom and the four insurance rows of health_access. With the same
         survey years as the site it reproduces the stored numbers (a check on the mapping); when a new ACS
         year is published it updates them and lists what to edit by hand. Skipped when there is no key.
-  zcta  Same Census API and key. Writes data/zip_profile.json: ACS 5-year profile figures for Fremont's
-        four ZIP codes (94536, 94538, 94539, 94555) and the whole city, for the ZIP code pages.
+  zcta  U.S. Census Bureau ACS 5-year bulk files (www2.census.gov, no key). Writes data/zip_profile.json for the ZIP
+        code pages: Fremont and ZIPs 94536, 94538, 94539, 94555, in the same survey years as census_profile.
 
 Normally run once a month by tools/refresh_monthly.py, together with refresh_zillow.py.
 
@@ -492,43 +492,59 @@ def census(site):
     return out
 
 
-# ---------- ZCTA: the same ACS 5-year profile figures for each Fremont ZIP code (ZIP Code Tabulation Area) ----------
-ZCTAS = ["94536", "94538", "94539", "94555"]
-ZIP_VARS = {   # field -> ACS 5-year profile variable
-    "population": "DP05_0001E", "median_age": "DP05_0018E", "households": "DP02_0001E", "pph": "DP02_0016E",
-    "mhi": "DP03_0062E", "pci": "DP03_0088E", "inc_200k": "DP03_0061PE", "poverty": "DP03_0128PE",
-    "owner_rate": "DP04_0046PE", "med_value": "DP04_0089E", "med_rent": "DP04_0134E",
-    "ba_plus": "DP02_0068PE", "foreign_born": "DP02_0094PE", "commute": "DP03_0025E",
-}
-TOPCODED = ["mhi", "med_value", "med_rent"]   # medians the Census caps ("2,000,000+"); their annotation variable (..EA) says so
+# ---------- ZCTA: ACS 5-year figures for each Fremont ZIP code, from the Census Bureau's open bulk files (no key) ----------
+ZCTA_URL = "https://www2.census.gov/programs-surveys/acs/summary_file/%d/table-based-SF/data/5YRData/acsdt5y%d-%s.dat"
+ZCTA_GEOS = {"1600000US0626000": "Fremont", "860Z200US94536": "94536", "860Z200US94538": "94538", "860Z200US94539": "94539", "860Z200US94555": "94555"}
+ZCTA_TABLES = ["b01003", "b01002", "b19013", "b19301", "b19001", "b25003", "b25010", "b25077", "b25064", "b15003", "b05002", "c17002"]
+ZCTA_CAPS = {"med_value": 2000001, "med_rent": 3501, "mhi": 250001}   # how the Census writes "2,000,000+", "3,500+", "250,000+"
+
+# Named districts whose USGS Geographic Names point falls inside each ZIP area (checked against Census TIGERweb, Dec 21, 2026)
+GNIS_URL = "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/%d"
+ZCTA_DISTRICTS = {"94536": [["Centerville", 1658251], ["Niles", 1659230]], "94538": [["Irvington", 1658839]], "94539": [["Mission San Jose", 228844], ["Warm Springs", 1660128]]}
+
+
+def zcta_table(year, table):
+    """The rows for Fremont and its ZIP codes from one bulk file (20-90 MB), read as a stream so nothing is stored."""
+    out, head = {}, None
+    req = urllib.request.Request(ZCTA_URL % (year, year, table), headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=120) as f:
+        for line in f:
+            if head is None:
+                head = line.decode("ascii").strip().split("|")
+                continue
+            geo = line[:line.index(b"|")].decode("ascii")
+            if geo in ZCTA_GEOS:
+                out[ZCTA_GEOS[geo]] = dict(zip(head, line.decode("ascii").strip().split("|")))
+    return out
 
 
 def zcta(site):
-    """Writes data/zip_profile.json: one row per ZIP plus one for the whole city, same survey and variables."""
-    key = census_key()
-    if not key:
-        print("  skipped: no Census API key (set CENSUS_API_KEY, or put the key in tools/census_key.txt).")
-        return []
-    y5 = acs_latest("acs5", key)
-    names = list(ZIP_VARS.values()) + [ZIP_VARS[k] + "A" for k in TOPCODED]
-    geos = [("zip code tabulation area:" + ",".join(ZCTAS)).replace(" ", "%20"), ACS_PLACE.replace("for=", "", 1)]
+    """data/zip_profile.json: one row for the city and one per ZIP code. Uses the same ACS years as census_profile, so the
+    ZIP pages always match the rest of the site; when those years are already stored it downloads nothing."""
+    from concurrent.futures import ThreadPoolExecutor
+    period = next(r["period"] for r in load(site, "census_profile") if r["id"] == "mhi")
+    year = int(period[-4:])
+    old = load(site, "zip_profile")
+    if old and all(r["period"] == period for r in old):
+        print("  ACS %s already stored; nothing to download." % period)
+        return [("zip_profile", old)]
+    with ThreadPoolExecutor(4) as pool:
+        got = dict(zip(ZCTA_TABLES, pool.map(lambda t: zcta_table(year, t), ZCTA_TABLES)))
     rows = []
-    for g in geos:
-        url = "https://api.census.gov/data/%d/acs/acs5/profile?get=%s&for=%s&key=%s" % (y5, ",".join(names), g, key)
-        got = fetch_json(url)   # never print the URL: it holds the key
-        head = got[0]
-        for vals in got[1:]:
-            r = dict(zip(head, vals))
-            z = r.get("zip code tabulation area")
-            row = {"id": z or "Fremont", "geo": ("ZIP " + z) if z else "City of Fremont"}
-            for f, v in ZIP_VARS.items():
-                x = num(r.get(v))
-                row[f] = None if x is None else (round(x, 1) if v.endswith("PE") or f in ("median_age", "pph", "commute") else n_(x))
-            row["capped"] = [f for f in TOPCODED if r.get(ZIP_VARS[f] + "A") not in (None, "", "null")] or None
-            row["period"] = "%d\u2013%d" % (y5 - 4, y5)
-            rows.append(row)
-    rows.sort(key=lambda r: (r["id"] != "Fremont", r["id"]))
-    print("  ACS 5-year %d\u2013%d, %d ZIP codes" % (y5 - 4, y5, len(rows) - 1))
+    for g in ZCTA_GEOS.values():
+        v = lambda t, n: num(got[t][g]["%s_E%03d" % (t.upper(), n)])
+        r = {"id": g, "population": n_(v("b01003", 1)), "median_age": v("b01002", 1), "mhi": n_(v("b19013", 1)),
+             "mhi_moe": n_(num(got["b19013"][g]["B19013_M001"])), "pci": n_(v("b19301", 1)),
+             "inc_200k": pct(v("b19001", 17), v("b19001", 1)), "poverty": pct(v("c17002", 2) + v("c17002", 3), v("c17002", 1)),
+             "households": n_(v("b25003", 1)), "owner_rate": pct(v("b25003", 2), v("b25003", 1)), "pph": v("b25010", 1),
+             "med_value": n_(v("b25077", 1)), "med_rent": n_(v("b25064", 1)),
+             "ba_plus": pct(sum(v("b15003", n) for n in range(22, 26)), v("b15003", 1)), "foreign_born": pct(v("b05002", 13), v("b05002", 1))}
+        r["capped"] = [f for f, top in ZCTA_CAPS.items() if r[f] == top]
+        for f in r["capped"]:
+            r[f] -= 1
+        r["districts"] = [{"name": n, "url": GNIS_URL % i} for n, i in ZCTA_DISTRICTS.get(g, [])]
+        r["period"] = period
+        rows.append(r)
     return [("zip_profile", rows)]
 
 

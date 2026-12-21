@@ -154,6 +154,12 @@
    "method": "download",
    "next_check": "Dec 2026"
   },
+  "zip_profile": {
+   "cadence": "annual",
+   "typical_release": "ACS 5-year, December",
+   "method": "api",
+   "next_check": "with census_profile"
+  },
   "commute_modes": {
    "cadence": "annual",
    "typical_release": "ACS 5-year, December",

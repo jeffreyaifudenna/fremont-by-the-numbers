@@ -1,6 +1,8 @@
 /* Question page: "Unemployment rate in Fremont, CA". A short answer first, then the figures behind it. */
 FBN.page({
   key: 'unemployment-rate',
+  nav: 'jobs',
+  quick: true,
   kicker: 'Question',
   title: 'Unemployment rate in Fremont, CA',
   sections: function (data, row) {

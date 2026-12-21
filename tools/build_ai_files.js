@@ -32,15 +32,34 @@ const PAGES = [
   { file: 'weather', label: 'Weather', title: 'Weather in Fremont, CA by month', type: 'WebPage', seo: 'Weather in Fremont, CA by Month', desc: 'Typical highs, lows and rain in Fremont, CA for each month, from NOAA’s 1991–2020 climate normals.' + SRC },
   { file: 'sources', label: 'About & Sources', title: 'About, Sources & Methodology', type: 'AboutPage', seo: 'About, Sources & Methodology', desc: 'Why FremontCaByTheNumbers.com exists (fair, free access to public data), plus its methods, limits, datasets and every source page.' }
 ];
-// Generated pages: one per school (js/pages/school.js) and one per ZIP code (js/pages/zip.js), placed before About & Sources.
-// script: the page spec to load (default: file); attrs: extra attributes on its script tag; parent: the middle breadcrumb.
-const slug = n => String(n).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const GENERATED = JSON.parse(fs.readFileSync(path.join(SITE, 'data/school_list.json'), 'utf8')).map(s => ({
-  file: slug(s.full_name), label: s.full_name, title: s.full_name, type: 'WebPage', script: 'school', attrs: ' data-school="' + s.full_name.replace(/"/g, '&quot;') + '"', parent: { name: 'Schools', file: 'schools' },
-  seo: s.full_name + ', Fremont, CA: Test Scores & Enrollment',
-  desc: s.full_name + ' in Fremont, CA (grades ' + s.grades + '): 2025–26 test results, enrollment, attendance and how it compares with Fremont Unified.' + SRC
+// Generated pages, placed before About & Sources: one per school (js/pages/school.js) and one per ZIP code (js/pages/zip.js).
+// script: the page spec to load (default: file); attrs: extra attributes on its script tag; parent: the middle breadcrumb; about: JSON-LD for the subject.
+const read = ds => JSON.parse(fs.readFileSync(path.join(SITE, 'data', ds + '.json'), 'utf8'));
+const usd = n => '$' + Number(n).toLocaleString('en-US'), int = n => Number(n).toLocaleString('en-US'), pct = n => (Math.round(n * 10) / 10).toFixed(1) + '%';
+const slug = n => String(n).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');   // same rule as schoolLink() in js/fbn.js
+const SCHOOLS = read('school_list').map(s => ({
+  file: slug(s.full_name), label: s.full_name + ' School', type: 'WebPage', script: 'school', attrs: ' data-school="' + s.full_name + '"', parent: { name: 'Schools', file: 'schools' },
+  seo: s.full_name + ' School, Fremont: ' + (s.ela != null ? 'Test Scores' : 'Enrollment & Data'),
+  desc: (s.ela != null ? pct(s.ela) + ' of students meet the English standard and ' + pct(s.math) + ' math at ' : '') + s.full_name + ' School in Fremont, CA' + (s.ela != null ? '. ' : ': ') + int(s.enrollment) + ' students, grades ' + s.grades + '. Sources linked.',
+  about: { '@type': { Elementary: 'ElementarySchool', Middle: 'MiddleSchool', High: 'HighSchool' }[s.level], name: s.full_name + ' School', address: { '@type': 'PostalAddress', streetAddress: s.address, addressLocality: 'Fremont', addressRegion: 'CA', postalCode: s.zip, addressCountry: 'US' } }
 }));
-PAGES.splice(PAGES.findIndex(p => p.file === 'sources'), 0, ...GENERATED);
+const ZIPS = read('zip_profile').filter(z => z.id !== 'Fremont').map(z => ({
+  file: 'zip-' + z.id, label: 'ZIP code ' + z.id, title: 'ZIP code ' + z.id + ', Fremont, CA', type: 'WebPage', script: 'zip', attrs: ' data-zip="' + z.id + '"', parent: { name: 'City Data', file: 'city' },
+  seo: z.id + ' ZIP Code, Fremont, CA' + (z.districts.length ? ': ' + z.districts.map(d => d.name).join(' & ') : ': Income, Homes & Schools'),
+  desc: 'ZIP code ' + z.id + ' in Fremont, CA: ' + int(z.population) + ' people, median household income ' + usd(z.mhi) + ', home value ' + usd(z.med_value) + ', plus rent and schools.',
+  about: { '@type': 'Place', name: 'Fremont, CA ' + z.id, address: { '@type': 'PostalAddress', addressLocality: 'Fremont', addressRegion: 'CA', postalCode: z.id, addressCountry: 'US' } }
+}));
+PAGES.splice(PAGES.findIndex(p => p.file === 'sources'), 0, ...ZIPS, ...SCHOOLS);
+// Question pages lead their search description with the current figure, read from the data so a refresh updates it.
+const pick = (ds, id, key) => read(ds).find(r => r[key || 'id'] === id), last = ds => read(ds).slice(-1)[0];
+const LIVE = {
+  'average-rent': () => 'Typical asking rent in Fremont, CA is ' + usd(pick('zillow_market', 'zori').value) + ' a month. See the Census median, rent by bedroom count and the trend since 2015.',
+  'population': () => 'About ' + int(last('dof_population').population) + ' people live in Fremont, CA. See the latest state estimate, the 2020 Census count and growth since 1960.',
+  'home-prices': () => 'A typical Fremont, CA home is worth ' + usd(pick('zillow_market', 'zhvi').value) + '. See the median sale price, prices by ZIP code and the trend since 2015.',
+  'median-income': () => 'Median household income in Fremont, CA is ' + usd(pick('census_profile', 'mhi').value) + '. See income per person, high earners, poverty and full-time pay.',
+  'unemployment-rate': () => { const u = read('unemployment_monthly').filter(r => r.fremont != null).pop(); return 'Fremont, CA unemployment was ' + pct(u.fremont) + ' in ' + u.label + '. Compare Alameda County and California by month since 2019.'; }
+};
+PAGES.forEach(p => { if (LIVE[p.file]) p.desc = LIVE[p.file](); });
 // One hash of css/, js/ and data/: asset URLs carry ?v=<hash>, so browsers can cache them for good (vercel.json)
 // and a rebuild after any change hands out new URLs.
 const VER = (() => {
@@ -53,7 +72,8 @@ const VER = (() => {
 })();
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const pageTitle = p => p.title || p.label;
-const fullTitle = p => p.file === 'index' ? p.seo : p.seo + ' · ' + NAME;
+// Search results cut titles at about 60 characters and show the site name on their own line, so long titles go without it.
+const fullTitle = p => p.file === 'index' || (p.seo + ' · ' + NAME).length > 65 ? p.seo : p.seo + ' · ' + NAME;
 const pageUrl = p => ORIGIN + '/' + (p.file === 'index' ? '' : p.file + '.html');
 
 // Vercel Web Analytics for plain HTML sites (no npm package needed). Only reports on Vercel with Web Analytics enabled.
@@ -83,6 +103,14 @@ function shell(p, bodyHtml, jsonld) {
   return '<!doctype html>\n<html lang="en">\n<head>\n' + head(p, ld) + '</head>\n<body>\n' + (bodyHtml ? bodyHtml : '<main></main>') + '\n</body>\n</html>\n';
 }
 
+// Sitemap dates: a page keeps its old date unless its visible content (text and links) changed since the last build.
+const content = html => ((html.match(/<main[\s\S]*<\/main>/) || [''])[0]).replace(/<svg[\s\S]*?<\/svg>/g, '').replace(/<p class="last-checked">.*?<\/p>/g, '').replace(/ (class|id|style|title)="[^"]*"/g, '').replace(/\s+/g, ' ');
+const readIf = f => fs.existsSync(path.join(SITE, f)) ? fs.readFileSync(path.join(SITE, f), 'utf8') : '';
+const oldMap = readIf('sitemap.xml');
+const before = Object.fromEntries(PAGES.map(p => [p.file, content(readIf(p.file + '.html'))]));
+const oldDate = p => (oldMap.split('<loc>' + pageUrl(p) + '</loc><lastmod>')[1] || '').slice(0, 10);
+const CHECKED = new Date((readIf('js/fbn.js').match(/updated: '([^']+)'/) || [])[1] + ' 12:00 UTC').toISOString().slice(0, 10);   // SITE.updated: when the figures were last checked
+
 (async () => {
   // 1. plain shells
   PAGES.forEach(p => fs.writeFileSync(path.join(SITE, p.file + '.html'), shell(p, null, null)));
@@ -92,7 +120,8 @@ function shell(p, bodyHtml, jsonld) {
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
   const results = {};
   try {
-    for (const p of PAGES) {
+    const queue = PAGES.slice();
+    await Promise.all(Array.from({ length: 5 }, async () => { for (let p; (p = queue.shift());) {
       const pg = await ctx.newPage();
       const errs = []; pg.on('pageerror', e => errs.push(e.message));
       await pg.goto('http://127.0.0.1:8767/' + p.file + '.html'); await pg.waitForSelector('main .section, main .prose, main .about-box', { timeout: 8000 }).catch(() => {}); await pg.waitForTimeout(600);
@@ -143,17 +172,19 @@ function shell(p, bodyHtml, jsonld) {
       });
       r.errs = errs; results[p.file] = r; await pg.close();
       if (errs.length) console.log('PAGE ERRORS', p.file, errs);
-    }
+    } }));
   } finally { await browser.close(); srv.kill(); }
 
   // 2. final shells
   PAGES.forEach(p => {
     const r = results[p.file];
+    p.modified = oldDate(p) && content('<main>' + r.body.split(/<main[^>]*>/)[1]) === before[p.file].replace(/^<main[^>]*>/, '<main>') ? oldDate(p) : MODIFIED;
     const site = { '@type': 'WebSite', '@id': ORIGIN + '/#website', name: NAME, alternateName: 'Fremont by the Numbers', url: ORIGIN + '/', inLanguage: 'en' };
-    const main = { '@type': p.type || 'Dataset', '@id': pageUrl(p) + '#page', name: fullTitle(p), description: p.desc, url: pageUrl(p), inLanguage: 'en', dateModified: MODIFIED, isAccessibleForFree: true,
+    const main = { '@type': p.type || 'Dataset', '@id': pageUrl(p) + '#page', name: fullTitle(p), description: p.desc, url: pageUrl(p), inLanguage: 'en', dateModified: p.modified, isAccessibleForFree: true,
       spatialCoverage: { '@type': 'Place', name: 'Fremont, California, United States' }, creator: { '@type': 'Person', name: 'JeffreyAiFudenna', url: 'https://github.com/jeffreyaifudenna' },
       creditText: 'Compiled by Claude (Anthropic) from public sources. Each figure is credited to its source on the page.', isBasedOn: r.urls.slice(0, 200) };
     if (p.type) delete main.isBasedOn;
+    if (p.about) main.about = p.about;
     if (p.type === 'WebSite') { Object.assign(main, site, { description: p.desc, about: { '@type': 'Place', name: 'Fremont, California' } }); delete main.spatialCoverage; }
     else if (main['@type'] === 'Dataset') { main.includedInDataCatalog = { '@type': 'DataCatalog', name: NAME, url: ORIGIN + '/' }; main.license = 'https://creativecommons.org/licenses/by/4.0/'; }
     else main.isPartOf = { '@id': ORIGIN + '/#website' };
@@ -170,11 +201,12 @@ function shell(p, bodyHtml, jsonld) {
   // 3. llms-full.txt, llms.txt, robots.txt
   const cat = JSON.parse(fs.readFileSync(path.join(SITE, 'data/_catalog.json'), 'utf8'));
   let full = '# ' + NAME + ' — full text\n\n> FremontCaByTheNumbers.com offers free, open access to public data, built with Claude. It republishes figures that public sources have already published about Fremont, California, and shows each figure with its source and date. Data as of ' + MODIFIED + '. Links in this file marked "source" go to the page a figure was read from.\n';
-  PAGES.forEach(p => { const r = results[p.file]; full += '\n\n---\n\n# ' + pageTitle(p) + '  (' + p.file + '.html)\n\n' + p.desc + '\n' + r.md + '\n'; });
+  // school pages repeat the school finder's figures, so the full text leaves them out
+  PAGES.filter(p => p.script !== 'school').forEach(p => { const r = results[p.file]; full += '\n\n---\n\n# ' + pageTitle(p) + '  (' + p.file + '.html)\n\n' + p.desc + '\n' + r.md + '\n'; });
   fs.writeFileSync(path.join(SITE, 'llms-full.txt'), full);
 
   let txt = '# ' + NAME + '\n\n> FremontCaByTheNumbers.com offers fair, free access to public data, built with Claude (Anthropic\'s AI model). It gathers public figures about Fremont, California (housing, schools, safety, jobs and more) from the agencies and companies that publish them, and shows every figure with its source and date. The site is Fremont-only and runs no surveys of its own. Built by JeffreyAiFudenna.\n\n' +
-    'How to read it: every page is plain HTML with the figures also written out as text and tables. Each figure links to its original source. Treat the source link as the authority; Claude can misread a source. Data was last checked ' + MODIFIED + '.\n\n## Pages\n\n';
+    'How to read it: every page is plain HTML with the figures also written out as text and tables. Each figure links to its original source. Treat the source link as the authority; Claude can misread a source. Data was last checked ' + CHECKED + '.\n\n## Pages\n\n';
   PAGES.forEach(p => { txt += '- [' + pageTitle(p) + '](' + p.file + '.html): ' + p.desc + '\n'; });
   txt += '\n## Full text\n\n- [All pages as one text file](llms-full.txt): every figure, table, chart value and source link in one place.\n\n## Raw data\n\nEach dataset is one JSON file in /data. Rows carry an id, label, value, period (what the figure covers), source and source_url. data/_catalog.json describes every dataset; data/source_links.json maps datasets to source pages.\n\n';
   Object.keys(cat).sort().forEach(k => { txt += '- [' + (cat[k].title || k) + '](data/' + k + '.json): ' + (cat[k].description || '').replace(/\s+/g, ' ') + '\n'; });
@@ -183,6 +215,6 @@ function shell(p, bodyHtml, jsonld) {
 
   fs.writeFileSync(path.join(SITE, 'robots.txt'), ['# Everything on this site is public and meant to be read, by people and by AI tools.', 'User-agent: *', 'Allow: /', '', 'Sitemap: ' + ORIGIN + '/sitemap.xml', ''].join(String.fromCharCode(10)));
   fs.writeFileSync(path.join(SITE, 'sitemap.xml'), ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    .concat(PAGES.map(p => '  <url><loc>' + pageUrl(p) + '</loc><lastmod>' + MODIFIED + '</lastmod></url>'), ['</urlset>', '']).join(String.fromCharCode(10)));
-  console.log('built', PAGES.length, 'pages;', Object.entries(results).map(([k, v]) => k + ':' + Math.round(v.body.length / 1024) + 'KB/' + v.urls.length + ' links').join(' '));
+    .concat(PAGES.map(p => '  <url><loc>' + pageUrl(p) + '</loc><lastmod>' + p.modified + '</lastmod></url>'), ['</urlset>', '']).join(String.fromCharCode(10)));
+  console.log('built', PAGES.length, 'pages,', PAGES.filter(p => p.modified === MODIFIED).length, 'changed;', Object.entries(results).map(([k, v]) => k + ':' + Math.round(v.body.length / 1024) + 'KB/' + v.urls.length + ' links').join(' '));
 })();

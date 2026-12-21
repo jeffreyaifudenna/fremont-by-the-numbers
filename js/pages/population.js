@@ -1,6 +1,8 @@
 /* Question page: "Population of Fremont, CA". A short answer first, then the figures behind it. */
 FBN.page({
   key: 'population',
+  nav: 'city',
+  quick: true,
   kicker: 'Question',
   title: 'Population of Fremont, CA',
   sections: function (data, row) {

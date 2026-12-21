@@ -35,6 +35,7 @@
     "census_population":  {"cadence": "annual",     "typical_release": "Census city population estimates, spring", "method": "page", "next_check": "spring 2027"},
     "census_profile":     {"cadence": "annual",     "typical_release": "ACS 5-year each December (2021-2025 expected Dec 2026); 1-year Oct 29, 2026", "method": "download", "next_check": "Dec 2026", "note": "data.census.gov table API works without a key from a browser; api.census.gov now needs a key."},
     "people_more":        {"cadence": "annual",     "typical_release": "ACS 5-year December; County Business Patterns mid-year", "method": "download", "next_check": "Dec 2026"},
+    "zip_profile":        {"cadence": "annual",     "typical_release": "ACS 5-year, December", "method": "api", "next_check": "with census_profile", "note": "refresh_apis.py zcta. Open Census bulk files, no key. Follows the ACS years stored in census_profile."},
     "commute_modes":      {"cadence": "annual",     "typical_release": "ACS 5-year, December", "method": "download", "next_check": "Dec 2026"},
     "languages":          {"cadence": "annual",     "typical_release": "ACS 5-year, December", "method": "download", "next_check": "Dec 2026"},
     "asian_groups":       {"cadence": "annual",     "typical_release": "ACS 5-year, December", "method": "download", "next_check": "Dec 2026"},

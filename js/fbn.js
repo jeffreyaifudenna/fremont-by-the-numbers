@@ -651,7 +651,7 @@
 
   /* ---------- page ---------- */
   function page(spec) {
-    chrome(spec.key);
+    chrome(spec.nav || spec.key);
     const main = document.querySelector('main') || document.body.appendChild(document.createElement('main'));
     const head = spec.bare ? '<div class="wrap"><h1 class="sr-only">' + esc(spec.title) + '</h1><p class="loading">Loading figures…</p></div>'
       : '<div class="wrap"><div class="page-head">' + (spec.kicker ? '<p class="kicker">' + esc(spec.kicker) + '</p>' : '') + '<h1>' + esc(spec.title) + '</h1>' + (spec.lede ? '<p class="lede">' + esc(spec.lede) + '</p>' : '') +
@@ -677,6 +677,7 @@
       wrap.querySelector('.loading').remove();
       const secs = typeof spec.sections === 'function' ? spec.sections(data, row) : spec.sections;
       secs.forEach(s => wrap.appendChild(section(s)));
+      if (spec.quick) wrap.appendChild(section({ title: 'More quick answers', html: quickLinks(spec.key) }));
       if (spec.key !== 'index') jumpList(wrap);
       if (spec.uses !== 'all' && spec.key !== 'index') wrap.appendChild(usedDatasets(collectDatasets(secs).concat(uses)));
       if (spec.after) spec.after(wrap, data, row);
@@ -690,6 +691,16 @@
       }
       wrap.querySelector('.loading').textContent = 'The figures could not be loaded. If you opened this page as a file, it needs to be served from a web server (or published) for the data files to load.';
     });
+  }
+  /* The short-answer and ZIP code pages, linked from the home page and from each other (all but the page itself). */
+  const QUICK = [['population', 'Population'], ['average-rent', 'Average rent'], ['home-prices', 'Home prices'], ['median-income', 'Median household income'], ['unemployment-rate', 'Unemployment rate'],
+    ['crime-rate', 'Crime rate'], ['best-high-schools', 'Best high schools'], ['weather', 'Weather by month'], ['zip-94536', 'ZIP 94536'], ['zip-94538', 'ZIP 94538'], ['zip-94539', 'ZIP 94539'], ['zip-94555', 'ZIP 94555']];
+  function quickLinks(except) {
+    return '<nav class="jump" aria-label="Quick answers">' + QUICK.filter(q => q[0] !== except).map(q => '<a href="' + base + q[0] + '.html">' + q[1] + '</a>').join('') + '</nav>';
+  }
+  /* a school's own page: the file name is the slug of its full name (same rule in tools/build_ai_files.js) */
+  function schoolLink(r) {
+    return '<a href="' + base + r.full_name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '.html">' + esc(r.full_name) + '</a>';
   }
   function jumpList(wrap) {
     const secs = Array.from(wrap.querySelectorAll('section.section[id]')).filter(s => s.querySelector('.section-head h2'));
@@ -709,5 +720,5 @@
     return sec;
   }
 
-  window.FBN = { page, section, card, chartPanel, tablePanel, factsPanel, load, data, row, norm, fmt, icon, esc, SITE, chrome, sponsorHtml, linkFor, compareHtml, freshnessBar, freshnessHtml, sparkline, rowLink, absUrl, catalog: () => catalog };
+  window.FBN = { page, section, card, chartPanel, tablePanel, factsPanel, load, data, row, norm, fmt, icon, esc, SITE, chrome, sponsorHtml, linkFor, compareHtml, freshnessBar, freshnessHtml, sparkline, rowLink, absUrl, quickLinks, schoolLink, catalog: () => catalog };
 })();

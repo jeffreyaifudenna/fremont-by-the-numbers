@@ -205,6 +205,10 @@
    "url": "https://fremontcityca.iqm2.com/Citizens/Detail_LegiFile.aspx?CssClass=&Frame=&ID=5659&MediaPosition=&MeetingID=2073&amp=&amp=&amp=&amp=",
    "name": "City of Fremont: 2025 Annual Progress Report"
   },
+  "zip_profile": {
+   "url": "https://www.census.gov/programs-surveys/acs/data/summary-file.html",
+   "name": "Census ACS 5-year summary file"
+  },
   "school_list": {
    "url": "https://www.ed-data.org/district/Alameda/Fremont-Unified",
    "name": "Ed-Data: Fremont Unified district and school profiles"

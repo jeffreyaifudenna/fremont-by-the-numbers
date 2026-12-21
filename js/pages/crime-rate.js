@@ -2,6 +2,8 @@
    Uses the last full year in the state file, and the FBI's monthly rates summed over that same year for the state and national comparison. */
 FBN.page({
   key: 'crime-rate',
+  nav: 'safety',
+  quick: true,
   kicker: 'Question',
   title: 'Crime rate in Fremont, CA',
   uses: ['dof_population', 'crime_fbi_monthly'],

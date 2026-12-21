@@ -1,8 +1,11 @@
 /* Question page: "Best high schools in Fremont, CA". A short answer first, then the figures behind it. */
 FBN.page({
   key: 'best-high-schools',
+  nav: 'schools',
+  quick: true,
   kicker: 'Question',
   title: 'Best high schools in Fremont, CA',
+  uses: ['school_list'],
   sections: function (data, row) {
     const f = FBN.fmt, esc = FBN.esc;
     const hs = data('high_schools').filter(r => r.kind === 'School' && r.usn_state != null).sort((a, b) => a.usn_state - b.usn_state);
@@ -15,7 +18,6 @@ FBN.page({
       '<p>In the U.S. News Best High Schools 2026–27 ranking, ' + src(top.usn_url, name(top)) + ' is Fremont’s highest-ranked high school (#' + esc(f(top.usn_national, 'int')) + ' in the nation), followed by ' +
       src(second.usn_url, name(second)) + ' (#' + esc(f(second.usn_state, 'int')) + ' in California). ' +
       (words[top50.length] ? words[top50.length].charAt(0).toUpperCase() + words[top50.length].slice(1) : f(top50.length, 'int')) + ' of Fremont Unified’s ' + esc(words[hs.length] || f(hs.length, 'int')) + ' comprehensive high schools are in the state’s top 50.</p>' +
-      '<p>Rankings weigh test results, graduation and college-level coursework. Which school a student attends depends on their home address, so check the district’s school locator before you choose a home.</p>' +
       '<p><a href="schools.html">See all school data for Fremont →</a></p></div>';
     return [
       { id: 'answer', title: 'Short answer', lead: answer },
@@ -25,7 +27,7 @@ FBN.page({
           ds: 'high_schools', title: 'Rankings and results', sub: 'Sorted by California rank; lower is better', navy: true, phoneCards: true,
           filter: r => r.kind === 'School', sort: (a, b) => (a.usn_state || 1e9) - (b.usn_state || 1e9),
           columns: [
-            { key: 'school', label: 'School' },
+            { key: r => { const s = data('school_list').find(x => x.level === 'High' && x.school === r.school); return s ? FBN.schoolLink(s) : FBN.esc(r.school); }, label: 'School', html: true, num: false },
             { key: 'usn_state', label: 'California rank', format: 'rank' },
             { key: 'usn_national', label: 'U.S. rank', format: 'rank' },
             { key: 'enrollment', label: 'Students', format: 'int' },

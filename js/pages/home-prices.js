@@ -1,6 +1,8 @@
 /* Question page: "Home prices in Fremont, CA". A short answer first, then the figures behind it. */
 FBN.page({
   key: 'home-prices',
+  nav: 'rent',
+  quick: true,
   kicker: 'Question',
   title: 'Home prices in Fremont, CA',
   uses: ['zillow_history'],
@@ -17,7 +19,7 @@ FBN.page({
       '<p>That is Zillow’s typical home value for Fremont in ' + esc(zMonth) + dir(zhvi.yoy_pct) + ' (' + src(FBN.rowLink('zillow_market', 'zhvi'), 'Zillow Home Value Index') + ').</p>' +
       '<p>Homes that actually sold in ' + esc(red.period || '') + ' had a median price of <strong>' + esc(f(red.median_sale_price, 'usd')) + '</strong>' + dir(red.yoy_price_pct) + ', or ' + esc(f(red.median_ppsf, 'usd')) + ' per square foot (' + src(FBN.rowLink('redfin_market', 'Fremont', 'geo'), 'Redfin') + '). ' +
       esc(f(red.above_list_pct, 'pct')) + ' sold above the asking price.</p>' +
-      '<p>Owners themselves put the median value at ' + esc(f(acs.value, 'usd')) + ' in the ' + esc(acs.period || '') + ' Census survey (' + src(FBN.rowLink('census_profile', 'med_value'), 'Census ACS') + ').</p>' +
+      '<p>Owners themselves put the median value at ' + esc(f(acs.value, 'usd')) + ' in the ' + esc(acs.period || '') + ' Census survey (' + src(FBN.rowLink('census_profile', 'med_value'), 'Census QuickFacts') + ').</p>' +
       '<p><a href="rent.html">See all rent and housing data for Fremont →</a></p></div>';
     return [
       { id: 'answer', title: 'Short answer', lead: answer },
@@ -34,7 +36,7 @@ FBN.page({
         tables: [{
           ds: 'redfin_market', title: 'Median sale price by ZIP code', sub: 'Homes sold in the month shown', phoneCards: true,
           filter: r => r.level === 'ZIP',
-          columns: [{ key: 'geo', label: 'ZIP' }, { key: 'period', label: 'Month' }, { key: 'median_sale_price', label: 'Median sale price', format: 'usd' }, { key: 'yoy_price_pct', label: 'Change in a year', format: 'pct1' }, { key: 'median_ppsf', label: 'Per sq ft', format: 'usd' }, { key: 'homes_sold', label: 'Homes sold', format: 'int' }],
+          columns: [{ key: r => '<a href="zip-' + r.geo + '.html">' + r.geo + '</a>', label: 'ZIP', html: true, num: false }, { key: 'period', label: 'Month' }, { key: 'median_sale_price', label: 'Median sale price', format: 'usd' }, { key: 'yoy_price_pct', label: 'Change in a year', format: 'pct1' }, { key: 'median_ppsf', label: 'Per sq ft', format: 'usd' }, { key: 'homes_sold', label: 'Homes sold', format: 'int' }],
           source: 'Redfin ZIP code housing market pages. A single month of sales is a small sample, so ZIP figures swing more than the city figure.'
         }]
       },

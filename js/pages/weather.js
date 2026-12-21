@@ -1,6 +1,8 @@
 /* Question page: "Weather in Fremont, CA by month". A short answer first, then the figures behind it. */
 FBN.page({
   key: 'weather',
+  nav: 'parks',
+  quick: true,
   kicker: 'Question',
   title: 'Weather in Fremont, CA by month',
   sections: function (data, row) {

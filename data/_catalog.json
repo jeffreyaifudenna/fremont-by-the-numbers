@@ -231,7 +231,7 @@
  },
  "school_list": {
   "title": "School finder data",
-  "description": "Every Fremont Unified elementary, middle and high school: CAASPP 2025–26 and 2024–25 results, DataQuest 2025–26 enrollment, Ed-Data 2024–25 chronic absence and suspension, 2025–26 low-income share, and U.S. News ranks. Read Oct 24, 2026.",
+  "description": "Every Fremont Unified elementary, middle and high school: CAASPP 2025–26 and 2024–25 results, DataQuest 2025–26 enrollment, Ed-Data 2024–25 chronic absence and suspension, 2025–26 low-income share, and U.S. News ranks. Read Oct 24, 2026. Addresses from the California Department of Education 2025–26 school sites file, read Dec 21, 2026.",
   "updated": "2026-10-24T16:30:00Z"
  },
  "school_trends": {
@@ -388,5 +388,10 @@
   "title": "Nursing homes (Care Compare)",
   "description": "Every Medicare- or Medicaid-certified nursing home in Fremont with certified beds, average residents, overall, inspection, staffing and quality star ratings, ownership, fines and last inspection date, from the CMS Provider Information dataset (Medicare Care Compare). Fetched by tools/refresh_apis.py cms; first read Oct 29, 2026.",
   "updated": "2026-10-29T12:00:00Z"
+ },
+ "zip_profile": {
+  "title": "ZIP code profiles",
+  "description": "Census ACS 2020–2024 figures for Fremont and its four ZIP code areas (population, age, income, poverty, housing, education, birthplace), from the Census Bureau's bulk files, with the named districts the USGS locates in each. Fetched by tools/refresh_apis.py zcta; first read Dec 21, 2026.",
+  "updated": "2026-12-21T12:00:00Z"
  }
 }
