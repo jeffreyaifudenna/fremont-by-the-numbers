@@ -53,7 +53,7 @@ button { font: inherit; }
 }
 .site-nav a:hover { background: var(--page); color: var(--ink); }
 .site-nav a[aria-current="page"] { background: var(--header); color: #fff; }
-:root[data-theme="dark"] .site-nav a[aria-current="page"] { background: var(--s1); }
+:root[data-theme="dark"] .site-nav a[aria-current="page"] { background: #2a70c8; }
 
 /* ---------- page head ---------- */
 .page-head { padding: 28px 0 8px; display: flex; flex-direction: column; gap: 8px; }
@@ -239,7 +239,7 @@ a.row-open:hover { text-decoration: underline; }
 a.src-link { color: var(--link); text-decoration-style: dotted; text-underline-offset: 3px; }
 a.src-link:hover { text-decoration-style: solid; }
 .source-line .src-open-row { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 6px; }
-.source-line a.src-open { color: var(--link); font-weight: 600; text-decoration: none; }
+.source-line a.src-open { color: var(--link); font-weight: 600; text-decoration: none; padding: 3px 0; }
 .source-line a.src-open:hover { text-decoration: underline; }
 .chart-tip .tip-hint { color: var(--link); font-weight: 600; margin-top: 2px; }
 .dataset a.u { color: var(--link); }
