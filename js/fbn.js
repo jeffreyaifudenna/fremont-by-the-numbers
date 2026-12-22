@@ -694,7 +694,7 @@
   }
   /* The short-answer and ZIP code pages, linked from the home page and from each other (all but the page itself). */
   const QUICK = [['population', 'Population'], ['average-rent', 'Average rent'], ['home-prices', 'Home prices'], ['median-income', 'Median household income'], ['unemployment-rate', 'Unemployment rate'],
-    ['crime-rate', 'Crime rate'], ['best-high-schools', 'Best high schools'], ['weather', 'Weather by month'], ['zip-94536', 'ZIP 94536'], ['zip-94538', 'ZIP 94538'], ['zip-94539', 'ZIP 94539'], ['zip-94555', 'ZIP 94555']];
+    ['crime-rate', 'Crime rate'], ['best-high-schools', 'Best high schools'], ['weather', 'Weather by month'], ['demographics', 'Demographics'], ['languages', 'Languages'], ['commute', 'Commuting'], ['zip-94536', 'ZIP 94536'], ['zip-94538', 'ZIP 94538'], ['zip-94539', 'ZIP 94539'], ['zip-94555', 'ZIP 94555']];
   function quickLinks(except) {
     return '<nav class="jump" aria-label="Quick answers">' + QUICK.filter(q => q[0] !== except).map(q => '<a href="' + base + q[0] + '.html">' + q[1] + '</a>').join('') + '</nav>';
   }

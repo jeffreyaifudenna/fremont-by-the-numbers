@@ -13,15 +13,15 @@ const ORIGIN = 'https://fremontcabythenumbers.com';  // canonical address: sitem
 const SRC = ' Every figure links to its source.';
 const PAGES = [
   { file: 'index', label: 'Overview', title: NAME, type: 'WebSite', seo: 'Fremont, CA by the Numbers: Rent, Schools, Crime & Jobs', desc: 'Fremont, California in numbers: rent, home prices, schools, crime, jobs and health. Free and open public data.' + SRC },
-  { file: 'rent', label: 'Rent & Housing', seo: 'Fremont, CA Rent & Home Prices', desc: 'Fremont, CA rent, home values, housing stock, new homes, utility bills, internet and child care costs.' + SRC },
-  { file: 'schools', label: 'Schools', seo: 'Fremont Schools: Rankings & Test Scores', desc: 'Fremont Unified graduation rates, test scores, high school rankings and a finder for every school.' + SRC },
-  { file: 'food', label: 'Food', seo: 'Fremont, CA Grocery & Food Prices', desc: 'Fremont, CA grocery budgets, food price inflation, restaurants and grocery stores.' + SRC },
-  { file: 'parks', label: 'Parks & Events', title: 'Parks, Recreation & Events', seo: 'Fremont Parks, Trails & Events', desc: 'Fremont, CA parks, trails, annual events, community facilities and weather.' + SRC },
-  { file: 'city', label: 'City Data', title: 'City of Fremont: Official Data', seo: 'Fremont, CA Population, Budget & City Data', desc: 'Fremont, CA population, households, city budget, elections, city services, transit and national rankings.' + SRC },
-  { file: 'safety', label: 'Crime & Safety', seo: 'Fremont, CA Crime & Safety Data', desc: 'Fremont, CA crime, police, fire department and traffic crash figures, with each dataset’s caveats.' + SRC },
-  { file: 'health', label: 'Health Care', seo: 'Fremont, CA Hospitals & Health Data', desc: 'Fremont, CA hospitals and their ratings, health coverage, clinics and community health.' + SRC },
-  { file: 'jobs', label: 'Jobs', seo: 'Fremont, CA Jobs, Wages & Unemployment', desc: 'Fremont, CA unemployment, income, largest employers, wages, industries and commuting.' + SRC },
-  { file: 'startups', label: 'Startups', title: 'Startup Ecosystem', seo: 'Fremont, CA Startups & Manufacturing', desc: 'Fremont, CA startups: companies, funding rounds, the manufacturing base and rankings.' + SRC },
+  { file: 'rent', label: 'Rent & Housing', title: 'Rent and housing costs in Fremont, CA', seo: 'Fremont, CA Rent & Home Prices', desc: 'Fremont, CA rent, home values, housing stock, new homes, utility bills, internet and child care costs.' + SRC },
+  { file: 'schools', label: 'Schools', title: 'Fremont, CA schools: rankings and test scores', seo: 'Fremont Schools: Rankings & Test Scores', desc: 'Fremont Unified graduation rates, test scores, high school rankings and a finder for every school.' + SRC },
+  { file: 'food', label: 'Food', title: 'Food and grocery prices in Fremont, CA', seo: 'Fremont, CA Grocery & Food Prices', desc: 'Fremont, CA grocery budgets, food price inflation, restaurants and grocery stores.' + SRC },
+  { file: 'parks', label: 'Parks & Events', title: 'Parks, trails and events in Fremont, CA', seo: 'Fremont Parks, Trails & Events', desc: 'Fremont, CA parks, trails, annual events, community facilities and weather.' + SRC },
+  { file: 'city', label: 'City Data', title: 'City of Fremont, CA: population, budget and services', seo: 'Fremont, CA Population, Budget & City Data', desc: 'Fremont, CA population, households, city budget, elections, city services, transit and national rankings.' + SRC },
+  { file: 'safety', label: 'Crime & Safety', title: 'Crime and safety in Fremont, CA', seo: 'Fremont, CA Crime & Safety Data', desc: 'Fremont, CA crime, police, fire department and traffic crash figures, with each dataset’s caveats.' + SRC },
+  { file: 'health', label: 'Health Care', title: 'Hospitals and health care in Fremont, CA', seo: 'Fremont, CA Hospitals & Health Data', desc: 'Fremont, CA hospitals and their ratings, health coverage, clinics and community health.' + SRC },
+  { file: 'jobs', label: 'Jobs', title: 'Jobs, wages and unemployment in Fremont, CA', seo: 'Fremont, CA Jobs, Wages & Unemployment', desc: 'Fremont, CA unemployment, income, largest employers, wages, industries and commuting.' + SRC },
+  { file: 'startups', label: 'Startups', title: 'Startups and manufacturing in Fremont, CA', seo: 'Fremont, CA Startups & Manufacturing', desc: 'Fremont, CA startups: companies, funding rounds, the manufacturing base and rankings.' + SRC },
   { file: 'average-rent', label: 'Average rent', title: 'Average rent in Fremont, CA', type: 'WebPage', seo: 'Average Rent in Fremont, CA', desc: 'What rent costs in Fremont, CA: typical asking rent, the Census median for all renters, and rent by bedroom count.' + SRC },
   { file: 'population', label: 'Population', title: 'Population of Fremont, CA', type: 'WebPage', seo: 'Population of Fremont, CA', desc: 'How many people live in Fremont, CA: the latest state estimate, the 2020 Census count, growth since 1960, and its county.' + SRC },
   { file: 'home-prices', label: 'Home prices', title: 'Home prices in Fremont, CA', type: 'WebPage', seo: 'Home Prices in Fremont, CA', desc: 'What homes cost in Fremont, CA: Zillow’s typical home value, the median sale price, prices by ZIP code and the trend since 2015.' + SRC },
@@ -30,6 +30,9 @@ const PAGES = [
   { file: 'crime-rate', label: 'Crime rate', title: 'Crime rate in Fremont, CA', type: 'WebPage', seo: 'Crime Rate in Fremont, CA', desc: 'Violent and property crime rates in Fremont, CA, compared with California and the U.S., and reported crimes by year.' + SRC },
   { file: 'best-high-schools', label: 'Best high schools', title: 'Best high schools in Fremont, CA', type: 'WebPage', seo: 'Best High Schools in Fremont, CA (2026–27 Rankings)', desc: 'Fremont Unified’s high schools ranked: U.S. News state and national ranks, graduation, AP and 11th-grade test results.' + SRC },
   { file: 'weather', label: 'Weather', title: 'Weather in Fremont, CA by month', type: 'WebPage', seo: 'Weather in Fremont, CA by Month', desc: 'Typical highs, lows and rain in Fremont, CA for each month, from NOAA’s 1991–2020 climate normals.' + SRC },
+  { file: 'demographics', label: 'Demographics', title: 'Demographics of Fremont, CA', type: 'WebPage', seo: 'Fremont, CA Demographics: Race, Age & Ethnicity' },
+  { file: 'languages', label: 'Languages', title: 'Languages spoken in Fremont, CA', type: 'WebPage', seo: 'Languages Spoken in Fremont, CA' },
+  { file: 'commute', label: 'Commuting', title: 'Commuting in Fremont, CA', type: 'WebPage', seo: 'Commute Times in Fremont, CA' },
   { file: 'sources', label: 'About & Sources', title: 'About, Sources & Methodology', type: 'AboutPage', seo: 'About, Sources & Methodology', desc: 'Why FremontCaByTheNumbers.com exists (fair, free access to public data), plus its methods, limits, datasets and every source page.' }
 ];
 // Generated pages, placed before About & Sources: one per school (js/pages/school.js) and one per ZIP code (js/pages/zip.js).
@@ -57,6 +60,9 @@ const LIVE = {
   'population': () => 'About ' + int(last('dof_population').population) + ' people live in Fremont, CA. See the latest state estimate, the 2020 Census count and growth since 1960.',
   'home-prices': () => 'A typical Fremont, CA home is worth ' + usd(pick('zillow_market', 'zhvi').value) + '. See the median sale price, prices by ZIP code and the trend since 2015.',
   'median-income': () => 'Median household income in Fremont, CA is ' + usd(pick('census_profile', 'mhi').value) + '. See income per person, high earners, poverty and full-time pay.',
+  'demographics': () => { const v = id => pick('census_profile', id).value; return 'Fremont, CA is ' + v('r_asian') + '% Asian, ' + v('r_white') + '% White and ' + v('r_hisp') + '% Hispanic or Latino. See age, birthplace, education and figures by ZIP code.'; },
+  'languages': () => pick('census_profile', 'other_lang').value + '% of Fremont, CA residents speak a language other than English at home. See how many speak Chinese, Spanish and more.',
+  'commute': () => 'The average Fremont, CA commute is ' + pick('census_profile', 'commute').value + ' minutes each way. See how many drive, work from home or take transit, plus BART riders.',
   'unemployment-rate': () => { const u = read('unemployment_monthly').filter(r => r.fremont != null).pop(); return 'Fremont, CA unemployment was ' + pct(u.fremont) + ' in ' + u.label + '. Compare Alameda County and California by month since 2019.'; }
 };
 PAGES.forEach(p => { if (LIVE[p.file]) p.desc = LIVE[p.file](); });

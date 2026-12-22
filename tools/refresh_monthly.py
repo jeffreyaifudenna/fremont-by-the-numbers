@@ -107,6 +107,7 @@ def main():
 
     print("\nDone." + (" These steps failed and need a look: %s." % ", ".join(failed) if failed else ""))
     print("Next: review the diff, check the pages at 390px and 1280px in light and dark, then commit and push.")
+    print("Once it is live: python tools/indexnow.py .   (tells Bing which pages changed)")
     sys.exit(1 if failed else 0)
 
 

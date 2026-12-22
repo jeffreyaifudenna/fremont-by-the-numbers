@@ -1,7 +1,7 @@
 /* Schools: Fremont Unified results, rankings, trends and a school-by-school table. */
 FBN.page({
   key: 'schools',
-  title: 'Schools',
+  title: 'Fremont, CA schools: rankings and test scores',
   lede: 'How Fremont Unified’s schools rank and perform: test results, graduation, U.S. News rankings and a table of every school.',
   sections: function (data, row) {
     const hs = r => r.kind === 'School';

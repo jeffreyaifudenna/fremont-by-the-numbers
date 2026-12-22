@@ -1,7 +1,7 @@
 /* Startup Ecosystem: companies, funding, the manufacturing base, patents and rankings. */
 FBN.page({
   key: 'startups',
-  title: 'Startup Ecosystem',
+  title: 'Startups and manufacturing in Fremont, CA',
   lede: 'Fremont is the Bay Area’s manufacturing capital and home to a cluster of hardware, clean-energy and biotech companies. Here is what can be counted, and who is doing the counting.',
   uses: ['startups', 'startup_rounds', 'jobs_more', 'resident_industries', 'vacancy', 'business'],
   sections: function (data, row) {

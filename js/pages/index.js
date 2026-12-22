@@ -55,6 +55,14 @@ FBN.page({
       '<a class="cat-card" href="' + c.href + '"><div class="cat-top"><span class="chip" style="background:var(--s' + c.color + ')">' + FBN.icon(c.icon, c.color === 4 ? ' style="stroke:#0f2233"' : '') + '</span><h2>' + FBN.esc(c.title) + '</h2></div>' +
       '<div class="cat-stat"><span class="v">' + FBN.esc(c.v) + '</span><span class="l">' + FBN.esc(c.l) + '</span></div><span class="cat-more">See the numbers →</span></a>').join('') + '</div>';
 
+    // The headline figures as full sentences, so search and AI tools read each number with its own label.
+    const src = (lk, text) => lk ? '<a href="' + FBN.esc(lk.url) + '" target="_blank" rel="noopener">' + FBN.esc(text) + '<span class="sr-only"> (opens in a new tab)</span></a>' : FBN.esc(text);
+    const mhi = row('census_profile', 'mhi') || {};
+    const brief = '<div class="about-box">' +
+      '<p>Fremont, California has about ' + f(pop.population, 'int') + ' residents (' + src(FBN.linkFor('dof_population', null), 'CA Department of Finance') + ', Jan 1, 2026) and a median household income of ' + f(mhi.value, 'usd') + ' (' + src(FBN.rowLink('census_profile', 'mhi'), 'Census') + ', ' + FBN.esc(mhi.period || '') + ').</p>' +
+      '<p>A typical home is worth ' + f(v('zillow_market', 'zhvi'), 'usd') + ' and the typical asking rent is ' + f(v('zillow_market', 'zori'), 'usd') + ' a month (' + src(FBN.rowLink('zillow_market', 'zori'), 'Zillow') + ', ' + zMonth + '). ' +
+      'The unemployment rate is ' + f(unemp.value, 'pct1') + ' (' + src(FBN.rowLink('jobs_more', 'fremont_unemployment_rate_latest'), 'BLS') + ', ' + FBN.esc(unemp.period || '') + ').</p></div>';
+
     return [
       {
         id: 'glance',
@@ -69,6 +77,7 @@ FBN.page({
           { ds: 'high_schools', label: 'Fremont Unified high schools in California’s top 50 (U.S. News)', value: hsTop50.length, format: 'int', icon: 'school', color: 1, meta: 'of ' + hsAll.length + ' comprehensive high schools · 2026–27 · U.S. News Best High Schools' }
         ]
       },
+      { title: 'Fremont in brief', html: brief },
       { title: 'Explore by topic', html: catHtml }, { title: 'Quick answers', html: FBN.quickLinks() },
       {
         html: '<div class="about-row"><div class="about-box"><h2>Why this site exists</h2>' +

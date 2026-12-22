@@ -1,7 +1,7 @@
 /* Crime & Safety: crime, policing, fire, traffic safety, and how residents feel. */
 FBN.page({
   key: 'safety',
-  title: 'Crime & Safety',
+  title: 'Crime and safety in Fremont, CA',
   lede: 'Reported crime, how Fremont is policed, the fire department’s workload, and traffic safety, with the caveats that come with each dataset.',
   uses: ['crime_oj', 'crime_clearance', 'police_facts', 'police_staffing', 'hate_crimes', 'fire_summary', 'fire_incidents', 'fire_types', 'traffic_fatal', 'traffic_facts', 'ots_rankings', 'crashes_ccrs', 'earthquake_years', 'earthquake_largest', 'city_rankings', 'dof_population', 'crime_fbi_monthly'],
   sections: function (data, row) {

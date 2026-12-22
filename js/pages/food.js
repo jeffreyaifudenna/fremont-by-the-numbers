@@ -1,7 +1,7 @@
 /* Food: grocery and restaurant costs, how they're changing, and the local food economy. */
 FBN.page({
   key: 'food',
-  title: 'Food',
+  title: 'Food and grocery prices in Fremont, CA',
   lede: 'What groceries and eating out cost in and around Fremont, how fast those prices are rising, and the size of the local food scene.',
   uses: ['food_prices', 'food_cpi', 'business', 'retail_mix', 'living_facts'],
   sections: function (data, row) {

@@ -1,7 +1,7 @@
 /* Rent & Housing: rents, home prices, housing stock and production, utilities and taxes. */
 FBN.page({
   key: 'rent',
-  title: 'Rent & Housing',
+  title: 'Rent and housing costs in Fremont, CA',
   lede: 'What it costs to rent or buy in Fremont, how the market is moving, and what the monthly bills look like once you move in.',
   uses: ['affordability_assumptions', 'building_permits', 'permits_by_income'],
   sections: function (data, row) {

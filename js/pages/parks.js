@@ -1,7 +1,7 @@
 /* Parks, Recreation & Events. Event and facility research is merged in as it lands. */
 FBN.page({
   key: 'parks',
-  title: 'Parks, Recreation & Events',
+  title: 'Parks, trails and events in Fremont, CA',
   lede: 'Fremont’s parks, open space, weather for being outdoors, and the events that fill the calendar.',
   uses: ['parks_summary', 'city_parks', 'regional_parks', 'city_rankings', 'climate_normals', 'living_facts', 'events', 'drought_years'],
   sections: function (data, row) {

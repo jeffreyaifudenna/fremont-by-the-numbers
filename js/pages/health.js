@@ -1,7 +1,7 @@
 /* Health Care: hospitals, coverage, providers and population health. */
 FBN.page({
   key: 'health',
-  title: 'Health Care',
+  title: 'Hospitals and health care in Fremont, CA',
   lede: 'Fremont’s two hospitals and how they rate, who is covered and how, how many doctors there are, and how healthy residents report being.',
   uses: ['living_facts', 'census_profile', 'health_places', 'health_access', 'leapfrog_grades', 'air_quality', 'city_rankings', 'nursing_homes'],
   sections: function (data, row) {

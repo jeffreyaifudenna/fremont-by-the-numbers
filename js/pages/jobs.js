@@ -1,7 +1,7 @@
 /* Jobs: unemployment, income and wages, employers, industries and commuting. */
 FBN.page({
   key: 'jobs',
-  title: 'Jobs',
+  title: 'Jobs, wages and unemployment in Fremont, CA',
   lede: 'What Fremont residents earn, who employs people here, which industries dominate, and how the job market is moving.',
   uses: ['census_profile', 'people_more', 'resident_industries', 'commute_modes', 'vacancy', 'business', 'jobs_more', 'unemployment_monthly', 'employers'],
   sections: function (data, row) {

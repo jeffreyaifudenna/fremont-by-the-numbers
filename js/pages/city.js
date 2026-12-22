@@ -1,7 +1,7 @@
 /* City of Fremont official data: people, budget, services, civic life, climate, transportation, rankings. */
 FBN.page({
   key: 'city',
-  title: 'City of Fremont: Official Data',
+  title: 'City of Fremont, CA: population, budget and services',
   lede: 'Who lives here, how the city is run, and what its own dashboards and reports say.',
   uses: ['dof_population', 'census_population', 'census_profile', 'people_more', 'languages', 'asian_groups', 'city_facts', 'civic_facts', 'app_summary', 'app_top', 'homeless_pit', 'homeless_monthly', 'climate_kpis', 'ghg_sector', 'ev_zip', 'ev_permits', 'city_rankings', 'pavement', 'traffic_facts', 'highway_aadt', 'living_facts', 'commute_modes', 'bart_history', 'bart_monthly', 'water_monthly'],
   sections: function (data, row) {

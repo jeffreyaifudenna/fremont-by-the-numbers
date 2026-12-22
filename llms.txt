@@ -7,15 +7,15 @@ How to read it: every page is plain HTML with the figures also written out as te
 ## Pages
 
 - [FremontCaByTheNumbers.com](index.html): Fremont, California in numbers: rent, home prices, schools, crime, jobs and health. Free and open public data. Every figure links to its source.
-- [Rent & Housing](rent.html): Fremont, CA rent, home values, housing stock, new homes, utility bills, internet and child care costs. Every figure links to its source.
-- [Schools](schools.html): Fremont Unified graduation rates, test scores, high school rankings and a finder for every school. Every figure links to its source.
-- [Food](food.html): Fremont, CA grocery budgets, food price inflation, restaurants and grocery stores. Every figure links to its source.
-- [Parks, Recreation & Events](parks.html): Fremont, CA parks, trails, annual events, community facilities and weather. Every figure links to its source.
-- [City of Fremont: Official Data](city.html): Fremont, CA population, households, city budget, elections, city services, transit and national rankings. Every figure links to its source.
-- [Crime & Safety](safety.html): Fremont, CA crime, police, fire department and traffic crash figures, with each dataset’s caveats. Every figure links to its source.
-- [Health Care](health.html): Fremont, CA hospitals and their ratings, health coverage, clinics and community health. Every figure links to its source.
-- [Jobs](jobs.html): Fremont, CA unemployment, income, largest employers, wages, industries and commuting. Every figure links to its source.
-- [Startup Ecosystem](startups.html): Fremont, CA startups: companies, funding rounds, the manufacturing base and rankings. Every figure links to its source.
+- [Rent and housing costs in Fremont, CA](rent.html): Fremont, CA rent, home values, housing stock, new homes, utility bills, internet and child care costs. Every figure links to its source.
+- [Fremont, CA schools: rankings and test scores](schools.html): Fremont Unified graduation rates, test scores, high school rankings and a finder for every school. Every figure links to its source.
+- [Food and grocery prices in Fremont, CA](food.html): Fremont, CA grocery budgets, food price inflation, restaurants and grocery stores. Every figure links to its source.
+- [Parks, trails and events in Fremont, CA](parks.html): Fremont, CA parks, trails, annual events, community facilities and weather. Every figure links to its source.
+- [City of Fremont, CA: population, budget and services](city.html): Fremont, CA population, households, city budget, elections, city services, transit and national rankings. Every figure links to its source.
+- [Crime and safety in Fremont, CA](safety.html): Fremont, CA crime, police, fire department and traffic crash figures, with each dataset’s caveats. Every figure links to its source.
+- [Hospitals and health care in Fremont, CA](health.html): Fremont, CA hospitals and their ratings, health coverage, clinics and community health. Every figure links to its source.
+- [Jobs, wages and unemployment in Fremont, CA](jobs.html): Fremont, CA unemployment, income, largest employers, wages, industries and commuting. Every figure links to its source.
+- [Startups and manufacturing in Fremont, CA](startups.html): Fremont, CA startups: companies, funding rounds, the manufacturing base and rankings. Every figure links to its source.
 - [Average rent in Fremont, CA](average-rent.html): Typical asking rent in Fremont, CA is $3,303 a month. See the Census median, rent by bedroom count and the trend since 2015.
 - [Population of Fremont, CA](population.html): About 233,974 people live in Fremont, CA. See the latest state estimate, the 2020 Census count and growth since 1960.
 - [Home prices in Fremont, CA](home-prices.html): A typical Fremont, CA home is worth $1,415,767. See the median sale price, prices by ZIP code and the trend since 2015.
@@ -24,6 +24,9 @@ How to read it: every page is plain HTML with the figures also written out as te
 - [Crime rate in Fremont, CA](crime-rate.html): Violent and property crime rates in Fremont, CA, compared with California and the U.S., and reported crimes by year. Every figure links to its source.
 - [Best high schools in Fremont, CA](best-high-schools.html): Fremont Unified’s high schools ranked: U.S. News state and national ranks, graduation, AP and 11th-grade test results. Every figure links to its source.
 - [Weather in Fremont, CA by month](weather.html): Typical highs, lows and rain in Fremont, CA for each month, from NOAA’s 1991–2020 climate normals. Every figure links to its source.
+- [Demographics of Fremont, CA](demographics.html): Fremont, CA is 63.8% Asian, 17.2% White and 13.1% Hispanic or Latino. See age, birthplace, education and figures by ZIP code.
+- [Languages spoken in Fremont, CA](languages.html): 64.2% of Fremont, CA residents speak a language other than English at home. See how many speak Chinese, Spanish and more.
+- [Commuting in Fremont, CA](commute.html): The average Fremont, CA commute is 30.3 minutes each way. See how many drive, work from home or take transit, plus BART riders.
 - [ZIP code 94536, Fremont, CA](zip-94536.html): ZIP code 94536 in Fremont, CA: 70,619 people, median household income $167,662, home value $1,287,800, plus rent and schools.
 - [ZIP code 94538, Fremont, CA](zip-94538.html): ZIP code 94538 in Fremont, CA: 67,781 people, median household income $147,301, home value $1,136,600, plus rent and schools.
 - [ZIP code 94539, Fremont, CA](zip-94539.html): ZIP code 94539 in Fremont, CA: 52,396 people, median household income $243,552, home value $1,950,900, plus rent and schools.
