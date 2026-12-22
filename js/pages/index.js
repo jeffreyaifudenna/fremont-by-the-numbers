@@ -65,7 +65,7 @@ FBN.page({
           { ds: 'census_profile', id: 'mhi', label: 'Median household income', icon: 'dollar', color: 3 },
           { ds: 'city_rankings', id: 'happiest', label: 'Happiest city in America (WalletHub)', value: happiest.rank, format: 'rank', icon: 'star', color: 4, meta: 'of ' + happiest.of + ' cities · ' + happiest.published },
           { ds: 'zillow_market', id: 'zori', label: 'Typical asking rent (Zillow index)', icon: 'key', color: 5, deltaKey: 'yoy_pct', series: zh.map(r => r.zori), seriesLabels: zLabels, seriesFormat: 'usd' },
-          { ds: 'jobs_more', id: 'fremont_unemployment_rate_latest', label: 'Unemployment rate, Fremont', icon: 'briefcase', color: 1, note: uYearAgo.value !== undefined ? uYearAgo.period + ': ' + f(uYearAgo.value, 'pct1') : '', series: um.map(r => r.fremont), seriesLabels: uLabels, seriesFormat: 'pct1' },
+          { ds: 'jobs_more', id: 'fremont_unemployment_rate_latest', label: 'Unemployment rate, Fremont', icon: 'briefcase', color: 1, note: uYearAgo.value !== undefined ? uYearAgo.period + ': ' + (uYearAgo.value === null ? 'not published' : f(uYearAgo.value, 'pct1')) : '', series: um.map(r => r.fremont), seriesLabels: uLabels, seriesFormat: 'pct1' },
           { ds: 'high_schools', label: 'Fremont Unified high schools in California’s top 50 (U.S. News)', value: hsTop50.length, format: 'int', icon: 'school', color: 1, meta: 'of ' + hsAll.length + ' comprehensive high schools · 2026–27 · U.S. News Best High Schools' }
         ]
       },

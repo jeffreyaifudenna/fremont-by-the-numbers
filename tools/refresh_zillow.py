@@ -20,7 +20,7 @@ Usage
 After a real update, also set SITE.updated in js/fbn.js and rebuild the pre-rendered pages
 (node build_ai_files.js SITE_FOLDER YYYY-MM-DD). Zillow requires clear attribution; the site already shows it.
 """
-import argparse, csv, datetime, io, json, os, sys, urllib.request
+import argparse, csv, datetime, io, json, os, re, sys, urllib.request
 
 ZHVI_URL = "https://files.zillowstatic.com/research/public_csvs/zhvi/City_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv"
 ZORI_URL = "https://files.zillowstatic.com/research/public_csvs/zori/City_zori_uc_sfrcondomfr_sm_month.csv"
@@ -89,6 +89,21 @@ def write_like(p, text):
         f.write(text)
 
 
+def stamp_catalog(data_dir, latest, as_of):
+    """Record the read date and newest month in data/_catalog.json, which the site's freshness list reads."""
+    p = os.path.join(data_dir, "_catalog.json")
+    with open(p, encoding="utf-8") as f:
+        cat = json.load(f)
+    today = datetime.date.today()
+    read = "%s %d, %d" % (today.strftime("%b"), today.day, today.year)
+    month = datetime.date(int(latest[:4]), int(latest[5:7]), 1).strftime("%b %Y")
+    for ds, pattern, new in (("zillow_history", r"to \w{3} \d{4}(?=, from)", "to " + month),
+                             ("zillow_market", r"data through \w{3} \d+, \d{4}", "data through " + as_of)):
+        cat[ds]["updated"] = today.isoformat() + "T12:00:00Z"
+        cat[ds]["description"] = re.sub(r"([Rr]ead) \w{3} \d+, \d{4}", r"\g<1> " + read, re.sub(pattern, new, cat[ds]["description"]), count=1)   # the first "read" date; the hand-read sales figures keep theirs
+    write_like(p, json.dumps(cat, indent=1, ensure_ascii=False))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("site", help="site folder that contains data/")
@@ -145,7 +160,8 @@ def main():
     # Keep each file's layout (history on one line; market one row per line, final newline) and its line endings.
     write_like(hist_path, json.dumps(new_hist, separators=(", ", ": ")))
     write_like(mkt_path, "[\n" + ",\n".join("  " + json.dumps(r) for r in market) + "\n]\n")
-    print("Wrote zillow_history.json and zillow_market.json.")
+    stamp_catalog(data_dir, latest, as_of)
+    print("Wrote zillow_history.json and zillow_market.json, and updated _catalog.json.")
     print("Still manual: listings and sales rows in zillow_market (inventory, new_listings, days_pending, sale_to_list, over_list),")
     print("SITE.updated in js/fbn.js, and rebuilding the pre-rendered pages.")
 

@@ -18,7 +18,7 @@ FBN.page({
         title: 'Headline numbers',
         html: '<p class="note">Short answers: <a href="unemployment-rate.html">Unemployment rate in Fremont, CA</a> · <a href="median-income.html">Median household income in Fremont, CA</a></p>',
         cards: [
-          { ds: 'jobs_more', id: 'fremont_unemployment_rate_latest', label: 'Fremont unemployment rate', icon: 'percent', color: 2, note: 'A year earlier: ' + FBN.fmt((row('jobs_more', 'fremont_unemployment_rate_year_ago') || {}).value, 'pct1') + '. Not seasonally adjusted.' },
+          { ds: 'jobs_more', id: 'fremont_unemployment_rate_latest', label: 'Fremont unemployment rate', icon: 'percent', color: 2, note: 'A year earlier: ' + ((row('jobs_more', 'fremont_unemployment_rate_year_ago') || {}).value === null ? 'not published' : FBN.fmt((row('jobs_more', 'fremont_unemployment_rate_year_ago') || {}).value, 'pct1')) + '. Not seasonally adjusted.' },
           { ds: 'census_profile', id: 'mhi', label: 'Median household income', icon: 'dollar', color: 1 },
           { ds: 'census_profile', id: 'pci', label: 'Income per person', icon: 'dollar', color: 1 },
           { ds: 'jobs_more', id: 'fremont_minimum_wage_2026', label: 'Fremont minimum wage, per hour', icon: 'dollar', color: 3, note: 'California: ' + FBN.fmt((row('jobs_more', 'california_minimum_wage_2026') || {}).value, 'usd2') + '. Rises each July 1 with inflation.' },

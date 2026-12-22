@@ -2,7 +2,7 @@
 
 > FremontCaByTheNumbers.com offers fair, free access to public data, built with Claude (Anthropic's AI model). It gathers public figures about Fremont, California (housing, schools, safety, jobs and more) from the agencies and companies that publish them, and shows every figure with its source and date. The site is Fremont-only and runs no surveys of its own. Built by JeffreyAiFudenna.
 
-How to read it: every page is plain HTML with the figures also written out as text and tables. Each figure links to its original source. Treat the source link as the authority; Claude can misread a source. Data was last checked 2026-11-22.
+How to read it: every page is plain HTML with the figures also written out as text and tables. Each figure links to its original source. Treat the source link as the authority; Claude can misread a source. Data was last checked 2026-12-21.
 
 ## Pages
 
@@ -16,11 +16,11 @@ How to read it: every page is plain HTML with the figures also written out as te
 - [Health Care](health.html): Fremont, CA hospitals and their ratings, health coverage, clinics and community health. Every figure links to its source.
 - [Jobs](jobs.html): Fremont, CA unemployment, income, largest employers, wages, industries and commuting. Every figure links to its source.
 - [Startup Ecosystem](startups.html): Fremont, CA startups: companies, funding rounds, the manufacturing base and rankings. Every figure links to its source.
-- [Average rent in Fremont, CA](average-rent.html): Typical asking rent in Fremont, CA is $3,309 a month. See the Census median, rent by bedroom count and the trend since 2015.
+- [Average rent in Fremont, CA](average-rent.html): Typical asking rent in Fremont, CA is $3,303 a month. See the Census median, rent by bedroom count and the trend since 2015.
 - [Population of Fremont, CA](population.html): About 233,974 people live in Fremont, CA. See the latest state estimate, the 2020 Census count and growth since 1960.
-- [Home prices in Fremont, CA](home-prices.html): A typical Fremont, CA home is worth $1,431,549. See the median sale price, prices by ZIP code and the trend since 2015.
+- [Home prices in Fremont, CA](home-prices.html): A typical Fremont, CA home is worth $1,415,767. See the median sale price, prices by ZIP code and the trend since 2015.
 - [Median household income in Fremont, CA](median-income.html): Median household income in Fremont, CA is $181,506. See income per person, high earners, poverty and full-time pay.
-- [Unemployment rate in Fremont, CA](unemployment-rate.html): Fremont, CA unemployment was 4.5% in Sep 2026. Compare Alameda County and California by month since 2019.
+- [Unemployment rate in Fremont, CA](unemployment-rate.html): Fremont, CA unemployment was 4.2% in Oct 2026. Compare Alameda County and California by month since 2019.
 - [Crime rate in Fremont, CA](crime-rate.html): Violent and property crime rates in Fremont, CA, compared with California and the U.S., and reported crimes by year. Every figure links to its source.
 - [Best high schools in Fremont, CA](best-high-schools.html): Fremont Unified’s high schools ranked: U.S. News state and national ranks, graduation, AP and 11th-grade test results. Every figure links to its source.
 - [Weather in Fremont, CA by month](weather.html): Typical highs, lows and rain in Fremont, CA for each month, from NOAA’s 1991–2020 climate normals. Every figure links to its source.
@@ -153,8 +153,8 @@ Each dataset is one JSON file in /data. Rows carry an id, label, value, period (
 - [Gas and internet](data/utilities.json): PG&E residential gas rate and average bill, Ava vs PG&E rate difference, internet providers, coverage and advertised prices for Fremont. Read Oct 24, 2026.
 - [Commercial vacancy](data/vacancy.json): Office, R&D and industrial vacancy for the Fremont submarkets, Kidder Mathews 3Q 2026 reports. Read Oct 24, 2026.
 - [Water supply and use (ACWD)](data/water_monthly.json): Alameda County Water District (serves Fremont, Newark and Union City): potable water supplied, residential use and residential gallons per person per day, by month since July 2014, from the State Water Resources Control Board urban retail water supplier reports on data.ca.gov (ODC-BY). Fetched by tools/refresh_apis.py water; first read Oct 29, 2026.
-- [Zillow history](data/zillow_history.json): Monthly Zillow Home Value Index and Observed Rent Index for Fremont city, Jan 2015 to Sep 2026, from Zillow Research city-level files. Read Oct 24, 2026.
-- [Zillow home value and rent](data/zillow_market.json): Zillow Research figures for Fremont from Zillow's city home values page (data through Sep 30, 2026; sales measures through Aug 31), read Oct 24, 2026. Zillow requires clear attribution.
+- [Zillow history](data/zillow_history.json): Monthly Zillow Home Value Index and Observed Rent Index for Fremont city, Jan 2015 to Nov 2026, from Zillow Research city-level files. Read Dec 21, 2026.
+- [Zillow home value and rent](data/zillow_market.json): Zillow Research figures for Fremont from Zillow's city home values page (data through Nov 30, 2026, read Dec 21, 2026; sales measures through Aug 31, read Oct 24, 2026). Zillow requires clear attribution.
 - [ZIP code profiles](data/zip_profile.json): Census ACS 2020–2024 figures for Fremont and its four ZIP code areas (population, age, income, poverty, housing, education, birthplace), from the Census Bureau's bulk files, with the named districts the USGS locates in each. Fetched by tools/refresh_apis.py zcta; first read Dec 21, 2026.
 
 ## Optional

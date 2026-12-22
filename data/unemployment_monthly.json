@@ -91,5 +91,6 @@
   {"month": "2026-06", "label": "Jun 2026", "status": "Published", "fremont": 4.2, "fremont_unemployed": 4893, "fremont_labor_force": 116416, "alameda": 4.4, "california": 5.2},
   {"month": "2026-07", "label": "Jul 2026", "status": "Published", "fremont": 4.4, "fremont_unemployed": 5117, "fremont_labor_force": 116659, "alameda": 4.7, "california": 5.3},
   {"month": "2026-08", "label": "Aug 2026", "status": "Published", "fremont": 4.6, "fremont_unemployed": 5343, "fremont_labor_force": 117009, "alameda": 4.9, "california": 5.4},
-  {"month": "2026-09", "label": "Sep 2026", "status": "Preliminary", "fremont": 4.5, "fremont_unemployed": 5309, "fremont_labor_force": 117946, "alameda": 4.7, "california": 5.1}
+  {"month": "2026-09", "label": "Sep 2026", "status": "Published", "fremont": 4.5, "fremont_unemployed": 5349, "fremont_labor_force": 117988, "alameda": 4.7, "california": 5.1},
+  {"month": "2026-10", "label": "Oct 2026", "status": "Preliminary", "fremont": 4.2, "fremont_unemployed": 4893, "fremont_labor_force": 117539, "alameda": 4.3, "california": 4.9}
 ]

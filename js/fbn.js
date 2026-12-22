@@ -6,7 +6,7 @@
 
   const SITE = {
     name: 'FremontCaByTheNumbers.com',
-    updated: 'Nov 22, 2026',
+    updated: 'Dec 21, 2026',
     nav: [
       { key: 'index', href: './', label: 'Overview' },
       { key: 'rent', href: 'rent.html', label: 'Rent & Housing' },

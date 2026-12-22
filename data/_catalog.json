@@ -266,13 +266,13 @@
  },
  "zillow_history": {
   "title": "Zillow history",
-  "description": "Monthly Zillow Home Value Index and Observed Rent Index for Fremont city, Jan 2015 to Sep 2026, from Zillow Research city-level files. Read Oct 24, 2026.",
-  "updated": "2026-10-24T19:00:00Z"
+  "description": "Monthly Zillow Home Value Index and Observed Rent Index for Fremont city, Jan 2015 to Nov 2026, from Zillow Research city-level files. Read Dec 21, 2026.",
+  "updated": "2026-12-21T12:00:00Z"
  },
  "zillow_market": {
   "title": "Zillow home value and rent",
-  "description": "Zillow Research figures for Fremont from Zillow's city home values page (data through Sep 30, 2026; sales measures through Aug 31), read Oct 24, 2026. Zillow requires clear attribution.",
-  "updated": "2026-10-24T08:00:00Z"
+  "description": "Zillow Research figures for Fremont from Zillow's city home values page (data through Nov 30, 2026, read Dec 21, 2026; sales measures through Aug 31, read Oct 24, 2026). Zillow requires clear attribution.",
+  "updated": "2026-12-21T12:00:00Z"
  },
  "utilities": {
   "title": "Gas and internet",
@@ -317,7 +317,7 @@
  "jobs_more": {
   "title": "Unemployment, wages and jobs",
   "description": "Fremont city unemployment rate (BLS LAUS), jobs located in Fremont vs employed residents (Housing Element/LEHD), city minimum wage, median earnings (ACS 2024), WARN layoffs (EDD), commute shares. Read Oct 24, 2026; unemployment, WARN, minimum wage and Tesla rows re-checked Oct 26, 2026.",
-  "updated": "2026-10-28T12:00:00Z"
+  "updated": "2026-12-21T12:00:00Z"
  },
  "employers": {
   "title": "Largest employers",
@@ -327,27 +327,27 @@
  "unemployment_monthly": {
   "title": "Unemployment by month",
   "description": "Monthly unemployment rate for Fremont city, Alameda County and California since Jan 2019 (not seasonally adjusted), plus Fremont's labor force and number unemployed, from the U.S. Bureau of Labor Statistics Local Area Unemployment Statistics data API. Fetched by tools/refresh_apis.py.",
-  "updated": "2026-10-28T12:00:00Z"
+  "updated": "2026-12-21T12:00:00Z"
  },
  "mortgage_rate": {
   "title": "30-year mortgage rate",
   "description": "Weekly U.S. average 30-year fixed mortgage rate over the past two years, from Freddie Mac's Primary Mortgage Market Survey as published on FRED (series MORTGAGE30US). A national figure, not a Fremont one. Fetched by tools/refresh_apis.py.",
-  "updated": "2026-11-22T12:00:00Z"
+  "updated": "2026-12-21T12:00:00Z"
  },
  "crashes_ccrs": {
   "title": "Crash reports (state database)",
   "description": "Crash reports for crashes inside Fremont city limits by year since 2016, from the California Highway Patrol's California Crash Reporting System (CCRS) on data.ca.gov: all reports, injury and fatal crashes, people killed and injured, and the share filed by Fremont PD (the rest are CHP freeway reports). Fetched by tools/refresh_apis.py.",
-  "updated": "2026-11-22T12:00:00Z"
+  "updated": "2026-12-21T12:00:00Z"
  },
  "earthquake_years": {
   "title": "Earthquakes near Fremont, by year",
   "description": "Earthquakes of magnitude 2.5 or more within 50 km of Fremont City Hall, counted by year since 2016, from the USGS earthquake catalog API. Fetched by tools/refresh_apis.py.",
-  "updated": "2026-11-22T12:00:00Z"
+  "updated": "2026-12-21T12:00:00Z"
  },
  "earthquake_largest": {
   "title": "Largest earthquakes near Fremont",
   "description": "The ten largest earthquakes within 50 km of Fremont City Hall since 2000, from the USGS earthquake catalog API. Fetched by tools/refresh_apis.py.",
-  "updated": "2026-10-28T12:00:00Z"
+  "updated": "2026-12-21T12:00:00Z"
  },
  "affordability_assumptions": {
   "title": "Mortgage estimate assumptions",
@@ -362,17 +362,17 @@
  "building_permits": {
   "title": "Building permits (Census survey)",
   "description": "Housing units permitted in Fremont by building type (single-family, 2 to 4 units, 5 or more), buildings and construction value, each year since 2018 plus the current year to date, from the U.S. Census Bureau Building Permits Survey place-level files. Fetched by tools/refresh_apis.py bps; first read Oct 29, 2026.",
-  "updated": "2026-10-29T12:00:00Z"
+  "updated": "2026-12-21T12:00:00Z"
  },
  "crime_fbi_monthly": {
   "title": "Crime by month (FBI)",
   "description": "Violent and property offenses, clearances and rates per 100,000 residents reported by Fremont Police Department to the FBI, by month since 2019, with California and U.S. rates, from the FBI Crime Data Explorer API (agency CA0010500). No 2021 data (NIBRS transition). Fetched by tools/refresh_apis.py fbi; first read Oct 29, 2026.",
-  "updated": "2026-11-22T12:00:00Z"
+  "updated": "2026-12-21T12:00:00Z"
  },
  "water_monthly": {
   "title": "Water supply and use (ACWD)",
   "description": "Alameda County Water District (serves Fremont, Newark and Union City): potable water supplied, residential use and residential gallons per person per day, by month since July 2014, from the State Water Resources Control Board urban retail water supplier reports on data.ca.gov (ODC-BY). Fetched by tools/refresh_apis.py water; first read Oct 29, 2026.",
-  "updated": "2026-11-22T12:00:00Z"
+  "updated": "2026-12-21T12:00:00Z"
  },
  "permits_by_income": {
   "title": "Permits by income level (HCD)",
@@ -382,12 +382,12 @@
  "drought_years": {
   "title": "Drought weeks (U.S. Drought Monitor)",
   "description": "Weeks per year with any part of Alameda County abnormally dry (D0) or in moderate to exceptional drought (D1 to D4), the worst level reached, and the latest week, from U.S. Drought Monitor county statistics (National Drought Mitigation Center, USDA, NOAA, NASA). Fetched by tools/refresh_apis.py usdm; first read Oct 29, 2026.",
-  "updated": "2026-11-22T12:00:00Z"
+  "updated": "2026-12-21T12:00:00Z"
  },
  "nursing_homes": {
   "title": "Nursing homes (Care Compare)",
   "description": "Every Medicare- or Medicaid-certified nursing home in Fremont with certified beds, average residents, overall, inspection, staffing and quality star ratings, ownership, fines and last inspection date, from the CMS Provider Information dataset (Medicare Care Compare). Fetched by tools/refresh_apis.py cms; first read Oct 29, 2026.",
-  "updated": "2026-10-29T12:00:00Z"
+  "updated": "2026-12-21T12:00:00Z"
  },
  "zip_profile": {
   "title": "ZIP code profiles",
