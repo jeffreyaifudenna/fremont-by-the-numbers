@@ -1,6 +1,6 @@
 # FremontCaByTheNumbers.com — full text
 
-> FremontCaByTheNumbers.com offers free, open access to public data, built with Claude. It republishes figures that public sources have already published about Fremont, California, and shows each figure with its source and date. Data as of 2026-12-21. Links in this file marked "source" go to the page a figure was read from.
+> FremontCaByTheNumbers.com offers free, open access to public data, built with Claude. It republishes figures that public sources have already published about Fremont, California, and shows each figure with its source and date. Data as of 2026-12-27. Links in this file marked "source" go to the page a figure was read from.
 
 
 ---
@@ -383,14 +383,13 @@ Source note: Zillow Research, ZORI (smoothed), city of Fremont, through Nov 2026
 
 ## Mortgage rates
 The national average for a 30-year fixed loan, and what it means for a typical Fremont home.
-- 30-year fixed mortgage rate (U.S. average): **7.15%** — Week of Dec 17, 2026 · Freddie Mac via FRED. A year earlier: 6.21%. [source](https://fred.stlouisfed.org/series/MORTGAGE30US)
-- Estimated monthly payment on a typical Fremont home (principal and interest): **$7,650** — Estimate · Zillow home value (Nov 30, 2026) and the latest weekly rate. With 20% down on $1,415,767 over 30 years. Base property tax adds about $1,180 a month; insurance and any HOA are extra. [source](https://fred.stlouisfed.org/series/MORTGAGE30US)
+- 30-year fixed mortgage rate (U.S. average): **7.21%** — Week of Dec 24, 2026 · Freddie Mac via FRED. A year earlier: 6.18%. [source](https://fred.stlouisfed.org/series/MORTGAGE30US)
+- Estimated monthly payment on a typical Fremont home (principal and interest): **$7,696** — Estimate · Zillow home value (Nov 30, 2026) and the latest weekly rate. With 20% down on $1,415,767 over 30 years. Base property tax adds about $1,180 a month; insurance and any HOA are extra. [source](https://fred.stlouisfed.org/series/MORTGAGE30US)
 
 ### 30-year mortgage rate, past two years
 Weekly U.S. average
 | Item | 30-year fixed rate |
 | --- | --- |
-| Dec 19, 2024 | 6.72% |
 | Dec 26, 2024 | 6.85% |
 | Jan 2, 2025 | 6.91% |
 | Jan 9, 2025 | 6.93% |
@@ -495,6 +494,7 @@ Weekly U.S. average
 | Dec 3, 2026 | 7.21% |
 | Dec 10, 2026 | 7.23% |
 | Dec 17, 2026 | 7.15% |
+| Dec 24, 2026 | 7.21% |
 Source note: Freddie Mac Primary Mortgage Market Survey, via FRED (series MORTGAGE30US). A national average for borrowers with good credit; quotes in Fremont vary by lender and borrower.View source: FRED: 30-Year Fixed Rate Mortgage Average (Freddie Mac)
 
 ## Buying: the current market
@@ -536,7 +536,7 @@ Fremont’s state housing target for 2023–2031 and how far along it is.
 - State target for 2023–2031 (RHNA): **12,897** — 2023–2031 · City of Fremont Housing Element page and 2025 APR staff report [source](https://fremont.gov/government/departments/community-development/planning-building-permit-services/plans-maps-guidelines/general-plan/housing-element)
 - Still to permit after 2025: **11,407** — After 2025 · City of Fremont 2025 Annual Progress Report staff report [source](https://fremontcityca.iqm2.com/Citizens/Detail_LegiFile.aspx?CssClass=&Frame=&ID=5659&MediaPosition=&MeetingID=2073&amp=&amp=&amp=&amp=)
 - Affordable homes about to start construction: **918** — Fall 2026 · Hoodline [source](https://hoodline.com/2026/10/fremont-project-set-to-break-ground-on-335-unit-downtown-development-first-of-918-affordable-homes/)
-- Units permitted in 2026 (Census survey): **746** — Year to date through Oct · Census Building Permits Survey. 687 of them in buildings of five or more units. [source](https://www2.census.gov/econ/bps/Place/West%20Region/we2610y.txt)
+- Units permitted in 2026 (Census survey): **925** — Year to date through Nov · Census Building Permits Survey. 837 of them in buildings of five or more units. [source](https://www2.census.gov/econ/bps/Place/West%20Region/we2611y.txt)
 
 ### Progress toward the 2023–2031 housing target, by income level
 Permitted so far vs still remaining
@@ -560,7 +560,7 @@ Census Building Permits Survey; the last bar is year to date
 | 2023 | 147 | 26 | 508 |
 | 2024 | 77 | 19 | 35 |
 | 2025 | 90 | 4 | 341 |
-| 2026 | 55 | 4 | 687 |
+| 2026 | 84 | 4 | 837 |
 Source note: U.S. Census Bureau, Building Permits Survey, place-level files (Fremont city). Click a bar to open that year’s file.View source: U.S. Census Bureau: Building Permits Survey, place-level files (West Region)
 
 ### Permits by income level, each year
@@ -651,7 +651,7 @@ County-wide figures; Fremont-specific prices are not published.
 - Rent by bedroom: Census ACS median gross rent by bedrooms (2015–2019 and 2020–2024; capped at $3,501) and HUD Fair Market Rents FY2025–26 for the Oakland-Fremont area. Read Oct 24, 2026.
 - Zillow history: Monthly Zillow Home Value Index and Observed Rent Index for Fremont city, Jan 2015 to Nov 2026, from Zillow Research city-level files. Read Dec 21, 2026.
 - 30-year mortgage rate: Weekly U.S. average 30-year fixed mortgage rate over the past two years, from Freddie Mac's Primary Mortgage Market Survey as published on FRED (series MORTGAGE30US). A national figure, not a Fremont one. Fetched by tools/refresh_apis.py.
-- Voters and city facts: Nov 2024 turnout (Alameda County ROV), May 2026 registration by party (CA Secretary of State), affordable units, city FTEs and credit rating (City of Fremont). Read Oct 24, 2026.
+- Voters and city facts: Nov 2024 turnout (Alameda County ROV), Oct 2026 registration by party (CA Secretary of State, read Dec 27, 2026), affordable units, city FTEs and credit rating (City of Fremont). Other rows read Oct 24, 2026.
 - Housing permits and target: Units permitted in 2025 and progress toward Fremont's 2023–2031 RHNA target, from the city's 2025 Annual Progress Report staff report (Planning Commission, Feb 26, 2026). Self-reported by the city; HCD does not verify it.
 - Building permits (Census survey): Housing units permitted in Fremont by building type (single-family, 2 to 4 units, 5 or more), buildings and construction value, each year since 2018 plus the current year to date, from the U.S. Census Bureau Building Permits Survey place-level files. Fetched by tools/refresh_apis.py bps; first read Oct 29, 2026.
 - Housing target by income: RHNA target, units permitted 2023–2025, units remaining, and 2025 permits by income level, from the city's 2025 Annual Progress Report staff report. ADUs are assigned to income levels using ABAG affordability assumptions.
@@ -1140,7 +1140,7 @@ Note: Attendance figures for Fremont events come from news coverage, not organiz
 
 ## Weather for the outdoors
 Thirty-year normals for Fremont: mild, dry summers and wet winters. Plus whether the county is in drought.
-- Alameda County drought status this week: **No drought** — Week of Dec 15, 2026 · U.S. Drought Monitor. 100% of the county is free of drought and abnormal dryness. [source](https://droughtmonitor.unl.edu/DmData/TimeSeries.aspx?aoi=county&fips=06001)
+- Alameda County drought status this week: **No drought** — Week of Dec 22, 2026 · U.S. Drought Monitor. 100% of the county is free of drought and abnormal dryness. [source](https://droughtmonitor.unl.edu/DmData/TimeSeries.aspx?aoi=county&fips=06001)
 - Weeks in drought in 2025: **0** — 2025 · U.S. Drought Monitor. Worst level reached: D0 abnormally dry. 41 weeks were at least abnormally dry. [source](https://droughtmonitor.unl.edu/DmData/TimeSeries.aspx?aoi=county&fips=06001)
 
 ### Weeks of drought in Alameda County, by year
@@ -1155,7 +1155,7 @@ Weeks with any part of the county abnormally dry, and in moderate drought or wor
 | 2024 | 17 | 0 |
 | 2025 | 41 | 0 |
 | 2026 | 4 | 0 |
-Source note: U.S. Drought Monitor county statistics, produced by the National Drought Mitigation Center with USDA, NOAA and NASA. 2021 reached exceptional drought (D4); the latest week is Dec 15, 2026.View source: U.S. Drought Monitor: Alameda County time series
+Source note: U.S. Drought Monitor county statistics, produced by the National Drought Mitigation Center with USDA, NOAA and NASA. 2021 reached exceptional drought (D4); the latest week is Dec 22, 2026.View source: U.S. Drought Monitor: Alameda County time series
 
 ### Typical daily high and low temperature (°F)
 | Item | Daily high | Daily low |
@@ -1191,7 +1191,7 @@ Source note: NOAA 1991–2020 climate normals, Fremont station.View source: NOAA
 | Dec | 3.0 |
 Source note: NOAA 1991–2020 climate normals. Almost all rain falls November through April.View source: NOAA NCEI: 1991–2020 climate normals
 - Parks and facilities: City park counts and acreage, Trust for Public Land ParkScore, libraries and community centers. Read Oct 24, 2026.
-- City rankings: Fremont's rank in 2025–26 national city rankings, read from each WalletHub ranking table (and Trust for Public Land ParkScore) on Oct 24, 2026, with category ranks and publication dates.
+- City rankings: Fremont's rank in 2025–26 national city rankings, read from each WalletHub ranking table (and Trust for Public Land ParkScore) on Oct 24, 2026 (Most Caring Cities on Dec 27, 2026), with category ranks and publication dates.
 - Events and recreation: Signature annual events, Mission Peak, the 2022 Parks & Recreation Master Plan inventory, pickleball, dog parks, Aqua Adventure, recreation registrants and facilities. Read Oct 24, 2026.
 - City parks list: City of Fremont parks by name, type, status and acreage, from the city's park inventory. Read Oct 24, 2026.
 - Regional parks in Fremont: East Bay Regional Park District parks in Fremont with acreage, from EBRPD park pages and news releases. Read Oct 24, 2026.
@@ -1303,19 +1303,19 @@ Note: Census American Community Survey five-year estimates for 2020–2024 unles
 Note: Budget figures are from the City’s FY 2026/27 Adopted Operating Budget (Summary of All Funds). The all-funds total is total uses, which includes transfers between funds; spending before transfers is about $408 million. The employee count is from the FY 2025/26 proposed budget and the bond rating from the City’s FY 2024-25 financial report (AA+, stable); it was not checked against S&P directly.
 
 ## Voters and elections
-- Registered voters: **122,891** — May 18, 2026 · CA Secretary of State [source](https://elections.cdn.sos.ca.gov/ror/15day-primary-2026/politicalsub.pdf)
+- Registered voters: **123,659** — Oct 19, 2026 · CA Secretary of State [source](https://elections.cdn.sos.ca.gov/ror/15day-gen-2026/politicalsub.pdf)
 - Turnout, November 2024: **69.9%** — Nov 2024 · Alameda County Registrar of Voters [source](https://acvote.alamedacountyca.gov/acvote-assets/02_election_information/SOV/20241105/District%20Canvas%20-%20General%20Election.pdf)
 - Ballots cast by mail, November 2024: **73,768** — Nov 2024 · Alameda County Registrar of Voters [source](https://acvote.alamedacountyca.gov/acvote-assets/02_election_information/SOV/20241105/District%20Canvas%20-%20General%20Election.pdf)
 
 ### Voter registration by party
-As of May 18, 2026
+As of Oct 19, 2026
 | Item | Registered voters |
 | --- | --- |
-| Democratic | 58,482 |
-| No party preference | 40,647 |
-| Republican | 18,407 |
-| American Independent | 3,037 |
-| Other parties (Libertarian, Green, Peace and Freedom, other, unknown) | 2,318 |
+| Democratic | 58,894 |
+| No party preference | 41,037 |
+| Republican | 18,324 |
+| American Independent | 3,090 |
+| Other parties (Libertarian, Green, Peace and Freedom, other, unknown) | 2,314 |
 Source note: California Secretary of State, Report of Registration.View source: CA Secretary of State: Report of Registration
 
 ## City services: FremontApp requests
@@ -1568,8 +1568,8 @@ Source note: State Water Resources Control Board, urban retail water supplier mo
 
 ## Getting around
 - Average commute, one way: **30.3 min** — 2020–2024 · Census QuickFacts profile [source](https://www.census.gov/quickfacts/fact/table/fremontcitycalifornia/PST045225)
-- Fremont BART, weekday riders: **2,696** — Sep 2026 (preliminary) · BART Monthly Ridership Snapshot [source](https://www.bart.gov/sites/default/files/2026-10/202609%20Monthly%20Ridership%20Snapshot.pdf)
-- Warm Springs BART, weekday riders: **1,634** — Sep 2026 (preliminary) · BART Monthly Ridership Snapshot [source](https://www.bart.gov/sites/default/files/2026-10/202609%20Monthly%20Ridership%20Snapshot.pdf)
+- Fremont BART, weekday riders: **2,722** — Oct 2026 (preliminary) · BART Monthly Ridership Snapshot [source](https://www.bart.gov/sites/default/files/2026-11/202610%20Monthly%20Ridership%20Snapshot.pdf)
+- Warm Springs BART, weekday riders: **1,691** — Oct 2026 (preliminary) · BART Monthly Ridership Snapshot [source](https://www.bart.gov/sites/default/files/2026-11/202610%20Monthly%20Ridership%20Snapshot.pdf)
 - Lane miles of city streets: **1,095.2** — 2024 · MTC Pavement Condition Index table [source](https://mtc.ca.gov/sites/default/files/documents/2026-01/PCI_table2024DataJanuary2026Update.pdf)
 - Traffic signals: **233** — Current · City of Fremont [source](https://fremont.gov/government/departments/transportation-engineering/traffic-signals)
 
@@ -1594,7 +1594,7 @@ Average weekday, by fiscal year
 Source note: BART ridership via DataSF (dataset m2xz-p7ja).View source: BART Daily Station Exits (DataSF)
 
 ### BART weekday riders, month by month
-Average weekday, Dec 2025 to Sep 2026 (preliminary)
+Average weekday, Dec 2025 to Oct 2026 (preliminary)
 | Item | Fremont | Warm Springs / South Fremont |
 | --- | --- | --- |
 | Dec 2025 | 1,959 | 1,149 |
@@ -1607,7 +1607,8 @@ Average weekday, Dec 2025 to Sep 2026 (preliminary)
 | Jul 2026 | 2,479 | 1,482 |
 | Aug 2026 | 2,584 | 1,546 |
 | Sep 2026 | 2,696 | 1,634 |
-Source note: BART Monthly Ridership Snapshots, one per month. BART marks the figures preliminary and subject to restatement.View source: BART Monthly Ridership Snapshot, September 2026
+| Oct 2026 | 2,722 | 1,691 |
+Source note: BART Monthly Ridership Snapshots, one per month. BART marks the figures preliminary and subject to restatement.View source: BART Monthly Ridership Snapshot, October 2026
 
 ### Busiest highway segments
 Average annual daily traffic, 2024
@@ -1643,7 +1644,7 @@ Lower is better
 | Best Places to Raise a Family | WalletHub | #1 of 182 | May 26, 2026 | Socio-economics #1, education & child care #2, health & safety #5, affordability #13, family fun #81 [source](https://wallethub.com/edu/best-cities-for-families/4435) |
 | Least Stressed Cities | WalletHub | #1 of 182 | Jul 6, 2026 | Least stressed overall (last on WalletHub's most-stressed list); least health & safety stress, 2nd-least financial stress [source](https://wallethub.com/edu/most-least-stressed-cities/22759) |
 | Best Cities for Women | WalletHub | #3 of 182 | Sep 21, 2026 | Women's healthcare & safety #5, economic & social well-being #19 [source](https://wallethub.com/edu/best-and-worst-cities-for-women/127627) |
-| Most Caring Cities | WalletHub | #5 of 100 | Dec 8, 2025 | Caring for the vulnerable #7, caring for the community #20, caring in the workforce #32 [source](https://wallethub.com/edu/most-caring-cities/17814) |
+| Most Caring Cities | WalletHub | #7 of 100 | Dec 7, 2026 | Caring for the vulnerable #7, caring for the community #18, caring in the workforce #25 [source](https://wallethub.com/edu/most-caring-cities/17814) |
 | Greenest Cities | WalletHub | #7 of 100 | Sep 30, 2026 | Environment #1, energy sources #1, lifestyle & policy #40, transportation #70 [source](https://wallethub.com/edu/most-least-green-cities/16246) |
 | Safest Cities | WalletHub | #14 of 182 | Oct 19, 2026 | Home & community safety #16, financial safety #41, natural-disaster risk #94 [source](https://wallethub.com/edu/safest-cities-in-america/41926) |
 | Healthiest Cities | WalletHub | #19 of 182 | Mar 30, 2026 | Health care #7, fitness #17, food #20, green space #69 [source](https://wallethub.com/edu/healthiest-cities/31072) |
@@ -1661,7 +1662,7 @@ Source note: WalletHub ranking pages and Trust for Public Land ParkScore. Rankin
 - Languages at home: Language spoken at home, residents 5 and older, ACS 2020–2024 table C16001. Read Oct 24, 2026; checked against the Census API Oct 29, 2026.
 - Asian communities: Share of Fremont residents by Asian group (alone), ACS 2020–2024 table DP05. Read Oct 24, 2026.
 - City services and budget: FY 2026–27 adopted budget (general fund $289.1M; all funds $427.1M total uses), police calls for service, and Fremont Unified enrollment. From the City's adopted budget and agency pages; budget read Oct 26, 2026.
-- Voters and city facts: Nov 2024 turnout (Alameda County ROV), May 2026 registration by party (CA Secretary of State), affordable units, city FTEs and credit rating (City of Fremont). Read Oct 24, 2026.
+- Voters and city facts: Nov 2024 turnout (Alameda County ROV), Oct 2026 registration by party (CA Secretary of State, read Dec 27, 2026), affordable units, city FTEs and credit rating (City of Fremont). Other rows read Oct 24, 2026.
 - FremontApp requests summary: Service requests created, closed and open and average days to close for Jul 1–Sep 30, 2026 (the dashboard's default range), from the city's FremontApp dashboard.
 - Top FremontApp requests: Ten most common FremontApp request types, Jul 1–Sep 30, 2026, from the city's FremontApp dashboard.
 - Point-in-time counts: Unhoused residents in Fremont from point-in-time counts, 2017–2026, as shown on the city's Homeless Response dashboard.
@@ -1675,10 +1676,10 @@ Source note: WalletHub ranking pages and Trust for Public Land ParkScore. Rankin
 - Streets and traffic facts: Street network facts from the City of Fremont, Fremont PD and MTC, fatal-crash victim shares, and the 2025 Community Survey traffic results. Each row names its source. Read Oct 24, 2026.
 - How Fremont gets to work: Census ACS 2020–2024 table DP03: workers 16+ by way of getting to work. Read Oct 24, 2026.
 - BART weekday exits: Average weekday exits at Fremont and Warm Springs stations, FY 2019, 2024 and 2025, averaged from BART daily station exits (DataSF). Read Oct 24, 2026.
-- BART weekday riders by month: Average weekday riders at Fremont and Warm Springs / South Fremont stations, Dec 2025 to Sep 2026, from BART's Monthly Ridership Snapshots (preliminary, subject to restatement). Read Nov 22, 2026.
+- BART weekday riders by month: Average weekday riders at Fremont and Warm Springs / South Fremont stations, Dec 2025 to Oct 2026, from BART's Monthly Ridership Snapshots (preliminary, subject to restatement). Read Dec 27, 2026.
 - Highway traffic volumes: Caltrans 2024 annual average daily traffic at selected count points on highways through Fremont. Read Oct 24, 2026.
 - Pavement condition: MTC Pavement Condition Index (three-year moving average) 2022–2024 for Fremont and the Bay Area, Jan 2026 update. Read Oct 24, 2026.
-- City rankings: Fremont's rank in 2025–26 national city rankings, read from each WalletHub ranking table (and Trust for Public Land ParkScore) on Oct 24, 2026, with category ranks and publication dates.
+- City rankings: Fremont's rank in 2025–26 national city rankings, read from each WalletHub ranking table (and Trust for Public Land ParkScore) on Oct 24, 2026 (Most Caring Cities on Dec 27, 2026), with category ranks and publication dates.
 
 
 ---
@@ -2053,7 +2054,7 @@ Source note: City of Fremont Fire Department, incident summaries for 2025. About
 ## Earthquakes
 Fremont sits on the Hayward Fault. These are the earthquakes the U.S. Geological Survey recorded within 50 km (31 miles) of City Hall.
 - Earthquakes of magnitude 2.5+ within 50 km, 2025: **78** — 2025 · USGS. Largest: magnitude 4.3. [source](https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&latitude=37.5483&longitude=-121.9886&maxradiuskm=50&eventtype=earthquake&starttime=2025-01-01&endtime=2026-01-01&minmagnitude=2.5)
-- Magnitude 2.5+ so far in 2026: **73** — Year to date through Dec 21 · USGS. Largest: magnitude 4.6. [source](https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&latitude=37.5483&longitude=-121.9886&maxradiuskm=50&eventtype=earthquake&starttime=2026-01-01&endtime=2027-01-01&minmagnitude=2.5)
+- Magnitude 2.5+ so far in 2026: **80** — Year to date through Dec 27 · USGS. Largest: magnitude 4.6. [source](https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&latitude=37.5483&longitude=-121.9886&maxradiuskm=50&eventtype=earthquake&starttime=2026-01-01&endtime=2027-01-01&minmagnitude=2.5)
 - Largest within 50 km since 2000: **5.5** — Oct 30, 2007 · USGS. 6 km NNE of East Foothills, California, about 23 km from City Hall. [source](https://earthquake.usgs.gov/earthquakes/eventpage/nc40204628)
 
 ### Earthquakes within 50 km, by year
@@ -2070,7 +2071,7 @@ Magnitude 2.5 or more; the current year is partial
 | 2023 | 37 | 3 |
 | 2024 | 26 | 0 |
 | 2025 | 78 | 9 |
-| 2026 | 73 | 6 |
+| 2026 | 80 | 7 |
 Source note: USGS earthquake catalog (ComCat) API, events within 50 km of Fremont City Hall. Click a bar to see that year’s count at USGS.View source: USGS: Earthquake catalog search
 
 ### The largest nearby earthquakes since 2000
@@ -2128,7 +2129,7 @@ State crash database, all police agencies. Hollow point: year to date
 | 2023 | 1,876 | 806 |
 | 2024 | 2,003 | 884 |
 | 2025 | 1,868 | 800 |
-| 2026 | 1,666 | 799 |
+| 2026 | 1,701 | 812 |
 Source note: California Highway Patrol, California Crash Reporting System (CCRS), on the California Open Data Portal. Counts every report for a crash inside city limits, including the freeway crashes the CHP handles; Fremont PD files only part of them.View source: California Open Data: California Crash Reporting System (CHP)
 
 ### Fatal crashes on city streets: two sources
@@ -2166,7 +2167,7 @@ Fremont among 62 California cities of 100,001–250,000 people; rank 1 is worst
 | Composite | 207 | 62 of 62 [source](https://www.ots.ca.gov/rankings/fremont-2023) |
 Source note: California Office of Traffic Safety, 2023 rankings. A high rank number means fewer crashes than most similar cities; DUI arrests are the exception.View source: California Office of Traffic Safety: 2023 rankings
 - Reported crime by city: Violent and property crimes by type and year, 2015–2025, for Fremont. California DOJ OpenJustice, Crimes and Clearances file (published July 2026). 2025 is incomplete for Fremont.
-- City rankings: Fremont's rank in 2025–26 national city rankings, read from each WalletHub ranking table (and Trust for Public Land ParkScore) on Oct 24, 2026, with category ranks and publication dates.
+- City rankings: Fremont's rank in 2025–26 national city rankings, read from each WalletHub ranking table (and Trust for Public Land ParkScore) on Oct 24, 2026 (Most Caring Cities on Dec 27, 2026), with category ranks and publication dates.
 - Police and survey facts: Fremont PD calls for service, staffing and 911 answer times, plus the City's 2025 Community Survey safety results. Each row names its source. Read Oct 24, 2026.
 - Crime by month (FBI): Violent and property offenses, clearances and rates per 100,000 residents reported by Fremont Police Department to the FBI, by month since 2019, with California and U.S. rates, from the FBI Crime Data Explorer API (agency CA0010500). No 2021 data (NIBRS transition). Fetched by tools/refresh_apis.py fbi; first read Oct 29, 2026.
 - Crime clearances: Violent and property crimes reported and cleared: Fremont 2015–2025 and California 2020–2025. California DOJ Crimes and Clearances (July 2026 release). Read Oct 24, 2026.
@@ -2337,7 +2338,7 @@ Source note: U.S. EPA AirData, annual AQI by county (pre-generated files). The 2
 - Leapfrog safety grades: Leapfrog Hospital Safety Grades for Washington Hospital and Kaiser Fremont, Spring 2023 to Spring 2026. Read Oct 24, 2026.
 - Nursing homes (Care Compare): Every Medicare- or Medicaid-certified nursing home in Fremont with certified beds, average residents, overall, inspection, staffing and quality star ratings, ownership, fines and last inspection date, from the CMS Provider Information dataset (Medicare Care Compare). Fetched by tools/refresh_apis.py cms; first read Oct 29, 2026.
 - Adult health (CDC PLACES): Modeled adult health prevalence for Fremont with 95% ranges, CDC PLACES 2025 release (mostly 2023 data). Read Oct 24, 2026.
-- City rankings: Fremont's rank in 2025–26 national city rankings, read from each WalletHub ranking table (and Trust for Public Land ParkScore) on Oct 24, 2026, with category ranks and publication dates.
+- City rankings: Fremont's rank in 2025–26 national city rankings, read from each WalletHub ranking table (and Trust for Public Land ParkScore) on Oct 24, 2026 (Most Caring Cities on Dec 27, 2026), with category ranks and publication dates.
 - Air quality by county: Days by Air Quality Index category, median and maximum AQI for Alameda and Santa Clara counties, 2023 and 2024, from the U.S. EPA AirData pre-generated files (annual AQI by county). Checked against the EPA files Oct 29, 2026; the 2025 file does not yet include Bay Area counties.
 
 
@@ -3573,7 +3574,7 @@ The average Fremont, CA commute is 30.3 minutes each way. See how many drive, wo
 About 30 minutes each way, on average.
 That is the mean travel time to work for Fremont residents in 2020–2024 (Census QuickFacts).
 53.8% of workers drive alone, 32.1% work from home, 7.3% carpool and 3.8% take public transit (Census ACS, 2020–2024).
-Fremont’s two BART stations averaged 2,696 (Fremont) and 1,634 (Warm Springs / South Fremont) riders per weekday in Sep 2026 (BART, preliminary).
+Fremont’s two BART stations averaged 2,722 (Fremont) and 1,691 (Warm Springs / South Fremont) riders per weekday in Oct 2026 (BART, preliminary).
 See all jobs and income data for Fremont →
 
 ## The main figures
@@ -3596,7 +3597,7 @@ Workers 16 and over, 2020–2024
 Source note: Census ACS table DP03.View source: Census ACS 2020–2024, table DP03
 
 ### BART weekday riders, month by month
-Average weekday, Dec 2025 to Sep 2026 (preliminary)
+Average weekday, Dec 2025 to Oct 2026 (preliminary)
 | Item | Fremont | Warm Springs / South Fremont |
 | --- | --- | --- |
 | Dec 2025 | 1,959 | 1,149 |
@@ -3609,12 +3610,13 @@ Average weekday, Dec 2025 to Sep 2026 (preliminary)
 | Jul 2026 | 2,479 | 1,482 |
 | Aug 2026 | 2,584 | 1,546 |
 | Sep 2026 | 2,696 | 1,634 |
-Source note: BART Monthly Ridership Snapshots, one per month. BART marks the figures preliminary and subject to restatement.View source: BART Monthly Ridership Snapshot, September 2026
+| Oct 2026 | 2,722 | 1,691 |
+Source note: BART Monthly Ridership Snapshots, one per month. BART marks the figures preliminary and subject to restatement.View source: BART Monthly Ridership Snapshot, October 2026
 
 ## More quick answers
 - Census QuickFacts profile: Fremont city profile from Census QuickFacts: mostly ACS 2020–2024 5-year survey estimates, with age and race from Census population estimates. Read Oct 24, 2026.
 - How Fremont gets to work: Census ACS 2020–2024 table DP03: workers 16+ by way of getting to work. Read Oct 24, 2026.
-- BART weekday riders by month: Average weekday riders at Fremont and Warm Springs / South Fremont stations, Dec 2025 to Sep 2026, from BART's Monthly Ridership Snapshots (preliminary, subject to restatement). Read Nov 22, 2026.
+- BART weekday riders by month: Average weekday riders at Fremont and Warm Springs / South Fremont stations, Dec 2025 to Oct 2026, from BART's Monthly Ridership Snapshots (preliminary, subject to restatement). Read Dec 27, 2026.
 
 
 ---
@@ -3883,7 +3885,7 @@ Why FremontCaByTheNumbers.com exists (fair, free access to public data), plus it
 
 ## Datasets behind the site
 Each dataset is one file. For each: what it holds, when it was last read, and whether a check is due.
-Note: “We last read it” is the date this site last copied the figures from the publisher. “Next check” is this site’s own plan (refreshes are run by hand, once a month), not a date the publisher announced. A dataset is flagged Check due when it is older than one cycle of its schedule (monthly 45 days, quarterly 105, twice a year 200, yearly 400, every two years 800) and Old at twice that. Judged as of Dec 21, 2026. A yearly dataset can show Check due only because the publisher has not released a newer edition yet.
+Note: “We last read it” is the date this site last copied the figures from the publisher. “Next check” is this site’s own plan (refreshes are run by hand, once a month), not a date the publisher announced. A dataset is flagged Check due when it is older than one cycle of its schedule (monthly 45 days, quarterly 105, twice a year 200, yearly 400, every two years 800) and Old at twice that. Judged as of Dec 27, 2026. A yearly dataset can show Check due only because the publisher has not released a newer edition yet.
 
 ## Why this site exists
 Fair, free access to public data. Public data should be easy for everyone to find, not just people with money or technical skill. Anyone with time and the right tools can gather these figures; this site does it once, in the open, so no one has to. A more equitable world starts with fair and free access. The code and data are open on GitHub. Cheers to Fremont: it’s why I made this.
@@ -3967,7 +3969,7 @@ On Oct 25, 2026 the site was trimmed: figures that were out of date, duplicated 
 - FremontElectricity accounts, solar accounts, default plan <https://avaenergy.org/community/who-we-serve/fremont/>
 - Ava Community Energy, Plans and RatesAva Community Energy Bright Choice generation rate discount vs PG&E <https://avaenergy.org/your-energy-options/plans-and-rates/rates/>
 - 2026 Joint Rate Comparison (rates as of Mar 2026)Electricity rate and average bill <https://avaenergy.org/wp-content/uploads/2026/06/Joint-Rate-Mailer-2025-Power-Mix-2025-Vintage-260616_Eng.pdf>
-- Monthly Ridership Snapshot, September 2026Fremont and Warm Springs station ridership <https://www.bart.gov/sites/default/files/2026-10/202609%20Monthly%20Ridership%20Snapshot.pdf>
+- Monthly Ridership Snapshot, October 2026Fremont and Warm Springs station ridership <https://www.bart.gov/sites/default/files/2026-11/202610%20Monthly%20Ridership%20Snapshot.pdf>
 - BART Daily Station Exits datasetAverage weekday exits at Fremont and Warm Springs, FY 2019, 2024, 2025 <https://data.sf.gov/resource/m2xz-p7ja.json>
 - Member profile: Alameda County Water DistrictResidential water use per person <https://bawsca.org/members/profiles/alameda>
 - BLS, Consumer Price Index, San Francisco-Oakland-Hayward – August 2026 (released Sep 11, 2026)Grocery prices (food at home) change over the past year, SF–Oakland–Hayward CPI <https://www.bls.gov/regions/west/news-release/consumerpriceindex_sanfrancisco.htm>
@@ -4008,7 +4010,7 @@ On Oct 25, 2026 the site was trimmed: figures that were out of date, duplicated 
 - Crimes and Clearances, 1985–2025 (annual and monthly CSV)Reported crime by type and year for Fremont <https://openjustice.doj.ca.gov/data>
 - California Crash Reporting System (CCRS)Crash reports, injuries and deaths inside Fremont by year <https://data.ca.gov/dataset/ccrs>
 - OTS Crash Rankings: Fremont, 2023Crash rankings among similar-size cities <https://www.ots.ca.gov/rankings/fremont-2023>
-- Report of Registration as of May 18, 2026Registered voters by party <https://elections.cdn.sos.ca.gov/ror/15day-primary-2026/politicalsub.pdf>
+- Report of Registration as of May 18, 2026Registered voters by party <https://elections.cdn.sos.ca.gov/ror/15day-gen-2026/politicalsub.pdf>
 - 2024 Traffic Volumes (AADT) GIS serviceDaily vehicles on I-880, I-680, SR-84, SR-238 and SR-262 <https://caltrans-gis.dot.ca.gov/arcgis/rest/services/CHHighway/Traffic_AADT/MapServer/0>
 - Train schedulesTrains stopping at Fremont-Centerville <https://www.capitolcorridor.org/trainschedule/Train_Schedules.pdf>
 - Nursing home provider information (Care Compare)Nursing homes, beds, star ratings and fines <https://data.cms.gov/provider-data/dataset/4pq5-n9py>
@@ -4134,7 +4136,7 @@ On Oct 25, 2026 the site was trimmed: figures that were out of date, duplicated 
 - U.S. Census Bureau, Building Permits Survey <https://www2.census.gov/econ/bps/Place/West%20Region/we2023a.txt>
 - U.S. Census Bureau, Building Permits Survey <https://www2.census.gov/econ/bps/Place/West%20Region/we2024a.txt>
 - U.S. Census Bureau, Building Permits Survey <https://www2.census.gov/econ/bps/Place/West%20Region/we2025a.txt>
-- U.S. Census Bureau, Building Permits Survey <https://www2.census.gov/econ/bps/Place/West%20Region/we2610y.txt>
+- U.S. Census Bureau, Building Permits Survey <https://www2.census.gov/econ/bps/Place/West%20Region/we2611y.txt>
 - U.S. Census Bureau, 2022 Economic Census, Retail Trade (EC2244BASIC), Fremont cityGrocery and convenience retailers in Fremont (NAICS 4451) <https://data.census.gov/api/access/data/table?id=ECNBASIC2022.EC2244BASIC&g=160XX00US0626000&n=4451>
 - U.S. Census Bureau, 2022 Economic Census, Accommodation and Food Services (EC2272BASIC), Fremont cityRestaurants and other eating places in Fremont (NAICS 7225) <https://data.census.gov/api/access/data/table?id=ECNBASIC2022.EC2272BASIC&g=160XX00US0626000>
 - U.S. Census Bureau, ACS 1-Year Estimates 2024, Table S2201, Fremont cityShare of Fremont households that received CalFresh/SNAP benefits in the past 12 months <https://data.census.gov/api/access/data/table?id=ACSST1Y2024.S2201&g=160XX00US0626000>

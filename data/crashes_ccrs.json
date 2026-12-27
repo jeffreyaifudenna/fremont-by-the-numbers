@@ -9,5 +9,5 @@
   {"year": 2023, "reports": 1876, "injury_crashes": 806, "fatal_crashes": 11, "killed": 11, "injured": 1101, "fpd_reports": 572, "fpd_fatal": 6, "status": "Full year"},
   {"year": 2024, "reports": 2003, "injury_crashes": 884, "fatal_crashes": 17, "killed": 20, "injured": 1204, "fpd_reports": 583, "fpd_fatal": 9, "status": "Full year"},
   {"year": 2025, "reports": 1868, "injury_crashes": 800, "fatal_crashes": 14, "killed": 15, "injured": 1070, "fpd_reports": 406, "fpd_fatal": 7, "status": "Full year"},
-  {"year": 2026, "reports": 1666, "injury_crashes": 799, "fatal_crashes": 4, "killed": 4, "injured": 1111, "fpd_reports": 414, "fpd_fatal": 2, "status": "Year to date through Dec 15"}
+  {"year": 2026, "reports": 1701, "injury_crashes": 812, "fatal_crashes": 4, "killed": 4, "injured": 1128, "fpd_reports": 415, "fpd_fatal": 2, "status": "Year to date through Dec 23"}
 ]

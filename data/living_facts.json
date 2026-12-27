@@ -3,18 +3,18 @@
   "id": "bart_fremont",
   "group": "Transit",
   "label": "Fremont BART, average weekday riders",
-  "value": 2696,
+  "value": 2722,
   "format": "int",
-  "period": "Sep 2026 (preliminary)",
+  "period": "Oct 2026 (preliminary)",
   "source": "BART Monthly Ridership Snapshot"
  },
  {
   "id": "bart_warm",
   "group": "Transit",
   "label": "Warm Springs/South Fremont BART, average weekday riders",
-  "value": 1634,
+  "value": 1691,
   "format": "int",
-  "period": "Sep 2026 (preliminary)",
+  "period": "Oct 2026 (preliminary)",
   "source": "BART Monthly Ridership Snapshot"
  },
  {

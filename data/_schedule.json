@@ -1,6 +1,6 @@
 {
  "run_day": 28,
- "last_run": "2026-12-21",
+ "last_run": "2026-12-27",
  "cadences": {
   "monthly": "Re-check every month",
   "quarterly": "Re-check every 3 months",
@@ -144,15 +144,15 @@
   },
   "census_profile": {
    "cadence": "annual",
-   "typical_release": "ACS 5-year each December (2021-2025 expected Dec 2026); 1-year Oct 29, 2026",
+   "typical_release": "ACS 5-year each December (2021-2025: Jan 21, 2027); 1-year Oct 29, 2026",
    "method": "download",
-   "next_check": "Dec 2026"
+   "next_check": "Jan 21, 2027"
   },
   "people_more": {
    "cadence": "annual",
    "typical_release": "ACS 5-year December; County Business Patterns mid-year",
    "method": "download",
-   "next_check": "Dec 2026"
+   "next_check": "Jan 21, 2027"
   },
   "zip_profile": {
    "cadence": "annual",
@@ -164,31 +164,31 @@
    "cadence": "annual",
    "typical_release": "ACS 5-year, December",
    "method": "download",
-   "next_check": "Dec 2026"
+   "next_check": "Jan 21, 2027"
   },
   "languages": {
    "cadence": "annual",
    "typical_release": "ACS 5-year, December",
    "method": "download",
-   "next_check": "Dec 2026"
+   "next_check": "Jan 21, 2027"
   },
   "asian_groups": {
    "cadence": "annual",
    "typical_release": "ACS 5-year, December",
    "method": "download",
-   "next_check": "Dec 2026"
+   "next_check": "Jan 21, 2027"
   },
   "rent_by_bedroom": {
    "cadence": "annual",
    "typical_release": "ACS 5-year (December); HUD Fair Market Rents each Oct 1 for the next fiscal year",
    "method": "download",
-   "next_check": "Dec 2026 (ACS) and check HUD FY2027"
+   "next_check": "Jan 21, 2027 (ACS); HUD FY2027 is out but huduser.gov blocks scripts, so read it by hand, with its reevaluation list (listed areas keep FY2026)"
   },
   "resident_industries": {
    "cadence": "annual",
    "typical_release": "ACS 5-year, December",
    "method": "download",
-   "next_check": "Dec 2026"
+   "next_check": "Jan 21, 2027"
   },
   "business": {
    "cadence": "annual",
@@ -308,7 +308,7 @@
    "cadence": "annual",
    "typical_release": "WalletHub lists publish on their own dates through the year; ParkScore each spring",
    "method": "page",
-   "next_check": "Dec 2026"
+   "next_check": "Jan 2027 (Active Lifestyle list)"
   },
   "employers": {
    "cadence": "annual",
@@ -326,7 +326,7 @@
    "cadence": "annual",
    "typical_release": "SOS Report of Registration (several per election cycle); ROV canvass after each election",
    "method": "pdf",
-   "next_check": "Nov 2026 (after the Nov 3 election canvass)"
+   "next_check": "Jan 2027 (Nov 3, 2026 turnout from the county canvass; registration is done)"
   },
   "housing_production": {
    "cadence": "annual",
@@ -416,7 +416,7 @@
    "cadence": "monthly",
    "typical_release": "BART Monthly Ridership Snapshot PDF, about 3-4 weeks after month end",
    "method": "pdf",
-   "next_check": "Nov 28, 2026 (Oct 2026 snapshot)"
+   "next_check": "Jan 28, 2027 (Nov 2026 snapshot)"
   },
   "homeless_pit": {
    "cadence": "biennial",

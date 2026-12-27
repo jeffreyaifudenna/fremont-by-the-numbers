@@ -69,7 +69,7 @@ FBN.page({
         ],
         charts: [{
           ds: 'civic_facts', type: 'hbar', x: 'label', format: 'int', filter: r => r.group === 'Registration' && r.id !== 'registered', sort: 'value',
-          title: 'Voter registration by party', sub: 'As of May 18, 2026',
+          title: 'Voter registration by party', sub: 'As of ' + ((row('civic_facts', 'registered') || {}).period || ''),
           series: [{ key: 'value', label: 'Registered voters' }],
           source: 'California Secretary of State, Report of Registration.'
         }]
@@ -156,7 +156,7 @@ FBN.page({
           source: 'BART ridership via DataSF (dataset m2xz-p7ja).'
         }, {
           ds: 'bart_monthly', type: 'line', x: 'label', format: 'int',
-          title: 'BART weekday riders, month by month', sub: 'Average weekday, Dec 2025 to Sep 2026 (preliminary)',
+          title: 'BART weekday riders, month by month', sub: 'Average weekday, ' + ((data('bart_monthly')[0] || {}).label || '') + ' to ' + ((data('bart_monthly').slice(-1)[0] || {}).label || '') + ' (preliminary)',
           series: [{ key: 'fremont', label: 'Fremont', color: 1 }, { key: 'warm_springs', label: 'Warm Springs / South Fremont', color: 2 }],
           source: 'BART Monthly Ridership Snapshots, one per month. BART marks the figures preliminary and subject to restatement.'
         }, {

@@ -21,8 +21,8 @@
  },
  "bart_monthly": {
   "title": "BART weekday riders by month",
-  "description": "Average weekday riders at Fremont and Warm Springs / South Fremont stations, Dec 2025 to Sep 2026, from BART's Monthly Ridership Snapshots (preliminary, subject to restatement). Read Nov 22, 2026.",
-  "updated": "2026-11-22T12:00:00Z"
+  "description": "Average weekday riders at Fremont and Warm Springs / South Fremont stations, Dec 2025 to Oct 2026, from BART's Monthly Ridership Snapshots (preliminary, subject to restatement). Read Dec 27, 2026.",
+  "updated": "2026-12-27T12:00:00Z"
  },
  "business": {
   "title": "Shopping and dining",
@@ -51,12 +51,12 @@
  },
  "city_rankings": {
   "title": "City rankings",
-  "description": "Fremont's rank in 2025–26 national city rankings, read from each WalletHub ranking table (and Trust for Public Land ParkScore) on Oct 24, 2026, with category ranks and publication dates.",
+  "description": "Fremont's rank in 2025–26 national city rankings, read from each WalletHub ranking table (and Trust for Public Land ParkScore) on Oct 24, 2026 (Most Caring Cities on Dec 27, 2026), with category ranks and publication dates.",
   "updated": "2026-10-24T17:10:00Z"
  },
  "civic_facts": {
   "title": "Voters and city facts",
-  "description": "Nov 2024 turnout (Alameda County ROV), May 2026 registration by party (CA Secretary of State), affordable units, city FTEs and credit rating (City of Fremont). Read Oct 24, 2026.",
+  "description": "Nov 2024 turnout (Alameda County ROV), Oct 2026 registration by party (CA Secretary of State, read Dec 27, 2026), affordable units, city FTEs and credit rating (City of Fremont). Other rows read Oct 24, 2026.",
   "updated": "2026-10-24T19:00:00Z"
  },
  "climate_kpis": {
@@ -332,17 +332,17 @@
  "mortgage_rate": {
   "title": "30-year mortgage rate",
   "description": "Weekly U.S. average 30-year fixed mortgage rate over the past two years, from Freddie Mac's Primary Mortgage Market Survey as published on FRED (series MORTGAGE30US). A national figure, not a Fremont one. Fetched by tools/refresh_apis.py.",
-  "updated": "2026-12-21T12:00:00Z"
+  "updated": "2026-12-27T12:00:00Z"
  },
  "crashes_ccrs": {
   "title": "Crash reports (state database)",
   "description": "Crash reports for crashes inside Fremont city limits by year since 2016, from the California Highway Patrol's California Crash Reporting System (CCRS) on data.ca.gov: all reports, injury and fatal crashes, people killed and injured, and the share filed by Fremont PD (the rest are CHP freeway reports). Fetched by tools/refresh_apis.py.",
-  "updated": "2026-12-21T12:00:00Z"
+  "updated": "2026-12-27T12:00:00Z"
  },
  "earthquake_years": {
   "title": "Earthquakes near Fremont, by year",
   "description": "Earthquakes of magnitude 2.5 or more within 50 km of Fremont City Hall, counted by year since 2016, from the USGS earthquake catalog API. Fetched by tools/refresh_apis.py.",
-  "updated": "2026-12-21T12:00:00Z"
+  "updated": "2026-12-27T12:00:00Z"
  },
  "earthquake_largest": {
   "title": "Largest earthquakes near Fremont",
@@ -362,7 +362,7 @@
  "building_permits": {
   "title": "Building permits (Census survey)",
   "description": "Housing units permitted in Fremont by building type (single-family, 2 to 4 units, 5 or more), buildings and construction value, each year since 2018 plus the current year to date, from the U.S. Census Bureau Building Permits Survey place-level files. Fetched by tools/refresh_apis.py bps; first read Oct 29, 2026.",
-  "updated": "2026-12-21T12:00:00Z"
+  "updated": "2026-12-27T12:00:00Z"
  },
  "crime_fbi_monthly": {
   "title": "Crime by month (FBI)",
@@ -382,7 +382,7 @@
  "drought_years": {
   "title": "Drought weeks (U.S. Drought Monitor)",
   "description": "Weeks per year with any part of Alameda County abnormally dry (D0) or in moderate to exceptional drought (D1 to D4), the worst level reached, and the latest week, from U.S. Drought Monitor county statistics (National Drought Mitigation Center, USDA, NOAA, NASA). Fetched by tools/refresh_apis.py usdm; first read Oct 29, 2026.",
-  "updated": "2026-12-21T12:00:00Z"
+  "updated": "2026-12-27T12:00:00Z"
  },
  "nursing_homes": {
   "title": "Nursing homes (Care Compare)",

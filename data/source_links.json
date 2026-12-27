@@ -22,8 +22,8 @@
    "name": "BART Daily Station Exits (DataSF)"
   },
   "bart_monthly": {
-   "url": "https://www.bart.gov/sites/default/files/2026-10/202609%20Monthly%20Ridership%20Snapshot.pdf",
-   "name": "BART Monthly Ridership Snapshot, September 2026"
+   "url": "https://www.bart.gov/sites/default/files/2026-11/202610%20Monthly%20Ridership%20Snapshot.pdf",
+   "name": "BART Monthly Ridership Snapshot, October 2026"
   },
   "business": {
    "url": "https://data.census.gov/table/CBP2023.CB2300CBP?g=860XX00US94536,94538,94539,94555",
@@ -46,7 +46,7 @@
    "name": "City of Fremont Open Data Hub: parks layer"
   },
   "civic_facts": {
-   "url": "https://elections.cdn.sos.ca.gov/ror/15day-primary-2026/politicalsub.pdf",
+   "url": "https://elections.cdn.sos.ca.gov/ror/15day-gen-2026/politicalsub.pdf",
    "name": "CA Secretary of State: Report of Registration"
   },
   "climate_kpis": {
@@ -329,7 +329,7 @@
   },
   {
    "match": "Secretary of State",
-   "url": "https://elections.cdn.sos.ca.gov/ror/15day-primary-2026/politicalsub.pdf",
+   "url": "https://elections.cdn.sos.ca.gov/ror/15day-gen-2026/politicalsub.pdf",
    "name": "CA Secretary of State: Report of Registration"
   },
   {
@@ -379,8 +379,8 @@
   },
   {
    "match": "BART Monthly Ridership",
-   "url": "https://www.bart.gov/sites/default/files/2026-10/202609%20Monthly%20Ridership%20Snapshot.pdf",
-   "name": "BART: Monthly Ridership Snapshot, Sep 2026"
+   "url": "https://www.bart.gov/sites/default/files/2026-11/202610%20Monthly%20Ridership%20Snapshot.pdf",
+   "name": "BART: Monthly Ridership Snapshot, Oct 2026"
   },
   {
    "match": "Capitol Corridor",

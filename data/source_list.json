@@ -366,8 +366,8 @@
  {
   "n": 66,
   "publisher": "BART",
-  "title": "Monthly Ridership Snapshot, September 2026",
-  "url": "https://www.bart.gov/sites/default/files/2026-10/202609%20Monthly%20Ridership%20Snapshot.pdf",
+  "title": "Monthly Ridership Snapshot, October 2026",
+  "url": "https://www.bart.gov/sites/default/files/2026-11/202610%20Monthly%20Ridership%20Snapshot.pdf",
   "supports": "Fremont and Warm Springs station ridership"
  },
  {
@@ -710,7 +710,7 @@
   "n": 116,
   "publisher": "California Secretary of State",
   "title": "Report of Registration as of May 18, 2026",
-  "url": "https://elections.cdn.sos.ca.gov/ror/15day-primary-2026/politicalsub.pdf",
+  "url": "https://elections.cdn.sos.ca.gov/ror/15day-gen-2026/politicalsub.pdf",
   "supports": "Registered voters by party"
  },
  {

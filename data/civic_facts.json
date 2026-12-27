@@ -30,54 +30,54 @@
   "id": "registered",
   "group": "Registration",
   "label": "Registered voters",
-  "value": 122891,
+  "value": 123659,
   "format": "int",
-  "period": "May 18, 2026",
+  "period": "Oct 19, 2026",
   "source": "CA Secretary of State, Report of Registration"
  },
  {
   "id": "reg_dem",
   "group": "Registration",
   "label": "Democratic",
-  "value": 58482,
+  "value": 58894,
   "format": "int",
-  "period": "May 18, 2026",
+  "period": "Oct 19, 2026",
   "source": "CA Secretary of State, Report of Registration"
  },
  {
   "id": "reg_npp",
   "group": "Registration",
   "label": "No party preference",
-  "value": 40647,
+  "value": 41037,
   "format": "int",
-  "period": "May 18, 2026",
+  "period": "Oct 19, 2026",
   "source": "CA Secretary of State, Report of Registration"
  },
  {
   "id": "reg_rep",
   "group": "Registration",
   "label": "Republican",
-  "value": 18407,
+  "value": 18324,
   "format": "int",
-  "period": "May 18, 2026",
+  "period": "Oct 19, 2026",
   "source": "CA Secretary of State, Report of Registration"
  },
  {
   "id": "reg_aip",
   "group": "Registration",
   "label": "American Independent",
-  "value": 3037,
+  "value": 3090,
   "format": "int",
-  "period": "May 18, 2026",
+  "period": "Oct 19, 2026",
   "source": "CA Secretary of State, Report of Registration"
  },
  {
   "id": "reg_other",
   "group": "Registration",
   "label": "Other parties (Libertarian, Green, Peace and Freedom, other, unknown)",
-  "value": 2318,
+  "value": 2314,
   "format": "int",
-  "period": "May 18, 2026",
+  "period": "Oct 19, 2026",
   "source": "CA Secretary of State, Report of Registration"
  },
  {

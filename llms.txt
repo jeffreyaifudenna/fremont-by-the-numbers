@@ -2,7 +2,7 @@
 
 > FremontCaByTheNumbers.com offers fair, free access to public data, built with Claude (Anthropic's AI model). It gathers public figures about Fremont, California (housing, schools, safety, jobs and more) from the agencies and companies that publish them, and shows every figure with its source and date. The site is Fremont-only and runs no surveys of its own. Built by JeffreyAiFudenna.
 
-How to read it: every page is plain HTML with the figures also written out as text and tables. Each figure links to its original source. Treat the source link as the authority; Claude can misread a source. Data was last checked 2026-12-21.
+How to read it: every page is plain HTML with the figures also written out as text and tables. Each figure links to its original source. Treat the source link as the authority; Claude can misread a source. Data was last checked 2026-12-27.
 
 ## Pages
 
@@ -86,15 +86,15 @@ Each dataset is one JSON file in /data. Rows carry an id, label, value, period (
 - [Top FremontApp requests](data/app_top.json): Ten most common FremontApp request types, Jul 1–Sep 30, 2026, from the city's FremontApp dashboard.
 - [Asian communities](data/asian_groups.json): Share of Fremont residents by Asian group (alone), ACS 2020–2024 table DP05. Read Oct 24, 2026.
 - [BART weekday exits](data/bart_history.json): Average weekday exits at Fremont and Warm Springs stations, FY 2019, 2024 and 2025, averaged from BART daily station exits (DataSF). Read Oct 24, 2026.
-- [BART weekday riders by month](data/bart_monthly.json): Average weekday riders at Fremont and Warm Springs / South Fremont stations, Dec 2025 to Sep 2026, from BART's Monthly Ridership Snapshots (preliminary, subject to restatement). Read Nov 22, 2026.
+- [BART weekday riders by month](data/bart_monthly.json): Average weekday riders at Fremont and Warm Springs / South Fremont stations, Dec 2025 to Oct 2026, from BART's Monthly Ridership Snapshots (preliminary, subject to restatement). Read Dec 27, 2026.
 - [Building permits (Census survey)](data/building_permits.json): Housing units permitted in Fremont by building type (single-family, 2 to 4 units, 5 or more), buildings and construction value, each year since 2018 plus the current year to date, from the U.S. Census Bureau Building Permits Survey place-level files. Fetched by tools/refresh_apis.py bps; first read Oct 29, 2026.
 - [Shopping and dining](data/business.json): Restaurant and retail counts, jobs, taxable sales and major centers, from Census County Business Patterns, CDTFA and the City of Fremont. Read Oct 24, 2026.
 - [Census counts and estimate](data/census_population.json): Decennial Census counts for Fremont 1960–2020 (1960–2000 as compiled by MTC in 2021) and the Census Bureau's Vintage 2025 estimate for Jul 1, 2025 from QuickFacts. Read Oct 24, 2026.
 - [Census QuickFacts profile](data/census_profile.json): Fremont city profile from Census QuickFacts: mostly ACS 2020–2024 5-year survey estimates, with age and race from Census population estimates. Read Oct 24, 2026.
 - [City services and budget](data/city_facts.json): FY 2026–27 adopted budget (general fund $289.1M; all funds $427.1M total uses), police calls for service, and Fremont Unified enrollment. From the City's adopted budget and agency pages; budget read Oct 26, 2026.
 - [City parks list](data/city_parks.json): City of Fremont parks by name, type, status and acreage, from the city's park inventory. Read Oct 24, 2026.
-- [City rankings](data/city_rankings.json): Fremont's rank in 2025–26 national city rankings, read from each WalletHub ranking table (and Trust for Public Land ParkScore) on Oct 24, 2026, with category ranks and publication dates.
-- [Voters and city facts](data/civic_facts.json): Nov 2024 turnout (Alameda County ROV), May 2026 registration by party (CA Secretary of State), affordable units, city FTEs and credit rating (City of Fremont). Read Oct 24, 2026.
+- [City rankings](data/city_rankings.json): Fremont's rank in 2025–26 national city rankings, read from each WalletHub ranking table (and Trust for Public Land ParkScore) on Oct 24, 2026 (Most Caring Cities on Dec 27, 2026), with category ranks and publication dates.
+- [Voters and city facts](data/civic_facts.json): Nov 2024 turnout (Alameda County ROV), Oct 2026 registration by party (CA Secretary of State, read Dec 27, 2026), affordable units, city FTEs and credit rating (City of Fremont). Other rows read Oct 24, 2026.
 - [Climate indicators](data/climate_kpis.json): EVs registered, trees planted and pounds of food recovered in 2025, from the city's Climate Action dashboard.
 - [Weather by month](data/climate_normals.json): NOAA 1991–2020 climate normals for the Fremont station: average high, low and rainfall by month. Read Oct 24, 2026.
 - [How Fremont gets to work](data/commute_modes.json): Census ACS 2020–2024 table DP03: workers 16+ by way of getting to work. Read Oct 24, 2026.
