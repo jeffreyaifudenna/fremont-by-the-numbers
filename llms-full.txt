@@ -4010,7 +4010,7 @@ On Oct 25, 2026 the site was trimmed: figures that were out of date, duplicated 
 - Crimes and Clearances, 1985–2025 (annual and monthly CSV)Reported crime by type and year for Fremont <https://openjustice.doj.ca.gov/data>
 - California Crash Reporting System (CCRS)Crash reports, injuries and deaths inside Fremont by year <https://data.ca.gov/dataset/ccrs>
 - OTS Crash Rankings: Fremont, 2023Crash rankings among similar-size cities <https://www.ots.ca.gov/rankings/fremont-2023>
-- Report of Registration as of May 18, 2026Registered voters by party <https://elections.cdn.sos.ca.gov/ror/15day-gen-2026/politicalsub.pdf>
+- Report of Registration as of October 19, 2026Registered voters by party <https://elections.cdn.sos.ca.gov/ror/15day-gen-2026/politicalsub.pdf>
 - 2024 Traffic Volumes (AADT) GIS serviceDaily vehicles on I-880, I-680, SR-84, SR-238 and SR-262 <https://caltrans-gis.dot.ca.gov/arcgis/rest/services/CHHighway/Traffic_AADT/MapServer/0>
 - Train schedulesTrains stopping at Fremont-Centerville <https://www.capitolcorridor.org/trainschedule/Train_Schedules.pdf>
 - Nursing home provider information (Care Compare)Nursing homes, beds, star ratings and fines <https://data.cms.gov/provider-data/dataset/4pq5-n9py>
